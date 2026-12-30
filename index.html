@@ -125,6 +125,11 @@ ul.tight li{margin:3px 0}
 }
 
 .doc-text{white-space:pre-wrap;font-size:13.5px;line-height:1.75;max-height:70vh;overflow:auto;margin-top:8px;padding:10px 12px;background:var(--soft);border:1px solid var(--line);border-radius:8px;word-break:break-word}
+
+.audrow{display:flex;align-items:center;gap:8px;margin:6px 0;flex-wrap:wrap}
+.audrow audio{display:none}
+.audrow .audseek{flex:1;min-width:120px;accent-color:var(--ac);height:22px}
+.audrow .audplay{min-width:74px}
 </style>
 </head>
 <body>
@@ -2667,6 +2672,29 @@ window.BEC_PAST_LISTENING = [{"book":2,"test":1,"audio":["audio/2-1/01.mp3","aud
     view.innerHTML = html;
   }
 
+  var audioMem = { src: "", time: 0, playing: false };
+  function fmtTime(t) { t = Math.floor(t || 0); var m = Math.floor(t / 60), s2 = t % 60; return m + ":" + (s2 < 10 ? "0" : "") + s2; }
+  function bindAudio() {
+    var auds = view.querySelectorAll('.audrow audio');
+    if (!auds.length) return;
+    Array.prototype.forEach.call(auds, function (a) {
+      var row = a.parentElement, btn = row.querySelector('.audplay'), seek = row.querySelector('.audseek'), tm = row.querySelector('.audtime');
+      function upd() {
+        if (a.duration && isFinite(a.duration)) { seek.value = Math.round(a.currentTime / a.duration * 1000) || 0; tm.textContent = fmtTime(a.currentTime) + " / " + fmtTime(a.duration); }
+        else tm.textContent = fmtTime(a.currentTime) + " / --:--";
+      }
+      a.addEventListener('timeupdate', function () { audioMem.time = a.currentTime; audioMem.src = a.getAttribute('src'); upd(); });
+      a.addEventListener('loadedmetadata', upd);
+      a.addEventListener('play', function () { audioMem.src = a.getAttribute('src'); audioMem.playing = true; btn.textContent = '⏸ 暂停'; Array.prototype.forEach.call(auds, function (o) { if (o !== a && !o.paused) o.pause(); }); });
+      a.addEventListener('pause', function () { audioMem.time = a.currentTime; audioMem.playing = false; btn.textContent = '▶ 播放'; });
+      a.addEventListener('ended', function () { audioMem.playing = false; btn.textContent = '▶ 播放'; });
+      btn.addEventListener('click', function () { if (a.paused) { var p = a.play(); if (p && p.catch) p.catch(function () {}); } else a.pause(); });
+      seek.addEventListener('input', function () { if (a.duration && isFinite(a.duration)) { a.currentTime = seek.value / 1000 * a.duration; upd(); } });
+      if (audioMem.src === a.getAttribute('src')) { try { a.currentTime = audioMem.time || 0; } catch (e) {} if (audioMem.playing) { var p2 = a.play(); if (p2 && p2.catch) p2.catch(function () {}); } }
+      upd();
+    });
+  }
+
   var pastPick = {};
   function renderPastReading() {
     var docs = window.BEC_PAST_READING || [];
@@ -2709,9 +2737,13 @@ window.BEC_PAST_LISTENING = [{"book":2,"test":1,"audio":["audio/2-1/01.mp3","aud
     var html = "";
     docs.forEach(function (doc) {
       html += '<h2>Listening · Test ' + doc.test + '（真题第 ' + doc.book + ' 辑）</h2>';
-      html += '<div class="card"><b>听力音频</b>（SVIP 下载件，按卷面顺序 01–07）';
+      html += '<div class="card"><b>听力音频</b>（按卷面顺序 01–07，可拖动进度条、可暂停）';
       (doc.audio || []).forEach(function (src, i) {
-        html += '<div class="row" style="margin:4px 0"><span class="muted small" style="width:46px">音频 ' + (i + 1) + '</span><audio controls preload="none" src="' + esc(src) + '" style="height:36px;flex:1;min-width:200px"></audio></div>';
+        html += '<div class="audrow"><span class="muted small" style="width:46px">音频 ' + (i + 1) + '</span>' +
+          '<audio preload="metadata" src="' + esc(src) + '"></audio>' +
+          '<button class="btn sm audplay">▶ 播放</button>' +
+          '<input class="audseek" type="range" min="0" max="1000" value="0" step="1" aria-label="进度">' +
+          '<span class="muted small audtime" style="min-width:92px;text-align:right">0:00 / --:--</span></div>';
       });
       html += '</div>';
       (doc.parts || []).forEach(function (p) {
@@ -2770,6 +2802,7 @@ window.BEC_PAST_LISTENING = [{"book":2,"test":1,"audio":["audio/2-1/01.mp3","aud
     html += renderPastReading();
     html += renderPastListening();
     view.innerHTML = html;
+    bindAudio();
   }
 
   function render() {
