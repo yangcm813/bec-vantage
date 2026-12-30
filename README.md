@@ -1,6 +1,8 @@
 # BEC Vantage 中级 · 备考站
 
 面向 2027 年 5 月 BEC Vantage（剑桥商务英语中级，CEFR B2）的静态学习网站。
+
+**线上地址（GitHub Pages）：https://yangcm813.github.io/bec-vantage/**
 纯前端、零外部请求、可离线单文件打开，进度存 localStorage。
 
 ## 入口
@@ -41,7 +43,7 @@ $env:TCB_API_KEY="服务端 API Key"
 node deploy-cloudbase.mjs
 ```
 
-> 目前尚未上线：之前的 CloudBase 服务端 API Key 已被吊销，需要新的 Key 或到控制台「静态网站托管」手动上传 `部署包/index.html`。
+线上托管在 GitHub Pages：仓库 https://github.com/yangcm813/bec-vantage ，main 分支根目录的 index.html 即单文件版，推上去后自动构建。更新方法：本地重新 build 后，用 GitHub API（contents/index.html，带 sha）或 git push 覆盖 index.html 即可。
 
 ## 内容来源说明
 
