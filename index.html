@@ -1,0 +1,2557 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="BEC Vantage 剑桥商务英语中级备考站：词汇（音标·释义·考法）、阅读、听力、写作、口语、学习计划。">
+<title>BEC Vantage 中级 · 备考站</title>
+<style>
+:root{
+  --ink:#172033; --muted:#64748b; --line:#e2e8f0; --soft:#f8fafc; --bg:#f5f7fb;
+  --ac:#1e3a8a; --ac2:#0f766e; --gold:#b45309; --goldbg:#fef3c7; --good:#15803d; --goodbg:#dcfce7; --bad:#b91c1c; --badbg:#fee2e2;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:15px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+a{color:var(--ac)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:10px;gap:10px;flex-wrap:wrap}
+.brand b{font-size:20px;letter-spacing:.5px;color:var(--ac)}
+.brand span{color:var(--muted);font-size:13px;margin-left:4px}
+.count{font-size:13px;color:var(--ac2);font-weight:600}
+.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{white-space:nowrap;border:1px solid transparent;background:transparent;padding:7px 14px;border-radius:8px;font-size:14px;color:var(--muted);cursor:pointer}
+.tabs button.on{background:var(--ac);color:#fff;font-weight:600}
+main{padding:18px 16px 40px}
+h1{font-size:24px;margin:6px 0 4px}
+h2{font-size:19px;margin:22px 0 8px}
+h3{font-size:16px;margin:16px 0 6px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px;color:var(--ac)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;background:#eef2ff;color:var(--ac);margin-right:4px;vertical-align:middle}
+.badge.g{background:#e0f2fe;color:#075985}
+.badge.o{background:var(--goldbg);color:var(--gold);font-weight:600}
+.badge.r{background:#ffe4e6;color:#9f1239}
+.btn{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.btn:hover{border-color:#cbd5e1}
+.btn.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
+.btn.ok{background:var(--goodbg);border-color:#86efac;color:var(--good)}
+.btn.sm{padding:4px 10px;font-size:12.5px}
+.btn.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mt{margin-top:10px}
+.wcount{font-size:12.5px;color:var(--muted)}
+
+/* home */
+.hero{background:linear-gradient(135deg,#1e3a8a,#0f766e);color:#fff;border-radius:16px;padding:22px 20px;margin:6px 0 14px}
+.hero h1{margin:0;font-size:26px;color:#fff}
+.hero p{margin:6px 0 0;color:#dbeafe;font-size:14px}
+.hero .days{font-size:34px;font-weight:700;margin-top:10px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:14px}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);font-weight:600;color:var(--muted);font-size:13px}
+.mat{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.mat .card{margin:0}
+.mat h3{margin:0 0 2px;font-size:15px}
+.mat small{color:var(--muted)}
+
+/* vocab */
+.vcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:10px 0}
+.vword{font-size:30px;font-weight:700;color:var(--ac);letter-spacing:.3px}
+.vipa{font-family:"Cambria Math",Georgia,serif;color:var(--muted);font-size:16px;margin-top:2px}
+.vcn{font-size:17px;margin-top:8px}
+.ven{color:var(--muted);font-size:13.5px;margin-top:2px}
+.cols{margin:8px 0 0;padding-left:18px;font-size:14px}
+.ex{background:var(--soft);border-left:3px solid var(--ac2);padding:8px 10px;border-radius:0 8px 8px 0;margin-top:10px;font-size:14px}
+.ex .cn{color:var(--muted);font-size:13px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 12px;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.opt:hover{border-color:#94a3b8}
+.opt.ok{background:var(--goodbg);border-color:#86efac;color:var(--good)}
+.opt.bad{background:var(--badbg);border-color:#fca5a5;color:var(--bad)}
+.opt[disabled]{cursor:default}
+.input{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:15px;font-family:inherit}
+.fb{margin-top:8px;font-size:13.5px}
+.fb.ok{color:var(--good)} .fb.bad{color:var(--bad)}
+.exp{font-size:13.5px;color:#334155;background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted);margin-left:4px}
+.filterbar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.filterbar button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:12.5px;cursor:pointer;color:var(--muted)}
+.filterbar button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.bar2{height:6px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin:6px 0}
+.bar2 i{display:block;height:100%;background:var(--ac2)}
+
+/* reading / listening */
+.passage{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.8}
+.qitem{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.qtitle{font-size:14.5px;font-weight:600}
+.qnum{color:var(--ac);margin-right:4px}
+details.script{margin:8px 0}
+details.script summary{cursor:pointer;color:var(--ac2);font-size:13.5px}
+details.script .passage{margin-top:8px;background:var(--soft)}
+details.part{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+details.part summary{cursor:pointer;font-weight:600}
+.partno{display:inline-block;background:var(--ac);color:#fff;border-radius:6px;font-size:12px;padding:1px 7px;margin-right:6px}
+
+/* writing */
+textarea.essay{width:100%;min-height:150px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:15px;line-height:1.7;resize:vertical}
+.model{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:15px;line-height:1.8;white-space:pre-wrap}
+ul.tight{margin:6px 0;padding-left:20px}
+ul.tight li{margin:3px 0}
+.chip{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12.5px;margin:3px 4px 3px 0;color:#334155}
+
+/* plan */
+.phase{background:#fff;border-left:4px solid var(--ac);border-radius:0 12px 12px 0;padding:12px 14px;margin:10px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.phase h3{margin:0}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:4px 0;font-size:14px}
+.chk input{margin-top:5px}
+.chk.done span{text-decoration:line-through;color:var(--muted)}
+.foot{color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px;margin-top:30px}
+@media (max-width:600px){
+  h1{font-size:21px}
+  .vword{font-size:26px}
+  .hero h1{font-size:22px}
+  .hero .days{font-size:28px}
+  .tabs button{padding:6px 10px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand"><b>BEC</b><span>Vantage · 商务英语中级</span></div>
+    <div class="count" id="topCount"></div>
+  </div>
+  <nav class="wrap tabs" id="tabs"></nav>
+</header>
+
+<main class="wrap" id="view"></main>
+
+<footer class="wrap foot">
+  <p>备考目标：2027 年 5 月 BEC Vantage（中级）· 本页内容为按 BEC 考试大纲原创整理，不替代官方真题与教材。</p>
+</footer>
+
+<script>
+window.BEC_VOCAB = (window.BEC_VOCAB || []).concat([
+  { w:"invoice", ipa:"/ˈɪnvɔɪs/", pos:"n.", cn:"发票", en:"a document that lists the goods or services supplied and the amount to be paid", col:["issue an invoice","settle an invoice","send an invoice"], ex:"Could you issue the invoice today so that our accounts team can process it this week?", exCn:"您今天能开发票吗？这样我们的财务团队本周就能处理。", tags:["阅读","听力","写作"], star:3 },
+  { w:"receipt", ipa:"/rɪˈsiːt/", pos:"n.", cn:"收据；收条", en:"a written document showing that money has been paid for something", col:["keep a receipt","a till receipt","request a receipt"], ex:"Please keep the receipt in case the printer needs to be returned.", exCn:"请保留收据，以防打印机需要退货。", tags:["听力","阅读"], star:2 },
+  { w:"budget", ipa:"/ˈbʌdʒɪt/", pos:"n.", cn:"预算", en:"a plan that shows how much money is available and how it will be spent", col:["draw up a budget","stick to a budget","an annual budget"], ex:"We need to draw up a realistic budget for the new office before Friday.", exCn:"周五之前我们需要为新办公室制定一份切合实际的预算。", tags:["写作","阅读","口语"], star:3 },
+  { w:"revenue", ipa:"/ˈrevənjuː/", pos:"n.", cn:"收入；营收", en:"the total amount of money a company receives from selling its goods or services", col:["generate revenue","annual revenue","revenue growth"], ex:"Online sales now generate more revenue than our high-street shops.", exCn:"线上销售现在的营收已经超过我们的实体门店。", tags:["阅读","写作"], star:3 },
+  { w:"expense", ipa:"/ɪkˈspens/", pos:"n.", cn:"费用；支出", en:"money that a business spends in order to do its work", col:["business expenses","cover the expense","travel expenses"], ex:"The company will cover your travel expenses for the trade fair in Berlin.", exCn:"公司将承担你去柏林参加交易会的差旅费。", tags:["听力","写作","阅读"], star:3 },
+  { w:"profit", ipa:"/ˈprɒfɪt/", pos:"n.", cn:"利润；盈利", en:"the money a business keeps after all its costs have been paid", col:["make a profit","gross profit","profit margin"], ex:"The new product line made a small profit in its first six months.", exCn:"新产品线在头六个月里实现了小幅盈利。", tags:["阅读","写作","听力"], star:3 },
+  { w:"loss", ipa:"/lɒs/", pos:"n.", cn:"亏损；损失", en:"a situation in which a business spends more money than it earns", col:["make a loss","operating loss","suffer a loss"], ex:"The firm made a loss last year, mainly because of falling demand in Europe.", exCn:"这家公司去年出现亏损，主要原因是欧洲需求下降。", tags:["阅读","写作"], star:2 },
+  { w:"asset", ipa:"/ˈæset/", pos:"n.", cn:"资产", en:"something valuable that a person or business owns", col:["fixed assets","a valuable asset","asset value"], ex:"The building is the company's most valuable asset, so we must protect it.", exCn:"这栋楼是公司最宝贵的资产，我们必须保护好它。", tags:["阅读","写作"], star:2 },
+  { w:"liability", ipa:"/ˌlaɪəˈbɪləti/", pos:"n.", cn:"负债；责任", en:"money that a company owes to others, or a legal responsibility for something", col:["total liabilities","limited liability","a liability to pay"], ex:"Current liabilities must be paid within one year.", exCn:"流动负债必须在一年内清偿。", tags:["阅读"], star:1 },
+  { w:"capital", ipa:"/ˈkæpɪtl/", pos:"n.", cn:"资本；资金", en:"money used to start or expand a business", col:["raise capital","working capital","start-up capital"], ex:"The partners are trying to raise capital to open a second branch.", exCn:"合伙人正在努力筹集资金，以开设第二家分店。", tags:["阅读","口语"], star:2 },
+  { w:"loan", ipa:"/ləʊn/", pos:"n.", cn:"贷款", en:"money borrowed from a bank that must be paid back, usually with interest", col:["take out a loan","repay a loan","a bank loan"], ex:"We took out a five-year loan to buy new delivery vans.", exCn:"我们贷了一笔五年期贷款来购买新的送货车。", tags:["听力","阅读","口语"], star:3 },
+  { w:"interest", ipa:"/ˈɪntrəst/", pos:"n.", cn:"利息", en:"the extra money you pay when you borrow money, or receive when you save it", col:["pay interest on","interest rate","a low-interest loan"], ex:"The bank charges 6 per cent interest on the overdraft.", exCn:"银行对透支收取百分之六的利息。", tags:["阅读","听力"], star:3 },
+  { w:"debt", ipa:"/det/", pos:"n.", cn:"债务", en:"money that a person or business owes", col:["get into debt","pay off a debt","bad debt"], ex:"The company is working hard to pay off its debts before the end of the year.", exCn:"公司正努力在年底前还清债务。", tags:["阅读","写作"], star:2 },
+  { w:"credit", ipa:"/ˈkredɪt/", pos:"n.", cn:"赊购；信用", en:"an arrangement to buy something now and pay for it later, or the trust a bank has in you", col:["on credit","credit limit","credit rating"], ex:"We ordered the office furniture on credit and will pay the bill next month.", exCn:"我们赊购了办公家具，下个月付款。", tags:["听力","口语","阅读"], star:3 },
+  { w:"debit", ipa:"/ˈdebɪt/", pos:"n.", cn:"借方；扣款", en:"an amount of money taken out of a bank account", col:["debit card","direct debit","a debit to the account"], ex:"The monthly rent is collected by direct debit on the first working day of the month.", exCn:"每月房租通过直接借记在当月第一个工作日扣款。", tags:["听力","阅读"], star:2 },
+  { w:"balance", ipa:"/ˈbæləns/", pos:"n.", cn:"余额；结余", en:"the amount of money left in a bank account or still owed", col:["bank balance","outstanding balance","settle the balance"], ex:"Please settle the outstanding balance of £2,000 within fourteen days.", exCn:"请在十四天内结清未付的 2,000 英镑余款。", tags:["阅读","写作"], star:3 },
+  { w:"currency", ipa:"/ˈkʌrənsi/", pos:"n.", cn:"货币", en:"the system of money used in a particular country", col:["foreign currency","a strong currency","currency exchange"], ex:"Travellers should check the exchange rate before buying foreign currency.", exCn:"旅行者在购买外币之前应查看汇率。", tags:["阅读","口语"], star:3 },
+  { w:"exchange", ipa:"/ɪksˈtʃeɪndʒ/", pos:"n.", cn:"交换；兑换", en:"the act of giving one thing for another, especially currencies", col:["exchange rate","currency exchange","in exchange for"], ex:"We should check the exchange rate before paying the supplier in dollars.", exCn:"在以美元向供应商付款前，我们应该查一下汇率。", tags:["阅读","听力"], star:2 },
+  { w:"cash", ipa:"/kæʃ/", pos:"n.", cn:"现金", en:"money in the form of notes and coins", col:["pay in cash","cash flow","a cash discount"], ex:"The hotel offers a 5 per cent discount if guests pay in cash.", exCn:"如果客人用现金支付，酒店提供百分之五的折扣。", tags:["听力","口语"], star:3 },
+  { w:"payment", ipa:"/ˈpeɪmənt/", pos:"n.", cn:"付款；支付", en:"the act of paying money, or an amount of money paid", col:["make a payment","a payment deadline","advance payment"], ex:"We only accept payment by bank transfer for orders over £1,000.", exCn:"超过 1,000 英镑的订单，我们只接受银行转账付款。", tags:["写作","听力","阅读"], star:3 },
+  { w:"refund", ipa:"/ˈriːfʌnd/", pos:"n.", cn:"退款", en:"money returned to a customer who is not satisfied with a product or service", col:["ask for a refund","a full refund","a refund policy"], ex:"If the goods arrive damaged, we will give you a full refund.", exCn:"如果货物送达时已损坏，我们将全额退款。", tags:["听力","口语","阅读"], star:3 },
+  { w:"discount", ipa:"/ˈdɪskaʊnt/", pos:"n.", cn:"折扣", en:"a reduction in the usual price of something", col:["offer a discount","a trade discount","a discount of 10 per cent"], ex:"The supplier offers a trade discount of 10 per cent on large orders.", exCn:"供应商对大额订单提供百分之十的批发折扣。", tags:["听力","口语","阅读"], star:2 },
+  { w:"deposit", ipa:"/dɪˈpɒzɪt/", pos:"n.", cn:"定金；存款", en:"a sum of money paid as the first part of a payment, or money put into a bank", col:["pay a deposit","a security deposit","make a deposit"], ex:"Please pay a deposit of 20 per cent when you place the order.", exCn:"您下单时请支付百分之二十的定金。", tags:["听力","写作"], star:3 },
+  { w:"withdrawal", ipa:"/wɪðˈdrɔːəl/", pos:"n.", cn:"取款；撤回", en:"the act of taking money out of a bank account", col:["cash withdrawal","make a withdrawal","a withdrawal limit"], ex:"The bank has increased the daily withdrawal limit for business accounts.", exCn:"银行提高了企业账户的每日取款限额。", tags:["听力","阅读"], star:2 },
+  { w:"statement", ipa:"/ˈsteɪtmənt/", pos:"n.", cn:"对账单；报表", en:"a document that shows the money paid into and out of an account, or a formal financial report", col:["bank statement","monthly statement","financial statements"], ex:"Our accountant checks the monthly statement against the sales records.", exCn:"我们的会计会将月度对账单与销售记录核对。", tags:["阅读","写作","听力"], star:3 },
+  { w:"accounting", ipa:"/əˈkaʊntɪŋ/", pos:"n.", cn:"会计；会计工作", en:"the work of keeping and checking financial records for a business", col:["accounting department","accounting practice","accounting software"], ex:"She joined the firm's accounting department after finishing her degree.", exCn:"她毕业之后加入了公司的会计部。", tags:["阅读","写作"], star:2 },
+  { w:"audit", ipa:"/ˈɔːdɪt/", pos:"n.", cn:"审计", en:"an official examination of a company's financial records", col:["carry out an audit","an annual audit","an internal audit"], ex:"The auditors will carry out an annual audit of our overseas branches next month.", exCn:"审计人员下个月将对我们的海外分公司进行年度审计。", tags:["阅读","写作"], star:2 },
+  { w:"tax", ipa:"/tæks/", pos:"n.", cn:"税；税款", en:"money that a government takes from people and businesses to pay for public services", col:["pay tax","income tax","tax return"], ex:"Small firms must file their tax return online by the end of January.", exCn:"小企业必须在一月底前在线提交纳税申报表。", tags:["阅读","写作"], star:3 },
+  { w:"cash flow", ipa:"/ˈkæʃ fləʊ/", pos:"n.", cn:"现金流", en:"the movement of money into and out of a business over a period of time", col:["cash flow forecast","positive cash flow","improve cash flow"], ex:"Late payments from customers can cause serious cash flow problems for small firms.", exCn:"客户延迟付款可能会给小企业造成严重的现金流问题。", tags:["阅读","写作"], star:3 },
+  { w:"turnover", ipa:"/ˈtɜːnəʊvə/", pos:"n.", cn:"营业额；人员流动率", en:"the total amount of money a business receives in a period, or the rate at which staff leave", col:["annual turnover","high staff turnover","turnover figures"], ex:"The company's annual turnover rose to £4 million last year.", exCn:"公司去年的年营业额上升到 400 万英镑。", tags:["阅读","写作"], star:3 },
+  { w:"gross", ipa:"/ɡrəʊs/", pos:"adj.", cn:"总的；毛利的", en:"before any costs or taxes have been taken away", col:["gross profit","gross income","gross margin"], ex:"Gross profit increased, but high rent reduced the net figure.", exCn:"毛利润增长了，但高昂的租金拉低了净额。", tags:["阅读","写作"], star:2 },
+  { w:"net", ipa:"/net/", pos:"adj.", cn:"净的；净得的", en:"after all costs, taxes and other amounts have been taken away", col:["net profit","net income","net loss"], ex:"After paying all our costs, we made a net profit of £15,000.", exCn:"支付所有成本后，我们实现了 15,000 英镑的净利润。", tags:["阅读","写作"], star:3 },
+  { w:"mortgage", ipa:"/ˈmɔːɡɪdʒ/", pos:"n.", cn:"抵押贷款", en:"a loan from a bank used to buy property, paid back over many years", col:["take out a mortgage","pay off the mortgage","monthly mortgage payments"], ex:"They took out a 20-year mortgage to buy the factory site.", exCn:"他们办理了一笔二十年期抵押贷款来购买厂区。", tags:["听力","阅读"], star:2 },
+  { w:"share", ipa:"/ʃeə/", pos:"n.", cn:"股份；份额", en:"one of the equal parts into which a company's ownership is divided", col:["buy shares","issue shares","a share price"], ex:"The company plans to issue new shares to raise money for expansion.", exCn:"公司计划发行新股，为扩张筹集资金。", tags:["阅读","写作"], star:2 },
+  { w:"shareholder", ipa:"/ˈʃeəhəʊldə/", pos:"n.", cn:"股东", en:"a person or organisation that owns shares in a company", col:["major shareholder","shareholder meeting","return to shareholders"], ex:"Shareholders will vote on the proposed merger at the annual meeting.", exCn:"股东们将在年度大会上就拟议的合并进行投票。", tags:["阅读"], star:1 },
+  { w:"dividend", ipa:"/ˈdɪvɪdend/", pos:"n.", cn:"股息；红利", en:"a share of a company's profit paid to its shareholders", col:["pay a dividend","declare a dividend","dividend yield"], ex:"The board decided to pay a dividend of 8 pence per share.", exCn:"董事会决定每股派发 8 便士股息。", tags:["阅读","写作"], star:2 },
+  { w:"fund", ipa:"/fʌnd/", pos:"n.", cn:"基金；资金", en:"an amount of money collected for a particular purpose", col:["set up a fund","a pension fund","raise funds"], ex:"The firm has set up a fund to help staff with training costs.", exCn:"公司设立了一项基金，帮助员工支付培训费用。", tags:["阅读","听力"], star:2 },
+  { w:"investment", ipa:"/ɪnˈvestmənt/", pos:"n.", cn:"投资", en:"money put into a business or property in order to make a profit", col:["make an investment","a return on investment","foreign investment"], ex:"The new machinery is a major investment, but it should cut costs within two years.", exCn:"新机器是一项重大投资，但应在两年内降低成本。", tags:["阅读","写作","口语"], star:3 },
+  { w:"overspend", ipa:"/ˌəʊvəˈspend/", pos:"v.", cn:"超支；花费过多", en:"to spend more money than you have available or than you planned", col:["overspend on","overspend the budget","overspend by £2 million"], ex:"The department overspent its budget by £20,000 on hospitality last year.", exCn:"该部门去年在招待费上超支了 20,000 英镑。", tags:["阅读","写作"], star:2 },
+  { w:"break even", ipa:"/ˌbreɪk ˈiːvən/", pos:"phr.", cn:"收支平衡；盈亏平衡", en:"to make just enough money to cover your costs but no profit", col:["break even in the first year","break even point","expect to break even"], ex:"The café expects to break even after its first twelve months of trading.", exCn:"这家咖啡馆预计在营业头十二个月后实现收支平衡。", tags:["阅读","口语","听力"], star:2 }
+]);
+</script>
+<script>
+window.BEC_VOCAB = (window.BEC_VOCAB || []).concat([
+  { w:"invoice", ipa:"/ˈɪnvɔɪs/", pos:"n.", cn:"发票", en:"a document that lists the goods or services supplied and the amount the customer must pay.", col:["send an invoice","pay an invoice","an outstanding invoice"], ex:"Please send the invoice to our accounts department by Friday.", exCn:"请在周五前把发票发到我们的财务部。", tags:["阅读","写作"], star:3 },
+  { w:"revenue", ipa:"/ˈrevənjuː/", pos:"n.", cn:"营业收入", en:"the money a business receives from selling its goods or services, before costs are taken away.", col:["generate revenue","annual revenue","revenue growth"], ex:"The new online channel generated twelve per cent more revenue than the previous year.", exCn:"新的线上渠道带来的营业收入比上年增长了12%。", tags:["阅读","写作"], star:3 },
+  { w:"turnover", ipa:"/ˈtɜːnəʊvə(r)/", pos:"n.", cn:"营业额", en:"the total value of goods or services a company sells in a particular period, before costs are taken away.", col:["annual turnover","turnover figures","a turnover of £2 million"], ex:"The retailer's annual turnover rose to £4.2 million after the store refurbishment.", exCn:"门店翻新后，这家零售商的年营业额升至420万英镑。", tags:["阅读","听力"], star:3 },
+  { w:"profit", ipa:"/ˈprɒfɪt/", pos:"n.", cn:"利润", en:"the money a business keeps after paying all its costs.", col:["make a profit","gross profit","profit margin"], ex:"Although sales grew, the firm made little profit because delivery costs had risen.", exCn:"尽管销售额上升，但由于配送成本上涨，公司几乎没有盈利。", tags:["阅读","写作"], star:3 },
+  { w:"margin", ipa:"/ˈmɑːdʒɪn/", pos:"n.", cn:"利润率", en:"the difference between what a product sells for and what it costs the company to provide.", col:["profit margin","a narrow margin","improve margins"], ex:"Heavy discounting reduced the profit margin on the winter collection.", exCn:"大幅打折压低了冬季系列的利润率。", tags:["阅读","口语"], star:3 },
+  { w:"brand", ipa:"/brænd/", pos:"n.", cn:"品牌", en:"a name, design or image that identifies a company's products and makes customers recognise them.", col:["build a brand","brand identity","a leading brand"], ex:"The company is trying to build a brand that appeals to younger shoppers.", exCn:"公司正努力打造一个吸引年轻消费者的品牌。", tags:["阅读","写作","口语"], star:3 },
+  { w:"competitor", ipa:"/kəmˈpetɪtə(r)/", pos:"n.", cn:"竞争对手", en:"a company or person that sells similar goods or services to the same customers.", col:["main competitor","competitor analysis","keep ahead of competitors"], ex:"Our main competitor has cut its prices, so we need to review our own pricing.", exCn:"我们的主要竞争对手已经降价，所以我们需要重新审视自己的定价。", tags:["阅读","写作"], star:3 },
+  { w:"consumer", ipa:"/kənˈsjuːmə(r)/", pos:"n.", cn:"消费者", en:"a person who buys goods or services for personal use, rather than to sell them again.", col:["consumer behaviour","consumer confidence","consumer demand"], ex:"Rising fuel prices have weakened consumer confidence in the region.", exCn:"燃油价格上涨削弱了该地区消费者的信心。", tags:["阅读","听力"], star:3 },
+  { w:"customer", ipa:"/ˈkʌstəmə(r)/", pos:"n.", cn:"客户", en:"a person or organisation that buys goods or services from a particular business.", col:["regular customer","customer satisfaction","deal with customers"], ex:"Customers who join the scheme get early access to seasonal reductions.", exCn:"加入该计划的客户可以提前参与季末降价活动。", tags:["听力","口语"], star:3 },
+  { w:"loyalty", ipa:"/ˈlɔɪəlti/", pos:"n.", cn:"忠诚度", en:"the tendency to keep buying from the same company or using the same service.", col:["customer loyalty","build loyalty","reward loyalty"], ex:"The reward card was introduced to build loyalty among frequent shoppers.", exCn:"推出积分卡是为了培养常客的忠诚度。", tags:["阅读","写作"], star:3 },
+  { w:"advertise", ipa:"/ˈædvətaɪz/", pos:"v.", cn:"做广告", en:"to use paid notices in the media to persuade people to buy a product or use a service.", col:["advertise a product","advertise online","advertise a vacancy"], ex:"The start-up plans to advertise its booking app on local radio.", exCn:"这家初创公司计划在当地电台为其预订应用做广告。", tags:["听力","写作"], star:2 },
+  { w:"promotion", ipa:"/prəˈməʊʃn/", pos:"n.", cn:"促销", en:"a special activity or offer, such as a discount or prize draw, intended to boost sales.", col:["sales promotion","run a promotion","launch a promotion"], ex:"The supermarket ran a two-for-one promotion on its own-brand coffee.", exCn:"这家超市对自有品牌咖啡开展了买一送一促销。", tags:["阅读","口语"], star:3 },
+  { w:"campaign", ipa:"/kæmˈpeɪn/", pos:"n.", cn:"宣传活动", en:"a planned series of advertising or other activities intended to achieve a marketing aim.", col:["advertising campaign","launch a campaign","a campaign aimed at"], ex:"Their new campaign aims to persuade commuters to try the train instead of driving.", exCn:"他们新的宣传活动旨在说服通勤者尝试乘火车出行而非开车。", tags:["阅读","写作"], star:3 },
+  { w:"retail", ipa:"/ˈriːteɪl/", pos:"n.", cn:"零售", en:"the sale of goods directly to the public for their own use.", col:["retail sales","the retail sector","retail prices"], ex:"Online sales grew faster than retail sales in the same period.", exCn:"同期网上销售额增长快于零售额。", tags:["阅读","听力"], star:2 },
+  { w:"wholesale", ipa:"/ˈhəʊlseɪl/", pos:"n.", cn:"批发", en:"the sale of goods in large quantities to shops or other businesses for resale.", col:["wholesale prices","wholesale supplier","buy wholesale"], ex:"By buying wholesale, the café reduced its cost of coffee beans by a fifth.", exCn:"通过批发采购，这家咖啡馆把咖啡豆成本降低了五分之一。", tags:["阅读","写作"], star:1 },
+  { w:"discount", ipa:"/ˈdɪskaʊnt/", pos:"n.", cn:"折扣", en:"a reduction in the usual price of goods or services.", col:["offer a discount","a ten per cent discount","bulk discount"], ex:"We offer a five per cent discount to customers who pay within ten days.", exCn:"对十天内付款的客户，我们提供百分之五的折扣。", tags:["听力","口语"], star:1 },
+  { w:"launch", ipa:"/lɔːntʃ/", pos:"v.", cn:"推出（产品）", en:"to make a new product or service available to customers for the first time.", col:["launch a product","launch a service","launch onto the market"], ex:"The electronics firm will launch its tablet in Europe next month.", exCn:"这家电子公司将于下个月在欧洲推出其平板电脑。", tags:["阅读","写作"], star:3 },
+  { w:"survey", ipa:"/ˈsɜːveɪ/", pos:"n.", cn:"调查", en:"a set of questions put to a group of people to collect their opinions or find out about their behaviour.", col:["carry out a survey","questionnaire survey","survey findings"], ex:"The store carried out a survey to find out why shoppers left without buying.", exCn:"该店开展了一项调查，以查明顾客为何空手离开。", tags:["阅读","口语"], star:3 },
+  { w:"feedback", ipa:"/ˈfiːdbæk/", pos:"n.", cn:"反馈", en:"comments or opinions about how good or useful a product or service is.", col:["customer feedback","positive feedback","collect feedback"], ex:"We tested the new checkout layout with a small group and used their feedback to make changes.", exCn:"我们在一小群人中测试了新的结账布局，并根据他们的反馈做了修改。", tags:["听力","口语"], star:2 },
+  { w:"complaint", ipa:"/kəmˈpleɪnt/", pos:"n.", cn:"投诉", en:"a statement in which a customer says they are unhappy with a product or service.", col:["make a complaint","handle a complaint","a complaint about"], ex:"All complaints are logged and answered within three working days.", exCn:"所有投诉都会登记，并在三个工作日内答复。", tags:["听力","口语"], star:3 },
+  { w:"refund", ipa:"/ˈriːfʌnd/", pos:"n.", cn:"退款", en:"money paid back to a customer who returns goods or is unhappy with a service.", col:["ask for a refund","receive a refund","a full refund"], ex:"If the item is faulty, you are entitled to a full refund.", exCn:"如果商品有缺陷，您有权获得全额退款。", tags:["听力","口语"], star:2 },
+  { w:"guarantee", ipa:"/ˌɡærənˈtiː/", pos:"n.", cn:"保修", en:"a written promise to repair or replace a product if it goes wrong within a stated period.", col:["under guarantee","a two-year guarantee","a money-back guarantee"], ex:"The printer is still under guarantee, so the repair will not cost you anything.", exCn:"这台打印机仍在保修期内，因此维修不会向您收费。", tags:["阅读","口语"], star:3 },
+  { w:"delivery", ipa:"/dɪˈlɪvəri/", pos:"n.", cn:"配送", en:"the act of bringing goods or a customer's order to them.", col:["free delivery","delivery charge","delivery date"], ex:"Orders placed before midday qualify for next-day delivery.", exCn:"中午前下的订单可享受次日送达服务。", tags:["听力","写作"], star:1 },
+  { w:"stock", ipa:"/stɒk/", pos:"n.", cn:"库存", en:"the goods that a shop or company has available to sell.", col:["hold stock","out of stock","stock levels"], ex:"The warehouse holds enough stock to meet demand during the sales period.", exCn:"仓库备有足够的库存，以满足促销期间的需求。", tags:["听力","口语"], star:1 },
+  { w:"outlet", ipa:"/ˈaʊtlet/", pos:"n.", cn:"零售门店", en:"a shop or other place where a particular company's goods are sold.", col:["retail outlet","factory outlet","open a new outlet"], ex:"The chain opened its first retail outlet in a busy transport hub.", exCn:"这家连锁企业在一个繁忙的交通枢纽开设了首家零售门店。", tags:["阅读","写作"], star:1 },
+  { w:"sponsor", ipa:"/ˈspɒnsə(r)/", pos:"v.", cn:"赞助", en:"to pay for an event or activity in return for advertising or public recognition.", col:["sponsor an event","sponsor a team","sponsor a campaign"], ex:"A local bank has agreed to sponsor the city's summer arts festival.", exCn:"一家当地银行同意赞助该市的夏季艺术节。", tags:["阅读","写作"], star:2 },
+  { w:"endorse", ipa:"/ɪnˈdɔːs/", pos:"v.", cn:"代言", en:"to say publicly that you support or recommend a product, person or idea.", col:["endorse a product","endorse a brand","endorse a campaign"], ex:"The tennis champion was paid to endorse a range of sports drinks.", exCn:"这位网球冠军受雇为一个运动饮料系列代言。", tags:["阅读","口语"], star:2 },
+  { w:"slogan", ipa:"/ˈsləʊɡən/", pos:"n.", cn:"广告语", en:"a short, memorable phrase used in advertising to attract attention.", col:["catchy slogan","advertising slogan","use a slogan"], ex:"The new slogan was easy to remember but failed to explain what the service did.", exCn:"新广告语容易记住，却未能说明这项服务是什么。", tags:["听力","口语"], star:1 },
+  { w:"packaging", ipa:"/ˈpækɪdʒɪŋ/", pos:"n.", cn:"包装", en:"the materials used to wrap or protect goods before they are sold.", col:["attractive packaging","packaging materials","reduce packaging"], ex:"Several shoppers said they would pay more for packaging that could be recycled.", exCn:"几位顾客表示，他们愿意为可回收包装多付钱。", tags:["阅读","写作"], star:2 },
+  { w:"merchandise", ipa:"/ˈmɜːtʃəndaɪs/", pos:"n.", cn:"商品", en:"goods that are offered for sale, especially goods connected with a brand or an event.", col:["merchandise sales","official merchandise","display merchandise"], ex:"The museum earns more from its café than from merchandise sold in the gift shop.", exCn:"这家博物馆咖啡馆的收入高于礼品店销售商品的收入。", tags:["阅读","写作"], star:1 },
+  { w:"target market", ipa:"/ˈtɑːɡɪt ˌmɑːkɪt/", pos:"n. phr.", cn:"目标市场", en:"the group of customers that a company plans to sell its product or service to.", col:["define the target market","reach the target market","identify a target market"], ex:"Before designing the app, the team identified young professionals as its target market.", exCn:"在设计这款应用之前，团队把年轻专业人士确定为目标市场。", tags:["口语","写作"], star:3 },
+  { w:"market research", ipa:"/ˌmɑːkɪt rɪˈsɜːtʃ/", pos:"n. phr.", cn:"市场调研", en:"the collection and study of information about customers, competitors and market conditions.", col:["carry out market research","market research findings","commission market research"], ex:"They commissioned market research to test whether shoppers would use a delivery locker.", exCn:"他们委托开展市场调研，以测试消费者是否会使用快递柜。", tags:["阅读","写作"], star:3 },
+  { w:"market share", ipa:"/ˌmɑːkɪt ˈʃeə(r)/", pos:"n. phr.", cn:"市场份额", en:"the percentage of all sales in a market that one company achieves.", col:["gain market share","lose market share","market share data"], ex:"The low-cost airline gained market share by adding routes to smaller cities.", exCn:"这家廉价航空公司通过增开飞往较小城市的航线扩大了市场份额。", tags:["阅读","写作"], star:3 },
+  { w:"brand awareness", ipa:"/ˌbrænd əˈweənəs/", pos:"n. phr.", cn:"品牌知名度", en:"the extent to which customers know a brand and can recognise it.", col:["raise brand awareness","build brand awareness","a brand awareness campaign"], ex:"The sponsor said it chose the festival mainly to raise brand awareness among young people.", exCn:"该赞助商表示，它选择赞助这届艺术节主要是为了提升品牌在年轻人中的知名度。", tags:["阅读","口语"], star:2 },
+  { w:"public relations", ipa:"/ˌpʌblɪk rɪˈleɪʃnz/", pos:"n. phr.", cn:"公共关系", en:"the work of creating and keeping a good public image for a company or organisation.", col:["a public relations department","handle public relations","a public relations campaign"], ex:"The company's public relations team issued a statement the same afternoon.", exCn:"公司的公共关系团队当天下午就发布了一份声明。", tags:["阅读","写作"], star:2 },
+  { w:"point of sale", ipa:"/ˌpɔɪnt əv ˈseɪl/", pos:"n. phr.", cn:"销售点", en:"the place where a customer pays for goods, or the equipment used there.", col:["a point-of-sale display","a point-of-sale system","goods at the point of sale"], ex:"A display at the point of sale persuaded many customers to add a chocolate bar to their basket.", exCn:"收银处的展示让许多顾客在购物篮里多放了一块巧克力。", tags:["听力","口语"], star:2 },
+  { w:"cold call", ipa:"/ˌkəʊld ˈkɔːl/", pos:"n. phr.", cn:"陌生拜访电话", en:"a telephone call to someone you have not spoken to before, made in order to try to sell something.", col:["make a cold call","cold-call a prospect","receive cold calls"], ex:"After three weeks of cold calls, the sales representative secured her first meeting.", exCn:"打了三周陌生拜访电话后，这位销售代表争取到了第一次会面。", tags:["听力","口语"], star:1 },
+  { w:"word of mouth", ipa:"/ˌwɜːd əv ˈmaʊθ/", pos:"n. phr.", cn:"口碑", en:"information about a product or service passed from one customer to another.", col:["word-of-mouth advertising","positive word of mouth","rely on word of mouth"], ex:"The small restaurant relied on word of mouth rather than paid advertising to fill its tables.", exCn:"这家小餐馆没有依靠付费广告，而是靠口碑吸引顾客。", tags:["阅读","口语"], star:2 },
+  { w:"price war", ipa:"/ˈpraɪs wɔː(r)/", pos:"n. phr.", cn:"价格战", en:"a situation in which competing companies repeatedly cut their prices to win customers.", col:["start a price war","engage in a price war","a damaging price war"], ex:"The price war between the two supermarket chains pushed several smaller rivals out of business.", exCn:"两大连锁超市之间的价格战迫使几家较小的竞争对手退出市场。", tags:["阅读","口语"], star:2 },
+  { w:"after-sales service", ipa:"/ˌɑːftəˈseɪlz ˈsɜːvɪs/", pos:"n. phr.", cn:"售后服务", en:"the help a company gives customers after they have bought a product, such as repairs or advice.", col:["provide after-sales service","an after-sales service team","good after-sales service"], ex:"The firm's after-sales service includes free repairs for the first two years.", exCn:"这家公司的售后服务包括头两年免费维修。", tags:["听力","口语"], star:3 }
+]);
+</script>
+<script>
+window.BEC_VOCAB = (window.BEC_VOCAB || []).concat([
+  { w:"delegate", ipa:"/ˈdelɪɡeɪt/", pos:"v.", cn:"授权；委派", en:"to give a task or responsibility to someone else.", col:["delegate tasks","delegate authority","delegate responsibility"], ex:"Managers should delegate routine tasks so they can focus on strategic planning.", exCn:"管理者应当把日常事务委派出去，这样才能专注于战略规划。", tags:["口语","写作"], star:2 },
+  { w:"appraisal", ipa:"/əˈpreɪzl/", pos:"n.", cn:"绩效评估", en:"a formal review of how well an employee is doing their job.", col:["annual appraisal","performance appraisal","conduct an appraisal"], ex:"Lena's annual appraisal led to a pay rise and a place on the leadership programme.", exCn:"莉娜的年度绩效评估为她带来了加薪，也让她进入了领导力培养项目。", tags:["听力","口语"], star:3 },
+  { w:"strategy", ipa:"/ˈstrætədʒi/", pos:"n.", cn:"战略；策略", en:"a plan of action designed to achieve a long-term goal.", col:["business strategy","develop a strategy","a strategy for growth"], ex:"The board agreed on a new strategy for entering the Nordic market.", exCn:"董事会商定了一项进入北欧市场的新战略。", tags:["阅读","写作"], star:3 },
+  { w:"streamline", ipa:"/ˈstriːmlaɪn/", pos:"v.", cn:"精简；使流程更高效", en:"to make a process simpler and more efficient by removing unnecessary steps.", col:["streamline processes","streamline operations","streamline the application procedure"], ex:"We streamlined the ordering process, cutting the time from order to delivery by two days.", exCn:"我们精简了订购流程，把从下单到交付的时间缩短了两天。", tags:["阅读","写作"], star:2 },
+  { w:"restructure", ipa:"/ˌriːˈstrʌktʃə(r)/", pos:"v.", cn:"重组；调整组织架构", en:"to change the structure or organisation of a company or department.", col:["restructure the business","restructure a department","restructure operations"], ex:"The retailer will restructure its regional offices to reduce overhead costs.", exCn:"这家零售商将重组其地区办事处，以降低管理费用。", tags:["阅读","听力"], star:3 },
+  { w:"recruitment", ipa:"/rɪˈkruːtmənt/", pos:"n.", cn:"招聘", en:"the process of finding and hiring new employees.", col:["recruitment drive","recruitment agency","recruitment costs"], ex:"The recruitment campaign attracted more than 300 applications for ten graduate posts.", exCn:"这次招聘活动为十个毕业生岗位吸引了300多份申请。", tags:["阅读","写作"], star:3 },
+  { w:"vacancy", ipa:"/ˈveɪkənsi/", pos:"n.", cn:"职位空缺", en:"a job that is available for someone to fill.", col:["fill a vacancy","advertise a vacancy","a vacancy for a manager"], ex:"The hotel group advertised a vacancy for a front-office supervisor on its careers website.", exCn:"这家酒店集团在其招聘网站上发布了一个前厅主管的职位空缺。", tags:["听力","口语"], star:3 },
+  { w:"shortlist", ipa:"/ˈʃɔːtlɪst/", pos:"n.", cn:"入围名单；候选人名单", en:"a list of the most suitable candidates for a job or award.", col:["draw up a shortlist","on the shortlist","a shortlist of three"], ex:"After the first round of interviews, we drew up a shortlist of four candidates.", exCn:"首轮面试后，我们拟定了一份四人入围名单。", tags:["写作","口语"], star:3 },
+  { w:"probation", ipa:"/prəˈbeɪʃn/", pos:"n.", cn:"试用期", en:"a period at the start of a new job when an employee is assessed.", col:["probation period","complete probation","pass probation"], ex:"New staff usually complete a three-month probation period before their contract is confirmed.", exCn:"新员工通常要完成三个月的试用期，之后合同才会正式确认。", tags:["听力","阅读"], star:2 },
+  { w:"redundancy", ipa:"/rɪˈdʌndənsi/", pos:"n.", cn:"裁员；冗余", en:"a situation in which a company dismisses employees because their jobs are no longer needed.", col:["redundancy programme","redundancy pay","voluntary redundancy"], ex:"The closure of the plant led to 120 redundancies, most of them in the maintenance team.", exCn:"工厂关闭导致120人被裁，其中大多数来自维修团队。", tags:["阅读","听力"], star:3 },
+  { w:"turnover", ipa:"/ˈtɜːnəʊvə(r)/", pos:"n.", cn:"人员流失率", en:"the rate at which employees leave a company and are replaced.", col:["staff turnover","high turnover","reduce turnover"], ex:"High turnover among warehouse staff has pushed up training costs.", exCn:"仓库员工的高流失率推高了培训成本。", tags:["阅读","写作"], star:3 },
+  { w:"remuneration", ipa:"/rɪˌmjuːnəˈreɪʃn/", pos:"n.", cn:"薪酬；报酬", en:"the money and other benefits that an employee receives for their work.", col:["remuneration package","annual remuneration","level of remuneration"], ex:"The role offers a competitive remuneration package, including private healthcare and a bonus scheme.", exCn:"该职位提供有竞争力的薪酬待遇，包括私人医疗保险和奖金计划。", tags:["阅读","写作"], star:2 },
+  { w:"productivity", ipa:"/ˌprɒdʌkˈtɪvəti/", pos:"n.", cn:"生产率", en:"the amount of work or goods produced in relation to the time and resources used.", col:["improve productivity","productivity growth","labour productivity"], ex:"Investing in automated packing equipment raised productivity by 15 per cent.", exCn:"投资自动化包装设备使生产率提高了15%。", tags:["阅读","写作"], star:3 },
+  { w:"output", ipa:"/ˈaʊtpʊt/", pos:"n.", cn:"产量；产出", en:"the amount of goods or work produced by a person, machine or organisation.", col:["output levels","increase output","monthly output"], ex:"The new production line reached its target output within three months.", exCn:"新生产线在三个月内达到了目标产量。", tags:["阅读","听力"], star:2 },
+  { w:"defect", ipa:"/ˈdiːfekt/", pos:"n.", cn:"缺陷；瑕疵", en:"a fault in a product that makes it unsuitable for use or sale.", col:["manufacturing defect","detect a defect","a defect in a component"], ex:"A defect in the battery component forced the company to recall 2,000 vehicles.", exCn:"电池零部件存在缺陷，迫使公司召回了2000辆汽车。", tags:["阅读","听力"], star:1 },
+  { w:"batch", ipa:"/bætʃ/", pos:"n.", cn:"一批（产品）", en:"a group of goods produced or processed together at the same time.", col:["production batch","batch number","a batch of samples"], ex:"Every batch is tested before it leaves the factory.", exCn:"每一批产品在出厂前都要经过检测。", tags:["阅读","写作"], star:2 },
+  { w:"quality control", ipa:"/ˌkwɒləti kənˈtrəʊl/", pos:"n.", cn:"质量控制", en:"the process of checking that products meet the required standard.", col:["quality control system","quality control procedures","carry out quality control"], ex:"Stricter quality control procedures reduced customer complaints by nearly a quarter.", exCn:"更严格的质量控制程序使客户投诉减少了近四分之一。", tags:["阅读","写作"], star:3 },
+  { w:"supply chain", ipa:"/səˈplaɪ tʃeɪn/", pos:"n.", cn:"供应链", en:"the network of companies and activities involved in producing and delivering a product.", col:["supply chain management","global supply chain","disruptions to the supply chain"], ex:"Port congestion in Asia disrupted the company's supply chain for several weeks.", exCn:"亚洲的港口拥堵使该公司的供应链中断了数周。", tags:["阅读","听力"], star:3 },
+  { w:"lead time", ipa:"/ˈliːd taɪm/", pos:"n.", cn:"备货时间；从下单到交付的前置时间", en:"the time between placing an order and receiving the goods.", col:["long lead time","lead time for delivery","reduce lead time"], ex:"Customers accepted a longer lead time in exchange for a lower price.", exCn:"客户接受了更长的交货周期，以换取更低的价格。", tags:["阅读","口语"], star:2 },
+  { w:"warehouse", ipa:"/ˈweəhaʊs/", pos:"n.", cn:"仓库", en:"a large building where goods are stored before they are sold or sent out.", col:["warehouse manager","warehouse space","rent a warehouse"], ex:"The company opened a new warehouse near the motorway to speed up deliveries.", exCn:"公司在高速公路附近开设了一座新仓库，以加快配送速度。", tags:["阅读","听力"], star:2 },
+  { w:"shipment", ipa:"/ˈʃɪpmənt/", pos:"n.", cn:"一批货物；装运", en:"a quantity of goods sent together to a customer.", col:["receive a shipment","a shipment of goods","delay a shipment"], ex:"The latest shipment of coffee beans was held at customs for four days.", exCn:"最新一批咖啡豆在海关被扣留了四天。", tags:["听力","口语"], star:2 },
+  { w:"customs", ipa:"/ˈkʌstəmz/", pos:"n.", cn:"海关", en:"the government department that checks goods entering or leaving a country and collects duties.", col:["pass through customs","customs clearance","customs officer"], ex:"All imported equipment must clear customs before it can be delivered to the site.", exCn:"所有进口设备都必须清关后才能运送到工地。", tags:["阅读","听力"], star:1 },
+  { w:"supplier", ipa:"/səˈplaɪə(r)/", pos:"n.", cn:"供应商", en:"a company or person that provides goods or services to another business.", col:["reliable supplier","supplier relationship","select a supplier"], ex:"We are reviewing our suppliers to see whether they can meet the new environmental standards.", exCn:"我们正在评估供应商，看他们能否达到新的环保标准。", tags:["阅读","写作"], star:3 },
+  { w:"agenda", ipa:"/əˈdʒendə/", pos:"n.", cn:"议程", en:"a list of items to be discussed at a meeting.", col:["draft an agenda","on the agenda","item on the agenda"], ex:"The chair sent out the draft agenda two days before the meeting.", exCn:"主席在会议前两天发出了议程草案。", tags:["听力","口语"], star:3 },
+  { w:"minutes", ipa:"/ˈmɪnɪts/", pos:"n. pl.", cn:"会议纪要", en:"the written record of what was discussed and decided at a meeting.", col:["take the minutes","circulate the minutes","approve the minutes"], ex:"No one volunteered to take the minutes, so the project assistant agreed to do it.", exCn:"没有人主动记录会议纪要，于是项目助理同意负责。", tags:["听力","写作"], star:3 },
+  { w:"follow up", ipa:"/ˌfɒləʊ ˈʌp/", pos:"phr. v.", cn:"跟进；采取后续行动", en:"to take further action connected with something discussed or agreed earlier.", col:["follow up a meeting","follow up on a complaint","follow up with a client"], ex:"I will follow up with the client next week to confirm the delivery date.", exCn:"我下周会跟进客户，确认交货日期。", tags:["口语","听力"], star:2 },
+  { w:"negotiate", ipa:"/nəˈɡəʊʃieɪt/", pos:"v.", cn:"谈判；洽谈", en:"to discuss something with another party in order to reach an agreement.", col:["negotiate a contract","negotiate with suppliers","negotiate a pay rise"], ex:"The union will negotiate with management over the proposed changes to shift patterns.", exCn:"工会将就拟议的轮班制度变更与管理层谈判。", tags:["口语","听力"], star:3 },
+  { w:"compromise", ipa:"/ˈkɒmprəmaɪz/", pos:"n.", cn:"妥协；折中方案", en:"an agreement in which each side accepts less than it originally wanted.", col:["reach a compromise","offer a compromise","a fair compromise"], ex:"After three hours of talks, both sides reached a compromise on the payment schedule.", exCn:"经过三小时会谈，双方就付款时间表达成了妥协。", tags:["口语","听力"], star:3 },
+  { w:"concession", ipa:"/kənˈseʃn/", pos:"n.", cn:"让步", en:"something that one side agrees to give the other side in a negotiation.", col:["make a concession","grant a concession","win a concession"], ex:"The buyer won a major concession when the seller agreed to cover the insurance costs.", exCn:"卖方同意承担保险费用，买方由此争取到一项重大让步。", tags:["口语","听力"], star:2 },
+  { w:"contract", ipa:"/ˈkɒntrækt/", pos:"n.", cn:"合同", en:"a formal legal agreement between two or more parties.", col:["sign a contract","break a contract","contract terms"], ex:"Both parties signed the contract after the legal team had checked every clause.", exCn:"法律团队核查了每一条款后，双方签署了合同。", tags:["阅读","写作"], star:3 },
+  { w:"clause", ipa:"/klɔːz/", pos:"n.", cn:"（合同）条款", en:"a particular section of a legal document such as a contract.", col:["contract clause","penalty clause","include a clause"], ex:"The contract includes a penalty clause for late delivery.", exCn:"合同包含一项针对延迟交货的罚则条款。", tags:["阅读","写作"], star:2 },
+  { w:"breach", ipa:"/briːtʃ/", pos:"n.", cn:"违约；违反", en:"an act of breaking a law, agreement or duty.", col:["breach of contract","a serious breach","breach of confidentiality"], ex:"The supplier's failure to meet the deadline was treated as a breach of contract.", exCn:"供应商未能按期交货，被视为违约。", tags:["阅读","写作"], star:3 },
+  { w:"liable", ipa:"/ˈlaɪəbl/", pos:"adj.", cn:"负有法律责任的", en:"legally responsible for something.", col:["liable for damages","liable for a debt","hold someone liable"], ex:"The haulier is liable for any loss or damage that occurs while the goods are in transit.", exCn:"货物在运输途中发生任何丢失或损坏，承运公司都负有责任。", tags:["阅读","写作"], star:2 },
+  { w:"board", ipa:"/bɔːd/", pos:"n.", cn:"董事会", en:"the group of people who are responsible for managing a company.", col:["board of directors","board meeting","appoint a board member"], ex:"The board approved the takeover bid at its monthly meeting.", exCn:"董事会在月度会议上批准了这项收购要约。", tags:["阅读","听力"], star:3 },
+  { w:"shareholder", ipa:"/ˈʃeəhəʊldə(r)/", pos:"n.", cn:"股东", en:"a person or organisation that owns shares in a company.", col:["major shareholder","shareholder value","shareholders' meeting"], ex:"Shareholders will vote on the proposed merger at the annual general meeting.", exCn:"股东将在年度股东大会上就拟议的合并进行投票。", tags:["阅读","听力"], star:3 },
+  { w:"compliance", ipa:"/kəmˈplaɪəns/", pos:"n.", cn:"合规；遵守", en:"the practice of following rules, laws and internal policies.", col:["compliance with regulations","compliance officer","ensure compliance"], ex:"The firm hired a compliance officer to ensure that all branches followed the new data rules.", exCn:"公司聘用了一名合规官，以确保所有分支机构遵守新的数据规定。", tags:["阅读","写作"], star:2 },
+  { w:"workload", ipa:"/ˈwɜːkləʊd/", pos:"n.", cn:"工作量", en:"the amount of work that a person or team has to do.", col:["heavy workload","manage a workload","reduce the workload"], ex:"After two staff left, the remaining team struggled to manage its workload.", exCn:"两名员工离职后，其余团队成员难以应付工作量。", tags:["听力","口语"], star:2 },
+  { w:"remote", ipa:"/rɪˈməʊt/", pos:"adj.", cn:"远程的；不在办公室的", en:"working or done away from the main workplace, usually by computer.", col:["remote working","remote access","a remote team"], ex:"The bank's remote working policy allows staff to work from home two days a week.", exCn:"银行的远程办公政策允许员工每周在家工作两天。", tags:["阅读","口语"], star:2 },
+  { w:"overtime", ipa:"/ˈəʊvətaɪm/", pos:"n.", cn:"加班；加班费", en:"time spent working beyond normal working hours, often paid at a higher rate.", col:["work overtime","paid overtime","overtime rate"], ex:"During the stocktake, warehouse staff worked overtime to finish the count before Friday.", exCn:"盘点期间，仓库员工加班赶在周五前完成了清点。", tags:["听力","口语"], star:2 },
+  { w:"morale", ipa:"/məˈrɑːl/", pos:"n.", cn:"士气", en:"the level of confidence and enthusiasm that a group of people feel about their work.", col:["boost morale","low morale","staff morale"], ex:"The sudden closure of the canteen did little to boost morale among employees.", exCn:"食堂突然关闭，对提升员工士气几乎没有帮助。", tags:["阅读","听力"], star:2 }
+]);
+</script>
+<script>
+window.BEC_READING = {
+  intro: "阅读与写作合场 105 分钟，其中阅读 60 分钟、52 题、6 个部分（以官方 Handbook 为准）。",
+  parts: [
+    {
+      part: 1,
+      name: "短文本理解（三选一）",
+      desc: "若干则短文本（邮件、通知、便条、广告等），每题三选一。",
+      tips: [
+        "先读题干，划出关键词（人名、时间、数字、动作），再回原文定位，不要通篇平均用力。",
+        "题干常用同义替换（paraphrase），认准意思对应，而不是看到原词就选。",
+        "留意 not、unless、only、before 等限定词，否定、条件和例外的位置往往是命题点。",
+        "用排除法：与原文重复却不回答问题、或把原文说得更绝对的选项，通常是陷阱。"
+      ]
+    },
+    {
+      part: 2,
+      name: "长文句子填空（七选六）",
+      desc: "一篇 200~300 词的商务短文，留出 6 个空，每空从 4 个句子选项中选出最合适的一句。正式考试给出 7 个句子选填 6 空，有 1 句多余。",
+      tips: [
+        "先通读全文抓主旨和行文方向，再逐空判断，不要见空就选。",
+        "盯住空前的连接词和空后的代词（this、they、such 等），指代对象往往决定答案。",
+        "注意每段首句与末句的呼应关系，补充句要能承接上文并引出下句。",
+        "选完把句子放回原文通读，检查主语、时态和逻辑是否连贯。"
+      ]
+    },
+    {
+      part: 3,
+      name: "长文阅读（四选一）",
+      desc: "一篇 250~350 词的商务文章，回答 4~5 个四选一问题，考查主旨、细节与推断。",
+      tips: [
+        "先扫题干圈出定位词；题目顺序通常与文章行文顺序一致，可边读边做。",
+        "区分事实与观点：however、although、critics argue 之后的转折与评价常是考点。",
+        "推断题必须有原文依据，选项把原文说得更绝对（always、only、guarantee）时要警惕。",
+        "问例子或数据的作用时，回看它前面的论点句，答案往往在例子之外。"
+      ]
+    },
+    {
+      part: 4,
+      name: "词汇完形（四选一）",
+      desc: "一篇 120~180 词的短文，8 个空，每空从 4 个词中选出最恰当的一项，侧重词汇辨析与搭配。",
+      tips: [
+        "先通读大意，逐空看词义、词性和固定搭配，如 pose a challenge、make a point of。",
+        "选项常是同根词或近义词，重点核对动宾搭配和介词搭配，而不是只看中文意思。",
+        "留意转折、因果、举例等信号词，它们决定空处的语义方向和态度。",
+        "填完通读一遍，检查时态、单复数和语体是否与商务语境一致。"
+      ]
+    },
+    {
+      part: 5,
+      name: "开放填空（每空一词）",
+      desc: "一篇 120~200 词的短文，8 个空，根据语法与上下文每空填入一个词。",
+      tips: [
+        "先读全文抓大意，再判断空处缺什么成分：冠词、介词、连词、代词、助动词还是关系词。",
+        "每空只填一个词，注意拼写与大小写；固定搭配和短语动词要靠平时积累。",
+        "利用上下文的并列、转折、指代关系缩小范围，再代入通读确认。",
+        "填完检查句意与语法是否成立，不要写两个词，也不要改动原文其他部分。"
+      ]
+    },
+    {
+      part: 6,
+      name: "信息匹配（配对题）",
+      desc: "阅读若干则公司或人物简介，把陈述与对应信息逐一配对。按 BEC Vantage 阅读第六部分的通行备考题型之一（信息匹配）编写，最新题型以官方 Handbook 为准。",
+      tips: [
+        "先读陈述并划出关键信息（数字、做法、结果），再回各则简介中扫读定位。",
+        "题干不会照抄原文，要抓同义表达，如 hand over 对应 sub-contract、survey 对应 ask for views。",
+        "几则简介可能都提到同一话题（如培训、搬迁），重点看各自的独特细节和最终做法。",
+        "每个选项不一定只用一次，也可能重复使用，以题干与原文的对应关系为准。"
+      ]
+    }
+  ],
+  sets: [
+    {
+      id: "r1",
+      part: 1,
+      title: "四则短文本：邮件、通知、便条与广告",
+      intro: "阅读下面四则短文本，回答 1–8 题，每题从三个选项中选出最佳答案。",
+      text: `A  Email
+
+From: Priya Nair, Operations
+To: All sales staff
+Subject: Thursday's sales briefing — change of venue
+
+The sales briefing on Thursday 14 May will no longer take place in the Harbour Room, as a routine maintenance check there has been brought forward. Please go straight to the Riverside Suite on the fourth floor for the 9.30 start; coffee will be served there from 9.15. The briefing will finish at 11.30 as planned. Anyone who has arranged client visits for Thursday afternoon should contact me before Wednesday lunchtime so that we can adjust the diary.
+
+B  Notice
+
+STAFF CAR PARK — RESURFACING WORKS
+
+The staff car park at the rear of the building will be closed from Monday 2 June to Friday 6 June for resurfacing. During this period, staff who normally drive to work may use the visitor car park on Mill Street. Spaces there are limited, so please book a daily space with Reception by 4 p.m. the day before. Drivers are asked not to park in the loading bay, even briefly, as deliveries arrive throughout the morning. The works are expected to finish before the busiest trading week of the year.
+
+C  Note
+
+Anna,
+
+The printer in the marketing cupboard has run out of toner again. The engineer cannot come until Friday, so please send anything urgent to our Leeds branch for printing — their courier leaves at 2 p.m. each day. I have ordered replacement toner for the accounts printer instead. That one is working, but it is shared, so use it only if the Leeds option is not practical.
+
+Tom
+
+D  Advert
+
+EASTGATE BUSINESS CENTRE — HOT-DESK OFFER
+
+Flexible workspace in the city centre, available Monday to Friday, 8 a.m. to 7 p.m. Monthly membership includes high-speed internet, two hours of meeting-room use each week and access to a virtual reception service. There is no long-term contract; members pay a one-off joining fee of £45. Print credit is not included, but members receive 20% off all printing produced on site. To arrange a visit, call 01632 960 118 — tours run at 10 a.m. and 3 p.m. on weekdays.`,
+      questions: [
+        {
+          q: "Why has the sales briefing been moved?",
+          options: [
+            "A maintenance check is taking place in the original room.",
+            "The Riverside Suite has been enlarged for the meeting.",
+            "The number of staff attending has risen."
+          ],
+          answer: 0,
+          explain: "首句说明原场地 Harbour Room 的例行维修检查提前，因此改到 Riverside Suite；B 的扩建、C 的人数增加均未提及。"
+        },
+        {
+          q: "What should staff with Thursday afternoon client visits do?",
+          options: [
+            "Cancel the visits and stay for the briefing.",
+            "Inform Priya before Wednesday lunchtime.",
+            "Move their visits to the Riverside Suite."
+          ],
+          answer: 1,
+          explain: "末句要求有周四下午客户拜访安排的人周三午餐前联系 Priya，以便调整日程；并非取消拜访或改去 Riverside Suite。"
+        },
+        {
+          q: "What must drivers do to use the Mill Street car park?",
+          options: [
+            "Collect a permit from Reception when they arrive.",
+            "Pay a daily charge at the barrier.",
+            "Reserve a space with Reception the day before."
+          ],
+          answer: 2,
+          explain: "通知说 Mill Street 访客车位有限，须提前一天 16:00 前向 Reception 预订；A 现场领证、B 到场缴费均无依据。"
+        },
+        {
+          q: "Why does the notice mention the loading bay?",
+          options: [
+            "It is needed for deliveries each morning.",
+            "It will be resurfaced at the same time.",
+            "It has been reserved for visitors."
+          ],
+          answer: 0,
+          explain: "通知禁止在卸货区停车，哪怕只是短暂停放，因为上午陆续有货送到；B 的施工范围、C 的访客专用都未提及，故选 A。"
+        },
+        {
+          q: "What is the problem with the marketing printer?",
+          options: [
+            "Its engineer visit has been cancelled.",
+            "It has run out of toner.",
+            "It has been moved to the Leeds branch."
+          ],
+          answer: 1,
+          explain: "便条首句说明市场部打印机墨粉再次用完；工程师要到周五才能来，并未取消，打印机也没有搬去利兹，A、C 均无依据，因此选 B。"
+        },
+        {
+          q: "What does Tom say about the accounts printer?",
+          options: [
+            "It will be repaired on Friday.",
+            "Its toner is expected to arrive today.",
+            "It can be used only if printing in Leeds is impractical."
+          ],
+          answer: 2,
+          explain: "末句说财务部打印机虽能用但为共用，仅在去利兹打印不方便时才用；A 的周五维修、B 的当天到货均无依据，故选 C。"
+        },
+        {
+          q: "What is included in the monthly membership?",
+          options: [
+            "A 20% discount on the joining fee.",
+            "Two hours of meeting-room use per week.",
+            "A monthly allowance of print credit."
+          ],
+          answer: 1,
+          explain: "广告说明月费含每周两小时会议室和虚拟前台；打印仅八折、不含免费额度，入会费是一次性 £45，没有折扣。"
+        },
+        {
+          q: "How can a prospective member arrange a visit?",
+          options: [
+            "By calling to book a weekday tour.",
+            "By paying the joining fee online first.",
+            "By arriving at 10 a.m. or 3 p.m. at weekends."
+          ],
+          answer: 0,
+          explain: "结尾要求致电预约，参观在工作日 10:00 与 15:00 进行；B 的先缴费、C 的周末参观均与广告不符。"
+        }
+      ]
+    },
+    {
+      id: "r2",
+      part: 2,
+      title: "快闪店：短期租约的长期收益",
+      intro: "阅读下文，为每个空选出最合适的句子。",
+      text: `Pop-up shops have moved from novelty to a regular feature of the high street. For growing businesses, a short-term lease can be an affordable way to test a new location or product range without committing to a long contract. [gap] In many cases, the experience provides more useful feedback than a conventional market-research report.
+
+Choosing the right site is critical. A pop-up needs a steady flow of passing trade, so a pitch beside a busy station or an established retailer often works better than a quieter site with lower rent. [gap] Before signing, check what the rent covers: some landlords charge extra for utilities, waste collection or evening security, and these costs quickly reduce the margin on a short lease. [gap]
+
+Presentation matters, too. Shoppers tend to judge a temporary space more harshly than a permanent one, so it is worth investing in clear signage and a welcoming entrance. [gap] Staff should be briefed to ask visitors where they heard about the shop, as this information helps the business decide which marketing channels to use in future.
+
+[gap] Weekly sales figures alone rarely explain slow trading; observing how customers move around the space can reveal whether the layout or the product display is the real problem. A simple change, such as moving the most popular items to the front of the shop, can make a noticeable difference.
+
+Finally, plan the exit as carefully as the opening. [gap] A well-run pop-up should leave behind two things: a list of customers who have agreed to be contacted, and a clearer idea of which locations could support a permanent branch.`,
+      questions: [
+        {
+          q: "空（1）",
+          options: [
+            "It also allows the owner to watch real customers spend real money over several weeks.",
+            "For this reason, most retailers now refuse to sign any lease shorter than five years.",
+            "Permanent stores, by contrast, never need to test a new product range.",
+            "The main drawback is that temporary shops cannot display goods to the public."
+          ],
+          answer: 0,
+          explain: "空后说这种体验比传统市场调研更有用，指的正是短租期间观察真实顾客；B 与短租建议相反，C 绝对化，D 与快闪店公开营业的事实矛盾。"
+        },
+        {
+          q: "空（2）",
+          options: [
+            "Landlords are usually willing to reduce the rent for a longer lease.",
+            "A cheap site may attract too few shoppers to cover the cost of fitting it out.",
+            "A permanent location is therefore always preferable for a new brand.",
+            "As a result, pop-ups rarely need any staff at all."
+          ],
+          answer: 1,
+          explain: "空格承上“位置要有人流”，启下“签约前看清租金包含什么”，讲的是低价偏僻铺位的风险；A 讲长租，C、D 偏离“人流与租金”的权衡。"
+        },
+        {
+          q: "空（3）",
+          options: [
+            "As a result, longer leases always work out cheaper in the end.",
+            "Most landlords, however, include these services free of charge.",
+            "Asking for a written breakdown before signing will help avoid unpleasant surprises later.",
+            "Security costs are normally the largest expense for a pop-up."
+          ],
+          answer: 2,
+          explain: "前句提醒额外费用会压缩利润，此处应建议签约前索要费用明细；A 的 always 绝对化，B 与“额外收费”矛盾，D 的比较无依据。"
+        },
+        {
+          q: "空（4）",
+          options: [
+            "Visitors are also more likely to buy something if the entrance is clearly marked.",
+            "Permanent stores, on the other hand, need far less attention to their layout.",
+            "Most shoppers prefer to browse without speaking to anyone.",
+            "Trained staff can turn a casual visitor into a sale while collecting useful information."
+          ],
+          answer: 3,
+          explain: "后句安排员工询问顾客从何得知本店并记录信息，只有训练有素的员工既能促成销售又能收集信息；A 谈入口标识，C 与后句矛盾。"
+        },
+        {
+          q: "空（5）",
+          options: [
+            "Sales figures are the only reliable measure of a pop-up's success.",
+            "Watching how shoppers behave in the space can be just as revealing as counting what they buy.",
+            "Most temporary shops fail because their products are too expensive.",
+            "Staff should be told never to change the layout once the shop is open."
+          ],
+          answer: 1,
+          explain: "后句说单靠每周销售数字难以解释生意冷清，观察顾客在店内的动线才能发现问题，与此句呼应；A 的 only 与后文矛盾，D 与“可调整陈列”矛盾。"
+        },
+        {
+          q: "空（6）",
+          options: [
+            "Decide in advance where unsold stock will go and how regular customers will be told about future plans.",
+            "Leaving the premises early is rarely worth negotiating with the landlord.",
+            "Pop-ups that close quietly usually damage the parent brand.",
+            "A permanent branch requires a much larger marketing budget."
+          ],
+          answer: 0,
+          explain: "本段讲有序收尾，后句列出的两样东西是顾客名单与选址判断，因此这里应提前安排余货去向并告知老顾客；B、C、D 均未呼应。"
+        }
+      ]
+    },
+    {
+      id: "r3",
+      part: 3,
+      title: "年度考核该换了吗？",
+      intro: "阅读文章，回答 1–5 题，每题从四个选项中选出最佳答案。",
+      text: `For years, the annual appraisal was the centrepiece of staff development in many organisations. Managers would set aside a morning, prepare a lengthy form and review the previous twelve months in a single meeting. Yet research suggests that this once-a-year conversation often fails to change anything. Employees leave the room with a rating, a few general comments and little idea of what to do differently on Monday morning.
+
+A growing number of firms have therefore replaced the annual review with shorter, more frequent check-ins. In some companies, managers and staff now meet for twenty minutes each month to discuss progress on specific tasks. The aim is not to add another meeting to the calendar but to make feedback part of everyday work. Supporters argue that this approach catches problems earlier and gives employees a clearer sense of how their contribution fits into the wider business.
+
+Critics, however, warn against treating check-ins as a simple replacement. If managers have not been trained to give honest and specific feedback, frequent meetings can become just as routine as the annual form. There is also a practical risk: busy managers may postpone the talks or cancel them altogether during peak periods. For this reason, several firms have introduced a short written record of each check-in, not as a bureaucratic exercise but as a way of showing that the conversation matters.
+
+The early evidence is encouraging. One mid-sized engineering company that made the change reported that staff were more likely to raise problems informally, and that managers were better at spotting when someone needed extra support. But the company has been careful not to claim that the new system caused these improvements, as a change in leadership style was made at the same time. What the experiment does show is that regular feedback works only when managers are willing to listen — and that employees will rarely speak honestly if nothing ever comes of the conversation.`,
+      questions: [
+        {
+          q: "What does the writer identify as the main weakness of the traditional annual appraisal?",
+          options: [
+            "Managers find the form difficult to prepare.",
+            "Staff receive little guidance on how to improve their work.",
+            "It takes managers too long to review a whole year.",
+            "Employees are not given a performance rating."
+          ],
+          answer: 1,
+          explain: "首段说员工离开时只带着评分和泛泛评语，不清楚周一该怎么做，即缺少改进指引；A、C 的“难填、耗时”未提，D 与“给了评分”相反。"
+        },
+        {
+          q: "What is the main purpose of the monthly check-ins?",
+          options: [
+            "To cut the number of meetings managers have to attend.",
+            "To replace the annual pay review.",
+            "To make feedback a normal part of working life.",
+            "To give staff more detailed written reports."
+          ],
+          answer: 2,
+          explain: "第二段明确说目的不是多开一个会，而是让反馈成为日常工作的一部分；A 是曲解，B 的薪酬回顾、D 的书面报告都不是月会目的。"
+        },
+        {
+          q: "Why do some companies keep a short written record of each check-in?",
+          options: [
+            "Because managers are legally required to keep one.",
+            "To make the new process as formal as the old appraisal.",
+            "To provide evidence for future pay decisions.",
+            "To show that the conversation is taken seriously."
+          ],
+          answer: 3,
+          explain: "第三段末说明记录并非官僚程序，而是表明这次谈话受重视；A 的法律要求、C 的加薪依据原文没有，B 与“不是官僚形式”矛盾。"
+        },
+        {
+          q: "What does the example of the engineering company suggest?",
+          options: [
+            "Staff communication improved for more than one reason.",
+            "Regular feedback by itself guarantees better performance.",
+            "The company had decided to replace its leadership team.",
+            "Managers became less willing to listen to staff."
+          ],
+          answer: 0,
+          explain: "第四段说公司同期还调整了领导风格，因此不把改善全归于新制度，暗示原因不止一个；B 的 guarantees 绝对化，C、D 均属误读。"
+        },
+        {
+          q: "What is the writer's conclusion?",
+          options: [
+            "The annual appraisal should be abolished at once.",
+            "Written records are essential to regular feedback.",
+            "Feedback only works when managers listen and act on it.",
+            "Employees should be rewarded for attending check-ins."
+          ],
+          answer: 2,
+          explain: "末句强调反馈只有在管理者愿意倾听、谈话有下文时才有效；A 的“立即废除”过度，B 与记录非官僚的说法不符，D 原文未提。"
+        }
+      ]
+    },
+    {
+      id: "r4",
+      part: 4,
+      title: "搬进更小的办公室",
+      intro: "阅读短文，为每个空选出最恰当的一项。",
+      text: `Moving to smaller premises can cut costs dramatically, but it can also [gap] a serious challenge to staff morale. When the decision was announced, employees at one firm were understandably [gap] about the loss of their own desks and the familiar routine built around them. The directors responded by [gap] a series of lunchtime meetings at which staff could raise questions. They also [gap] that the new office was closer to the station, a change most people welcomed. Although a few employees continued to [gap] the move, the majority accepted it once they had seen the plans. The company's experience shows that [gap] communication is essential. It is equally important to start planning well in advance and to keep staff [gap] of each stage. Above all, managers should avoid making promises they may be unable to [gap].`,
+      questions: [
+        {
+          q: "空（1）",
+          options: ["propose", "put", "pose", "give"],
+          answer: 2,
+          explain: "pose a challenge 是固定搭配，意为“构成挑战”；propose 后直接跟 challenge 语义不通，put 与 give 也不这样搭配。"
+        },
+        {
+          q: "空（2）",
+          options: ["anxious", "eager", "curious", "grateful"],
+          answer: 0,
+          explain: "员工失去专属座位，情绪应是担忧，be anxious about 表示“对……感到焦虑”；eager 与 grateful 语境相反，curious 不合逻辑。"
+        },
+        {
+          q: "空（3）",
+          options: ["doing", "giving", "taking", "running"],
+          answer: 3,
+          explain: "run a meeting 表示“组织、主持会议”；do、give、take 都不与 meeting 构成这个意义的搭配。"
+        },
+        {
+          q: "空（4）",
+          options: ["pointed out", "put out", "turned out", "gave out"],
+          answer: 0,
+          explain: "point out that... 意为“指出、说明”；put out 常指“熄灭、发布”，turn out 与 give out 也不能这样接 that 从句。"
+        },
+        {
+          q: "空（5）",
+          options: ["object", "react", "respond", "oppose"],
+          answer: 3,
+          explain: "oppose 是及物动词，直接带宾语表示“反对”；object 后须加 to，react 与 respond 也要接 to，都不能直接跟 the move。"
+        },
+        {
+          q: "空（6）",
+          options: ["interior", "inward", "internal", "inner"],
+          answer: 2,
+          explain: "internal communication 是固定搭配，指公司内部沟通；interior 多指建筑内部，inward 与 inner 表示方向或心理上的“内”。"
+        },
+        {
+          q: "空（7）",
+          options: ["known", "informed", "said", "told"],
+          answer: 1,
+          explain: "keep sb informed of sth 意为“让某人随时了解某事”；known 不用于此结构，said 与 told 也不符合 keep sb + 过去分词 的搭配。"
+        },
+        {
+          q: "空（8）",
+          options: ["keep", "make", "hold", "take"],
+          answer: 0,
+          explain: "keep a promise 意为“履行承诺”，与 unable to 呼应；make a promise 是“许下承诺”，与 unable 矛盾，hold 与 take 不与 promise 搭配。"
+        }
+      ]
+    },
+    {
+      id: "r5",
+      part: 5,
+      type: "fill",
+      title: "参加贸易展前的准备",
+      intro: "阅读短文，在每个空填入一个合适的单词（每空一词）。",
+      text: `Exhibiting at a trade fair can be an excellent way for a small company to reach new customers, but careful preparation is essential. Before booking a stand, decide exactly ____ you hope to achieve. Some firms attend mainly to sell products, while others are more interested ____ making contacts. Once your aims are clear, choose a stand large enough to display your range, but not so large ____ it swallows your budget. Staff should be trained to approach visitors politely rather than wait ____ them to ask questions. It also helps to offer something visitors can take away, such as a brochure ____ contains a clear description of your services. After the event, follow ____ every enquiry within two working days; ____ you do so promptly, the visitor will probably go elsewhere. Finally, hold a short meeting to discuss ____ went well and what should be changed next time.`,
+      questions: [
+        {
+          q: "空（1）",
+          type: "fill",
+          answers: ["what"],
+          explain: "空处引导宾语从句并在从句中作 achieve 的宾语，指“希望达成什么”，用 what；how 不能充当宾语，which 缺少选择范围。"
+        },
+        {
+          q: "空（2）",
+          type: "fill",
+          answers: ["in"],
+          explain: "be interested in doing sth 是固定搭配，表示“对做某事感兴趣”；其余介词都不与 interested 搭配。"
+        },
+        {
+          q: "空（3）",
+          type: "fill",
+          answers: ["that"],
+          explain: "so + 形容词 + that 引导结果状语从句，表示“大到会吞掉预算”；此处不是比较结构，不能用 as 或 than。"
+        },
+        {
+          q: "空（4）",
+          type: "fill",
+          answers: ["for"],
+          explain: "wait for sb to do sth 是固定结构，意为“等待某人做某事”；空格后是 them to ask，缺少介词 for，其余介词不合搭配。"
+        },
+        {
+          q: "空（5）",
+          type: "fill",
+          answers: ["which", "that"],
+          explain: "先行词 brochure 指物，关系代词在从句中作主语，用 which 或 that 均可；what 不能引导定语从句，who 只指人。"
+        },
+        {
+          q: "空（6）",
+          type: "fill",
+          answers: ["up"],
+          explain: "follow up 是动词短语，意为“跟进、追查（询问或订单）”；此处需要副词 up 与 follow 构成固定搭配。"
+        },
+        {
+          q: "空（7）",
+          type: "fill",
+          answers: ["unless"],
+          explain: "句意为“除非你及时跟进，否则顾客很可能转向别处”。unless 相当于 if...not；填 if 会使逻辑相反。"
+        },
+        {
+          q: "空（8）",
+          type: "fill",
+          answers: ["what"],
+          explain: "discuss 后接宾语从句，从句缺少主语且指“哪些事进展顺利”，用 what；that 不充当成分，which 需有选择范围。"
+        }
+      ]
+    },
+    {
+      id: "r6",
+      part: 3,
+      title: "免退货的真实成本",
+      intro: "阅读文章，回答 1–5 题，每题从四个选项中选出最佳答案。",
+      text: `Online retailers have long treated free returns as a powerful selling point. Customers can order several sizes, try them at home and send back whatever does not fit. Yet a number of companies are now questioning whether the policy is worth its cost. Research suggests that each return can cost a retailer several times as much as the original delivery, once transport, inspection and repackaging are taken into account. Worse still, a large share of returned items cannot be resold at full price.
+
+Some businesses have responded by charging a small fee for returns. The risk is obvious: shoppers may simply move to a competitor that offers the service for nothing. One clothing company found a less direct solution. Instead of a flat fee, it offered free returns to customers who collected their orders from a local shop. The arrangement suited both sides: customers saved money, and the company reduced the time its vans spent delivering to individual homes.
+
+Others are tackling the problem at the source. Detailed size guides, customer reviews and photographs taken from several angles all help shoppers choose correctly the first time. Some firms have gone further, using software to identify customers who repeatedly order and return large quantities. Those customers may be offered advice on sizing rather than being penalised, because a ban would almost certainly damage the relationship.
+
+None of these measures removes returns entirely, nor should it. A fair returns policy still encourages people to buy in the first place, and a customer whose complaint is handled well is often more loyal afterwards. The lesson is not that returns should be discouraged, but that retailers must understand the true cost of every option they offer — and design their policies around that figure rather than simply copying what competitors do.`,
+      questions: [
+        {
+          q: "What is the main problem with free returns described in the first paragraph?",
+          options: [
+            "Customers deliberately order the wrong size.",
+            "Returned goods are often damaged in transit.",
+            "The cost of handling a return can far exceed the original delivery cost.",
+            "Deliveries to customers take longer than promised."
+          ],
+          answer: 2,
+          explain: "首段说计入运输、检查与重新包装后，一次退货的成本可达原配送的数倍，C 是同义概括；A 的故意、B、D 均未提及。"
+        },
+        {
+          q: "What did the clothing company do?",
+          options: [
+            "It charged a flat fee for all returns.",
+            "It offered free returns for orders collected from a local shop.",
+            "It reduced the prices of all its clothing.",
+            "It stopped accepting returns from online orders."
+          ],
+          answer: 1,
+          explain: "第二段先说并非统一收费，而是对到本地店铺取货的顾客免收退货费；A 与 Instead of a flat fee 矛盾，C、D 属过度推断。"
+        },
+        {
+          q: "What does the writer say about customers who return large quantities?",
+          options: [
+            "They are usually banned from ordering again.",
+            "They pay a higher delivery charge.",
+            "They are encouraged to collect orders from a shop.",
+            "They are given advice rather than punished."
+          ],
+          answer: 3,
+          explain: "第三段末说这类顾客会被提供尺码建议而非受罚，因为禁止会损害关系；A 与原文相反，B、C 在文中没有依据。"
+        },
+        {
+          q: "Why does the writer mention a customer whose complaint is handled well?",
+          options: [
+            "To show that good service can turn a problem into greater loyalty.",
+            "To argue that complaints are more common than returns.",
+            "To suggest that most returns are caused by poor service.",
+            "To explain why returns should be discouraged."
+          ],
+          answer: 0,
+          explain: "第四段用该例说明投诉处理得好会让顾客更忠诚，从而支持公平退货仍有价值；B、C、D 都误解了论证方向，故选 A。"
+        },
+        {
+          q: "What is the writer's main message in the final paragraph?",
+          options: [
+            "Retailers should copy the returns policies of their rivals.",
+            "Retailers should understand the real cost of each option and base policy on it.",
+            "Returns should be discouraged wherever possible.",
+            "Customers should pay a fee for every return."
+          ],
+          answer: 1,
+          explain: "末段不是劝退退货，而是要求零售商弄清每项选择的真实成本并据此设计政策；A 被明确否定，C、D 与作者态度相反。"
+        }
+      ]
+    },
+    {
+      id: "r7",
+      part: 4,
+      title: "放权要放得放心",
+      intro: "阅读短文，为每个空选出最恰当的一项。",
+      text: `Many managers find it hard to hand work to others, partly because they believe nobody can do it as well as they can. When a manager [gap] to delegate, however, the consequences are rarely positive: the manager becomes overloaded and staff feel their skills are being [gap]. Effective delegation starts with choosing the right person. It is not simply a [gap] of passing on the dullest tasks; staff develop faster when they are given work that [gap] them. The manager should explain what must be achieved, but allow the employee to decide how to do it. Regular check-ins [gap] a useful purpose, provided they are supportive rather than suspicious. If something goes wrong, the manager should resist the [gap] to take the task back. A better response is to discuss what happened and agree a [gap] of action. Above all, successful managers [gap] their own success by the progress of the people they develop.`,
+      questions: [
+        {
+          q: "空（1）",
+          options: ["avoids", "insists", "fails", "manages"],
+          answer: 2,
+          explain: "fail to do sth 表示“未能做某事”，与经理负荷过重、员工技能被浪费的后果一致；avoid 须接动名词，insist 也不能接 to do，manage to 语义相反。"
+        },
+        {
+          q: "空（2）",
+          options: ["missed", "wasted", "cancelled", "refused"],
+          answer: 1,
+          explain: "员工感到技能被浪费，wasted 与 skills 搭配自然；missed、cancelled、refused 与 skills 搭配都不合语义。"
+        },
+        {
+          q: "空（3）",
+          options: ["matter", "situation", "condition", "state"],
+          answer: 0,
+          explain: "a matter of doing sth 意为“做某事的问题”，此处说委派不只是把最枯燥的工作推出去；其余三词不能构成该搭配。"
+        },
+        {
+          q: "空（4）",
+          options: ["expands", "enlarges", "extends", "stretches"],
+          answer: 3,
+          explain: "stretch sb 指给某人富有挑战性的工作以促使其成长；expand、enlarge、extend 多用于物体、面积或时间，不用于人。"
+        },
+        {
+          q: "空（5）",
+          options: ["give", "perform", "serve", "make"],
+          answer: 2,
+          explain: "serve a purpose 是固定搭配，意为“有某种作用”；give、perform、make 都不与 purpose 构成这个搭配。"
+        },
+        {
+          q: "空（6）",
+          options: ["intention", "temptation", "ambition", "attention"],
+          answer: 1,
+          explain: "resist the temptation to do sth 意为“抵制做某事的诱惑”；intention、ambition 与 resist 连用不合逻辑，attention 也不构成该搭配。"
+        },
+        {
+          q: "空（7）",
+          options: ["course", "plan", "route", "path"],
+          answer: 0,
+          explain: "a course of action 是固定搭配，意为“行动方案”；plan、route、path 都不能用于这个习语，此处指商定下一步怎么补救。"
+        },
+        {
+          q: "空（8）",
+          options: ["count", "measure", "value", "weigh"],
+          answer: 1,
+          explain: "measure success by... 是自然搭配，意为“以……衡量成功”；count、value、weigh 虽可接 by，但与 measure 相比不够地道。"
+        }
+      ]
+    },
+    {
+      id: "r8",
+      part: 6,
+      title: "信息匹配：四家快速扩张的公司",
+      intro: "把下面 8 条陈述与对应的公司（A–D）匹配起来。",
+      text: `Four growing companies explain how they managed a period of rapid expansion.
+
+A  Harlow & Webb (accountancy)
+We grew from twelve to thirty staff in under two years. Our first move was to hire experienced accountants through a recruitment agency, but the real breakthrough was a training scheme for school leavers. Existing staff took on the role of mentors, which sharpened their own leadership skills. We also relocated to a larger office, but only after surveying employees about what they wanted from the new premises.
+
+B  Fresh Route (food delivery)
+We expanded our delivery area into two neighbouring towns. The main challenge was keeping our standards consistent. We now hold a fifteen-minute meeting every morning to review complaints and delivery times, and every new driver spends a day working alongside a senior colleague before going out alone.
+
+C  Kestrel Design (graphic design)
+Growth forced us to divide the studio into three teams, each responsible for its own clients and budget. We worried that clients might feel passed between teams, so we appointed a client manager for every account. Financially, we avoided bank loans; instead, we staggered the purchase of new computers over eighteen months.
+
+D  Mason's Bakery
+Demand from a local supermarket nearly doubled our orders. Rather than building a second kitchen, we decided to sub-contract part of the celebration-cake production to another bakery we trusted. We also asked the supermarket for longer delivery deadlines, which gave us more room to plan.`,
+      questions: [
+        {
+          q: "Some experienced employees improved their leadership skills by coaching younger recruits.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 0,
+          explain: "A 段说在职员工担任导师带应届生，同时磨炼了自身的领导能力；B 段的新司机跟车只是熟悉业务，并非培养领导力。"
+        },
+        {
+          q: "The company asked its staff for their views before choosing new premises.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 0,
+          explain: "A 段末说搬到更大的办公室之前，就新办公室的需求调查了员工意见；其余三家均未提到搬迁计划或事先征求员工看法，故选 A。"
+        },
+        {
+          q: "The company reviews customer complaints and delivery performance every morning.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 1,
+          explain: "B 段每天上午开十五分钟会议，查看投诉与送货时间，与 every morning 对应；其他段落没有这种每日例会。"
+        },
+        {
+          q: "New employees work with a more experienced colleague before working on their own.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 1,
+          explain: "B 段说新司机先与资深同事一起工作一天，然后才单独出车；其余段落都没有安排新员工跟岗学习，故选 B。"
+        },
+        {
+          q: "The company divided its work into teams responsible for their own budgets.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 2,
+          explain: "C 段把工作室分成三个团队，各自负责客户与预算；A 段只是扩招和换办公室，D 段则是外包部分生产，故选 C。"
+        },
+        {
+          q: "The company paid for new equipment gradually instead of borrowing money.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 2,
+          explain: "C 段明确避开银行贷款，把新电脑的采购分摊到十八个月，对应“逐步购置设备而不借贷”，其他段落没有类似做法，故选 C。"
+        },
+        {
+          q: "Part of the production was given to another company rather than expanding its own site.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 3,
+          explain: "D 段没有另建厨房，而是把部分庆典蛋糕生产外包给可信赖的面包店；C 段只是延后购买电脑，不是外包生产，故选 D。"
+        },
+        {
+          q: "A major customer agreed to longer deadlines, giving the company more time to plan.",
+          options: ["Harlow & Webb", "Fresh Route", "Kestrel Design", "Mason's Bakery"],
+          answer: 3,
+          explain: "D 段向本地超市申请延长交货期限，从而有更多时间统筹；major customer 对应 supermarket，其他段落没有此内容。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script>
+window.BEC_LISTENING = {
+  note: "听力约 40 分钟、30 题、3 个部分；本站没有真题音频，以下用「文字稿」练听力的信息抓取，正式练习请用真题集音频。",
+  parts: [
+    {
+      part: 1,
+      name: "短对话三选一",
+      desc: "Part 1 共 12 题，录音为若干段短对话，每段约 30 秒，对应一个三选一问题。录音只放两遍，答案通常出现在对话后段，注意数字、时间和说话人的最终决定。",
+      tips: [
+        "先读题干和三个选项，圈出时间、数字、人名等关键词，再听录音。",
+        "留意 er、well、actually 之后的改口，最终决定往往在 however、but、I'll go with 之后。",
+        "数字可能先给原价再改折扣或日期，听到两个数字时先记下来再判断。",
+        "正确选项常换个说法出现，听到原词反复出现反而要多核对一句。"
+      ]
+    },
+    {
+      part: 2,
+      name: "信息填空",
+      desc: "Part 2 共 10 空，录音为一段独白或电话留言，每空填一个词或一个数字。答案按听到的词填写；本组练习选段设 8 空，用作方法示例。注意大小写、单复数和日期写法。",
+      tips: [
+        "读题时判断每空要填的是数字、日期、人名、地名还是普通名词。",
+        "录音只放两遍：第一遍抓框架和顺序，第二遍补细节并核对拼写。",
+        "留意修正信号 such as sorry、actually、not... but，以修正后的信息为准。",
+        "答题卡只写一个词或一个数字，不要把冠词、介词一起填进去。"
+      ]
+    },
+    {
+      part: 3,
+      name: "长对话或独白多选",
+      desc: "Part 3 共 8 题，录音为一段较长访谈或独白，每段对应 6 至 8 个三选一或匹配题。信息密度高，常考原因、态度、转折和未来计划。",
+      tips: [
+        "先浏览全部题干，预判录音话题和可能出现的同义替换。",
+        "听到 because、that's why、the real reason 时集中注意力，原因题多在此处。",
+        "区分已经做的事和打算做的事，注意时态与 at first、then、after that 等信号。",
+        "每听完一题就定下答案，不要因为上一题没听清而停住，避免连丢信息。"
+      ]
+    }
+  ],
+  sets: [
+    {
+      id: "l1",
+      part: 1,
+      title: "地区产品发布会筹备",
+      audioNote: "（无音频，以下为录音文字稿）",
+      script: "PRIYA: Tom, thanks for coming in early. I want to check the North region launch before I sign off the budget.\nTOM: Of course. Er, the hotel quoted twelve thousand pounds, but offered a ten per cent discount if we confirm by Friday.\nPRIYA: So that's ten thousand eight hundred?\nTOM: That's right.\nPRIYA: Good. Now the guest list — we agreed on eighty delegates?\nTOM: We did, but the sales director wants fifteen more seats for partners.\nPRIYA: Let's hold it at eighty. We can invite partners to dinner instead.\nTOM: Fine. The dinner's in the garden room, but it only holds sixty.\nPRIYA: Then let's keep the dinner to sixty, not eighty. And the badges, Tom. Last time they arrived on the morning of the event.\nTOM: I know, my fault. I've ordered them; the print shop says they'll be ready by Wednesday, three days before the launch. I'll collect them.\nPRIYA: Excellent. And who's giving the closing speech?\nTOM: The managing director wanted to, but she's flying to Dublin that afternoon. She's suggested asking the finance director instead. I'll ask her this afternoon.\nPRIYA: Good idea. And parking — do delegates have to pay?\nTOM: No. The hotel's changed its policy. Just send their registration numbers in advance.\nPRIYA: I'll put that in the joining instructions.",
+      questions: [
+        {
+          q: "What discount has the hotel offered if the launch event is confirmed by Friday?",
+          options: ["Twelve per cent", "Ten per cent", "Twenty per cent"],
+          answer: 1,
+          explain: "酒店提出周五前确认可享九折优惠，即减免百分之十；原报价一万二千英镑是干扰信息，并非折扣比例。"
+        },
+        {
+          q: "How many delegates will attend the launch event itself?",
+          options: ["Sixty", "Eighty", "Ninety-five"],
+          answer: 1,
+          explain: "Priya 决定主会场先按八十人规模；销售总监想增加的十五名合作伙伴只参加晚宴，不增加发布会名额。"
+        },
+        {
+          q: "Why does Priya limit the evening dinner to sixty people?",
+          options: ["The hotel's garden room only holds sixty.", "The catering budget has been cut.", "Partners are not invited to dinner."],
+          answer: 0,
+          explain: "Tom 指出花园厅最多容纳六十人，所以 Priya 把晚宴人数定为六十而非八十；合作伙伴其实可以参加晚宴。"
+        },
+        {
+          q: "Who has been asked to give the closing speech?",
+          options: ["The managing director", "The sales director", "The finance director"],
+          answer: 2,
+          explain: "总经理当天下午飞都柏林，于是建议改请财务总监；财务总监尚未答应，Tom 下午会打电话确认。"
+        },
+        {
+          q: "When does Tom expect the badges to be ready?",
+          options: ["On the morning of the event", "On Wednesday, three days before the event", "On Friday, two days before the event"],
+          answer: 1,
+          explain: "Tom 说印刷店答应周三交货，距发布日还有三天，他会亲自去取；他特意提到上次徽章到货太晚。"
+        },
+        {
+          q: "What must delegates do about parking?",
+          options: ["Pay for parking at reception", "Give their car registration numbers in advance", "Park at the Reading office"],
+          answer: 1,
+          explain: "酒店更改政策后代表不用付停车费，但需提前把车牌号报给主办方登记；Reading 办公室是另一段对话中的地点。"
+        }
+      ]
+    },
+    {
+      id: "l2",
+      part: 1,
+      title: "夏季宣传册重印",
+      audioNote: "（无音频，以下为录音文字稿）",
+      script: "MARTINA: David? It's Martina from Hawthorn Holidays. Er, I'm calling about the summer brochure reprint.\nDAVID: Hi, Martina. Yes, I've got the job here. Um, we quoted for twenty thousand copies, didn't we?\nMARTINA: That's right. But, er, we've had a change of plan. We'd like fifteen thousand instead, and we need them a week earlier — by the twenty-eighth of April, not the fifth of May.\nDAVID: The twenty-eighth... that's tight. We can do it, but there'll be an express charge of, er, three hundred and fifty pounds.\nMARTINA: And the unit price stays the same?\nDAVID: For the printing, yes — sixty pence a copy. But we normally ask for a fifty per cent deposit on reprints. Could you send that by Friday?\nMARTINA: I'll try. Who do I make it out to?\nDAVID: Same as before — Meridian Press Limited. Oh, and Martina — the cover. Last time you asked for a matte finish, but the proof you approved this time is glossy. Which do you want?\nMARTINA: Glossy is fine. Actually, no — matte looks more upmarket. Let's keep matte.\nDAVID: Matte it is. Now, delivery: to your office in Reading, or the warehouse in Slough?\nMARTINA: Slough, please. The Reading office has no loading bay.\nDAVID: Understood. I'll email you a new order confirmation this afternoon and you can check the figures.\nMARTINA: Thanks, David. Bye.",
+      questions: [
+        {
+          q: "How many copies does Martina now want to order?",
+          options: ["15,000", "20,000", "28,000"],
+          answer: 0,
+          explain: "Martina 明确说计划有变，把原定两万份改为一点五万份；两万份是 David 复述的旧报价数量，并非新订单。"
+        },
+        {
+          q: "When does Martina need the brochures?",
+          options: ["By 5 May", "By 28 April", "By 28 May"],
+          answer: 1,
+          explain: "Martina 要求提前一周，把交付日从五月五日改到四月二十八日；David 觉得时间很紧，但答应可以赶出来。"
+        },
+        {
+          q: "What does Meridian Press charge for the earlier deadline?",
+          options: ["£60", "£300", "£350"],
+          answer: 2,
+          explain: "David 同意赶工，但加收三百五十英镑的加急费；六十便士是单册印刷价，不是加急费用。"
+        },
+        {
+          q: "What does David ask Martina to do by Friday?",
+          options: ["Pay a 50% deposit", "Approve the glossy proof", "Send the print files"],
+          answer: 0,
+          explain: "David 说重印通常要收百分之五十定金，请 Martina 周五前汇款；付款抬头仍是 Meridian Press Limited，并非新客户。"
+        },
+        {
+          q: "What finish has Martina decided on for the cover?",
+          options: ["Glossy", "Matte", "She wants to see a new proof"],
+          answer: 1,
+          explain: "Martina 先说亮面可以，随后改口说哑光更显档次，最终确定哑光，而不是这次校样上的亮面。"
+        },
+        {
+          q: "Where should the brochures be delivered?",
+          options: ["The Reading office", "The Slough warehouse", "The Bristol depot"],
+          answer: 1,
+          explain: "Martina 明确让送到 Slough 仓库，因为 Reading 办公室没有卸货区；录音中两个交付地点都提到了，但最终选择后者。"
+        }
+      ]
+    },
+    {
+      id: "l3",
+      part: 2,
+      title: "客服培训改期留言",
+      audioNote: "（无音频，以下为录音文字稿）",
+      script: "Hello, it's Claire from operations. This is a message for the customer service team about the training day. Er, we've had to move it from the eleventh of March to the twenty-first, because the trainer is unavailable. Same venue: the Riverside Centre, on Mill Street. Parking permits are, er, not included this time, I'm afraid, so bring cash for the car park. Right — the trainer's name is Julia Hollis. She's run courses for our Leeds branch before. We start at quarter past nine, not nine as it says on the old timetable; the room's booked from nine, so you can arrive earlier for coffee. Numbers: we've currently got eighteen people registered, but I'm expecting two more from accounts, so I've asked catering for twenty. The cost is eighty-five pounds per person, which is ten pounds less than last year. Oh, and lunch — the hotel needs to know about special diets. If you're vegetarian, can you tell me by Tuesday afternoon? The form's on the intranet. One last thing: Julia doesn't want laptops. She says they distract people. So just bring a notebook and pen, please. Any questions, ring me on extension 4207.",
+      questions: [
+        {
+          q: "The training day has been moved to the ____ of March.",
+          answers: ["21st"],
+          explain: "Claire 说培训从三月十一日改到三月二十一日，因为培训师没空；要区分原日期与变动后的日期。"
+        },
+        {
+          q: "The training will take place at the ____ Centre on Mill Street.",
+          answers: ["Riverside"],
+          explain: "她确认场地不变，仍是 Mill Street 的 Riverside Centre；录音中的 Leeds 是培训师以前带过课程的分公司所在地。"
+        },
+        {
+          q: "The trainer's surname is ____.",
+          answers: ["Hollis"],
+          explain: "培训师叫 Julia Hollis，姓 Hollis；她以前为利兹分公司做过培训，这是识别她身份的补充信息。"
+        },
+        {
+          q: "The training will start at ____.",
+          answers: ["9.15", "9:15"],
+          explain: "Claire 强调这次是九点一刻开始，不是旧日程表上的九点；房间九点开放，可以提前到喝咖啡。"
+        },
+        {
+          q: "There are now ____ people expected, including two from accounts.",
+          answers: ["20", "twenty"],
+          explain: "原本登记十八人，又预计会计部来两人，所以 Claire 让餐饮按二十人准备；十八是干扰数字。"
+        },
+        {
+          q: "The cost per person has fallen to £____.",
+          answers: ["85", "eighty-five"],
+          explain: "每人费用八十五英镑，比去年少十英镑；去年价格并未直接给出，不要自行相加。"
+        },
+        {
+          q: "Vegetarians must tell Claire by ____ afternoon.",
+          answers: ["Tuesday"],
+          explain: "Claire 要求素食者在周二下午前告知，订餐表在内部网上；周二不是培训日，而是提交特殊饮食需求的截止时间。"
+        },
+        {
+          q: "Julia has asked participants not to bring ____.",
+          answers: ["laptops"],
+          explain: "培训师 Julia 认为笔记本电脑会让人分心，因此不让带电脑，只要求带笔记本和笔。"
+        }
+      ]
+    },
+    {
+      id: "l4",
+      part: 3,
+      title: "环保包装公司 GreenWrap 访谈",
+      audioNote: "（无音频，以下为录音文字稿）",
+      script: "INTERVIEWER: Ruth, thanks for joining us. You started GreenWrap three years ago. What made you leave a secure job in logistics?\nRUTH: Well, er, it wasn't the environmental argument, to be honest. I'd been buying far too much plastic for a big retailer, and I kept thinking there had to be a better way. But the real trigger was, um, a report I wrote that nobody read. So I took the idea to a friend who ran a café.\nINTERVIEWER: And was that café your first customer?\nRUTH: No, actually. The café let me test the boxes for free, which was incredibly useful. But our first paying customer was a small online bakery in Bristol. We delivered forty boxes in a van I'd borrowed from my brother. [laughs]\nINTERVIEWER: Now, you've grown quite quickly. How did you pay for the first machine?\nRUTH: Carefully. We took a small bank loan, about fifteen thousand pounds. Then, two years ago, we won a regional enterprise award. That came with fifty thousand pounds and, more importantly, some useful introductions. We haven't taken outside investment — we didn't want to give up control so early.\nINTERVIEWER: What's been the hardest part?\nRUTH: Honestly? Getting the material right. Our first boxes went soft in the rain. We spent eight months developing the coating. The second challenge is price: our boxes still cost about twenty pence more each than plastic. Most customers accept that, but some buyers won't.\nINTERVIEWER: And what's next?\nRUTH: We're opening a second workshop in Sheffield in October, which will create twelve jobs. After that we'd like to move into food packaging for supermarkets. But, er, we're not in a hurry. We'd rather grow properly than grow fast.",
+      questions: [
+        {
+          q: "Why did Ruth leave her job in logistics?",
+          options: ["She could not get her report published.", "She was unhappy about the amount of plastic she bought at work.", "She was offered a job by a friend who ran a café."],
+          answer: 1,
+          explain: "Ruth 说根本原因是她在大型零售商采购了太多塑料，觉得应有更好的办法；没人看的报告只是辞职的触发点。"
+        },
+        {
+          q: "Who was GreenWrap's first paying customer?",
+          options: ["The café that tested the boxes", "A small online bakery in Bristol", "A supermarket chain"],
+          answer: 1,
+          explain: "咖啡馆只是免费帮忙测试，不算付费客户；Ruth 说第一个付钱的客户是布里斯托一家小型网上面包店。"
+        },
+        {
+          q: "How did GreenWrap pay for its first machine?",
+          options: ["With a bank loan of about £15,000", "With £50,000 from an enterprise award", "With investment from the café owner"],
+          answer: 0,
+          explain: "Ruth 说第一台机器靠约一万五千英镑的银行贷款；五万英镑是两年后获得的地区企业奖奖金，时间更晚。"
+        },
+        {
+          q: "Why has the company not taken outside investment?",
+          options: ["Banks refused to lend any more money.", "Ruth did not want to lose control of the business.", "The owners could not agree on a valuation."],
+          answer: 1,
+          explain: "Ruth 解释没有接受外部投资是因为不想这么早放弃控制权，并非被银行拒绝；银行贷款只用于第一台机器。"
+        },
+        {
+          q: "What does Ruth say has been the hardest part?",
+          options: ["Finding enough customers", "Getting the packaging material right", "Recruiting staff for the new workshop"],
+          answer: 1,
+          explain: "Ruth 说最难的是材料，第一代盒子淋雨后变软，花了八个月改进涂层；价格压力是第二项挑战。"
+        },
+        {
+          q: "What will happen in Sheffield in October?",
+          options: ["GreenWrap will open a second workshop and create twelve jobs.", "GreenWrap will launch food packaging for supermarkets.", "GreenWrap will receive a second enterprise award."],
+          answer: 0,
+          explain: "Ruth 计划十月在谢菲尔德开设第二间车间并创造十二个岗位；超市食品包装只是之后的打算。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script>
+window.BEC_WRITING = {
+  intro: "写作 45 分钟，共 2 题：Part 1 通常是一封内部邮件/便条（约 120~140 词），Part 2 从 report / proposal / letter (correspondence) 中选一种（约 200~250 词）。",
+  rubric: ["内容覆盖全部要点", "语域与格式得体", "结构与衔接词", "商务词汇与语法范围", "字数与受众意识"],
+  tasks: [
+    {
+      id: "w1",
+      part: 1,
+      type: "email",
+      title: "安排客服培训（内部邮件）",
+      prompt: "You work in the training department at Halston Retail Group. The company plans to run a one-day customer service workshop for its sales staff next month. Write an email to the Sales Manager, Priya Shah, asking for her help with the arrangements. In your email:\n• explain the purpose of the workshop\n• suggest a date and a venue\n• say what you need from her by the end of the week\nWrite 120–140 words.",
+      wordRange: "120-140",
+      model: `Subject: Arrangements for customer service workshop
+
+Dear Priya,
+
+I am writing to ask for your help with a one-day customer service workshop we plan to run for the sales team next month. The aim is to help staff deal with complaints more confidently and improve our customer satisfaction scores.
+
+I would like to hold the workshop on Friday 14 November at the Riverton Training Centre. The venue is close to our office and has a large room suitable for group activities.
+
+To confirm the booking, could you please send me the names of around twenty participants and let me know whether any of them have special requirements? I would be grateful if you could reply by Friday 10 October.
+
+Many thanks for your support.
+
+Best regards,
+Alex Morgan
+Training Coordinator`,
+      comments: [
+        "结构完整：开头直接说明写信目的，三个要点分段呈现，结尾明确回复期限，符合内部邮件格式。",
+        "语气得体：使用 'I would be grateful if you could…'、'could you please…' 等礼貌请求句式，适合同级经理之间的沟通。",
+        "内容具体：日期、地点和选址理由都有交代，读者不必再追问基本信息。",
+        "可改进：'around twenty participants' 较模糊；若已知大致人数，可写 'twenty participants' 并补充是否需要午餐、投影设备等信息。"
+      ],
+      useful: [
+        "I am writing to ask for your help with…（我写信是想请你协助……）",
+        "The aim is to…（目的是……）",
+        "I would like to hold the workshop on [date] at [venue].（我想把培训安排在……）",
+        "I would be grateful if you could reply by [date].（如能在……前回复，我将不胜感激。）",
+        "suitable for group activities（适合小组活动）"
+      ],
+      selfCheck: [
+        "开头说明了培训目的，并覆盖题目三个要点",
+        "日期和地点建议明确，并给出简单理由",
+        "结尾写清了需要对方提供什么、何时回复",
+        "称呼、结尾敬语和署名符合内部邮件格式"
+      ]
+    },
+    {
+      id: "w2",
+      part: 1,
+      type: "email",
+      title: "处理客户投诉（内部邮件）",
+      prompt: "You are the Customer Relations Manager at Barlow Office Supplies. A client, David Chen at Northgate Design, has complained that his last two orders arrived late and that a box of printer cartridges was damaged. Write an email to your line manager, Ruth Bennett, about the complaint. In your email:\n• explain what the client complained about\n• describe what you have done so far\n• propose how the company should resolve the problem\nWrite 120–140 words.",
+      wordRange: "120-140",
+      model: `Subject: Complaint from Northgate Design
+
+Dear Ruth,
+
+I am writing to update you on a complaint from one of our clients, Northgate Design. Mr Chen says that his last two orders arrived three days late. He also reports that a box of printer cartridges in the most recent delivery was damaged.
+
+I have apologised to Mr Chen and checked the delivery records with the warehouse team. It appears that both orders were sent to the wrong sorting office.
+
+To keep the client's business, I suggest that we offer him a ten per cent discount on his next order and send replacements for the damaged cartridges by express delivery. I would also recommend reviewing our dispatch process.
+
+Please let me know whether you approve these measures.
+
+Best regards,
+Sam Patel
+Customer Relations Manager`,
+      comments: [
+        "结构清晰：按“投诉内容—已采取行动—解决建议”展开，经理能快速掌握情况。",
+        "用语正式：'I am writing to update you on…'、'It appears that…'、'I suggest that we…' 等适合内部汇报。",
+        "措施具体：折扣、更换和快递方式都可执行，结尾请求批准，行动指向明确。",
+        "可改进：第二段 'It appears that…' 语气偏推测；若已查明原因，应直接说明 'The orders were sent to the wrong sorting office'。另外可补充预计损失，方便经理判断。"
+      ],
+      useful: [
+        "I am writing to update you on…（我写信向你汇报……）",
+        "I have apologised to the client and…（我已向客户道歉并……）",
+        "It appears that…（看起来……）",
+        "I suggest that we offer…（我建议我们提供……）",
+        "Please let me know whether you approve these measures.（请告知你是否批准这些措施。）"
+      ],
+      selfCheck: [
+        "三点信息齐全：投诉内容、已做的事、解决建议",
+        "用过去时和现在完成时区分已发生的事与已完成的工作",
+        "建议具体可行，并请经理批准",
+        "没有逐字复述客户的不满，而是用了转述"
+      ]
+    },
+    {
+      id: "w3",
+      part: 2,
+      type: "report",
+      title: "网上预订满意度调查报告",
+      prompt: "You work in the marketing department at Lynton Holidays, a travel company. You recently surveyed 200 customers about their experience of booking holidays on the company's website. Your manager has asked you to write a report. Write the report for your manager:\n• the main findings of the survey\n• the reasons customers gave for their views\n• your recommendations for improving the website\nWrite 200–250 words.",
+      wordRange: "200-250",
+      model: `Report on customer satisfaction with the online booking system
+
+Introduction
+This report presents the results of a survey of 200 customers who booked a holiday through our website between June and August. Its aim is to identify problems with the booking process and suggest improvements.
+
+Findings
+Overall, 68 per cent of respondents were satisfied with the booking process. However, only 41 per cent found the payment page easy to use. In addition, 55 per cent said they had needed help from customer services at least once, and fewer than a third had used the site on a mobile phone.
+
+Reasons
+Most complaints concerned the payment page. Several customers said that it loaded slowly and that error messages were unclear. Others felt that the site did not give enough information about changing a booking. A smaller group found the search tools difficult to use on a mobile phone. Some also said they had waited more than a day for an email confirming their booking.
+
+Recommendations
+First, we should simplify the payment page and test it before the next peak season. Second, we should add a clear 'frequently asked questions' section about changes to bookings. Finally, I recommend testing the mobile version of the site with a group of customers.
+
+Conclusion
+Most customers are broadly satisfied, but improving the payment process would bring clear benefits and reduce the number of calls to customer services.`,
+      comments: [
+        "格式规范：标题、Introduction、Findings、Reasons、Recommendations、Conclusion 分节清楚，符合商务报告体例。",
+        "数据支撑：用百分比呈现主要发现，并用 'However'、'In addition' 引出对比和补充。",
+        "建议与发现对应：支付页面、改签信息和移动端的问题都在建议中得到回应。",
+        "可改进：Reasons 一节的证据以客户说法为主；若能注明样本构成或受访者人数，结论会更有说服力。'Several'、'Others' 等词偏模糊，可适当量化。"
+      ],
+      useful: [
+        "This report presents the results of a survey of…（本报告呈现一项针对……的调查结果。）",
+        "Overall, … per cent of respondents were satisfied with…（总体而言，……% 的受访者对……表示满意。）",
+        "Most complaints concerned…（大多数投诉涉及……）",
+        "I recommend that we should…（我建议我们……）",
+        "improving … would bring clear benefits（改进……会带来明显益处）"
+      ],
+      selfCheck: [
+        "有标题、引言、发现、原因、建议和结论，分节清楚",
+        "用数据说明主要发现，并区分事实与原因",
+        "建议回应了调查中发现的问题，具体可执行",
+        "报告语气客观，没有使用过于口语化的表达"
+      ]
+    },
+    {
+      id: "w4",
+      part: 2,
+      type: "proposal",
+      title: "弹性工作制提案",
+      prompt: "You are the Office Manager at Kemberton Publishing. Staff have asked for more flexible working arrangements, and the directors have asked you to write a proposal. Write your proposal for the directors:\n• the current situation and why change is needed\n• two possible ways of introducing flexible working and their advantages\n• how you would evaluate the new arrangement\nWrite 200–250 words.",
+      wordRange: "200-250",
+      model: `Proposal for flexible working at Kemberton Publishing
+
+Introduction
+The aim of this proposal is to suggest ways of introducing flexible working for our 40 office staff, in response to requests made in the staff survey held in September.
+
+Current situation
+At present, all employees work from 9 a.m. to 5.30 p.m. in the office. Many staff say that long commutes make it difficult to balance work and family life. In addition, six employees have resigned in the past year, and several mentioned working hours as a reason for leaving.
+
+Options
+The first option is a flexitime system in which staff can start between 8 and 10 a.m. and make up their hours later. This would reduce the stress caused by rush-hour travel. The second option is to allow staff to work from home one day a week. The main advantage would be lower office costs, as we could reduce the number of desks we rent.
+
+Evaluation
+After six months, we could assess the new arrangement through attendance records and a staff survey. We could also compare productivity with figures for this year. In addition, team leaders would be asked to report any practical problems to the management team.
+
+Recommendation
+I recommend introducing a three-month trial of flexitime from January, followed by a review. I would be grateful for the directors' comments on this proposal.`,
+      comments: [
+        "结构完整：按 Introduction、Current situation、Options、Evaluation、Recommendation 展开，符合 proposal 的常规结构。",
+        "论据具体：通勤、离职人数、办公成本等理由使建议有依据，并用 'This would…'、'The main advantage would be…' 说明好处。",
+        "可行性强：提出三个月试行和评估方式，降低董事会的决策风险。",
+        "可改进：没有说明方案的成本或对客户服务的影响，也未提是否所有岗位都适用；正式提案可补充预计费用和适用范围。"
+      ],
+      useful: [
+        "The aim of this proposal is to…（本提案的目的是……）",
+        "At present, …（目前，……）",
+        "The first option is to…（第一个方案是……）",
+        "The main advantage would be…（主要好处将是……）",
+        "I recommend introducing a trial of… from [date].（我建议从……起试行……）"
+      ],
+      selfCheck: [
+        "说明了现状和需要改变的原因",
+        "提出两个方案，并分别说明优点",
+        "写明了评估方式和时间",
+        "结尾有明确建议，语气正式、客观"
+      ]
+    }
+  ],
+  phrases: {
+    opening: [
+      "I am writing to enquire about…（我写信是想咨询……）",
+      "I am writing with regard to…（我写信是关于……）",
+      "Thank you for your email of 12 May regarding…（感谢你 5 月 12 日关于……的邮件。）",
+      "Further to our conversation at the meeting, I am writing to…（接续我们在会上的谈话，我写信是想……）",
+      "I am pleased to inform you that…（我很高兴地通知你……）",
+      "I am sorry to learn that…（得知……我很遗憾。）",
+      "I would like to raise a concern about…（我想就……提出一个问题。）"
+    ],
+    requesting: [
+      "I would be grateful if you could…（如你能……，我将不胜感激。）",
+      "Could you please let me know whether…?（能否请你告知是否……？）",
+      "We would appreciate it if you could send us…（如你能寄给我们……，我们将不胜感激。）",
+      "I would like to request further information about…（我想进一步了解……的信息。）",
+      "Please find attached…（随函附上……）",
+      "Could you confirm that…?（你能否确认……？）",
+      "I would be grateful for a reply by [date].（如能在……前回复，我将不胜感激。）"
+    ],
+    apologising: [
+      "I am writing to apologise for…（我写信是为……道歉。）",
+      "I would like to express my sincere apologies for the delay.（我就延误致以诚挚歉意。）",
+      "We regret any inconvenience this may have caused.（对由此可能造成的不便，我们深表歉意。）",
+      "Please accept our apologies for the misunderstanding.（请接受我们对这一误会的歉意。）",
+      "I am sorry for the confusion this has caused.（很抱歉这造成了混乱。）",
+      "To put matters right, we would like to offer…（为弥补过失，我们愿意提供……）",
+      "We take full responsibility for…（我们对……承担全部责任。）"
+    ],
+    suggesting: [
+      "I would suggest that we…（我建议我们……）",
+      "It might be worth considering…（……或许值得考虑。）",
+      "I recommend that we…（我建议我们……）",
+      "One option would be to…（一个方案是……）",
+      "Perhaps we could…（也许我们可以……）",
+      "I would strongly advise you to…（我强烈建议你……）",
+      "Another possibility is to…（另一个可能是……）"
+    ],
+    closing: [
+      "I look forward to hearing from you.（期待你的回复。）",
+      "Please do not hesitate to contact me if you have any questions.（如有任何问题，请随时联系我。）",
+      "I would be grateful for a reply by Friday.（如能在周五前回复，我将不胜感激。）",
+      "Thank you for your help in this matter.（感谢你对此事的帮助。）",
+      "Please let me know if I can be of further assistance.（如需进一步帮助，请告诉我。）",
+      "I look forward to receiving your comments.（期待收到你的意见。）",
+      "Thank you for your time and assistance.（感谢你的时间和协助。）"
+    ]
+  },
+  templates: [
+    {
+      name: "内部邮件（Part 1）",
+      text: `Dear [Name],
+
+I am writing to [purpose of the email, e.g. ask you to help with the arrangements for …].
+
+[First point: describe the situation or what has happened.]
+
+[Second point: say what you suggest, or what you have done so far.]
+
+[Third point: state what you need from the reader and by when.]
+
+Please let me know if you need any further information. I look forward to hearing from you.
+
+Best regards,
+[Your name]
+[Job title]`
+    },
+    {
+      name: "Report（Part 2）",
+      text: `Report on [topic]
+
+Introduction
+This report presents the findings of [a survey / an investigation] into [topic]. Its aim is to [state the purpose of the report].
+
+Findings
+Overall, [main result or statistic]. However, [contrasting result]. In particular, [supporting detail].
+
+[Reasons / Further findings]
+Most respondents said that [reason]. Others mentioned that [reason]. [Add one more detail with a figure if possible.]
+
+Recommendations
+I recommend that we should [first recommendation]. In addition, we could [second recommendation]. Finally, [third recommendation].
+
+Conclusion
+[One-sentence summary of the main finding and the priority for action.]`
+    },
+    {
+      name: "Proposal（Part 2）",
+      text: `Proposal for [title of the proposal]
+
+Introduction
+The aim of this proposal is to [purpose] in response to [background or problem].
+
+Current situation
+At present, [describe the situation]. [Explain why change is needed, with evidence if possible.]
+
+Options
+I propose that we should [first option]. The main advantage would be [benefit]. Alternatively, we could [second option], which would [benefit].
+
+Benefits
+[Say who benefits and how, and mention likely costs or resources needed.]
+
+Evaluation
+After [period of time], we could evaluate the proposal by [method, e.g. a staff survey or sales figures].
+
+Recommendation
+I recommend that we [action] from [date]. I would be grateful for your comments on this proposal.`
+    },
+    {
+      name: "Letter（Part 2）",
+      text: `Dear [Name] / Dear Sir or Madam,
+
+I am writing with regard to [reason for writing, e.g. the order I placed on 12 May].
+
+[Describe the situation: what happened, or what information you need.]
+
+[Explain the consequence, or give the details the reader will need to respond.]
+
+I would like to [state what you want the reader to do], and I would be grateful if you could [action required] by [date].
+
+I look forward to hearing from you.
+
+Yours sincerely, [if you know the reader's name] / Yours faithfully, [if you do not]
+[Your name]
+[Job title / Company]`
+    }
+  ]
+};
+</script>
+<script>
+window.BEC_SPEAKING = {
+  intro: "口试约 14 分钟（两名考生一组）：Part 1 面试 3 分钟；Part 2 迷你演讲 6 分钟（含 1 分钟准备）；Part 3 搭档讨论 5 分钟（含 30 秒读题）+ 后续追问。",
+  parts: [
+    {
+      part: 1,
+      name: "Interview",
+      desc: "Part 1 是考官与考生的简短问答，约 3 分钟，话题涉及工作、学习、日常生活和基本商务场景，帮助考生熟悉口试节奏。",
+      tips: [
+        "回答控制在 2~3 句：先直接回答，再补充一个理由或例子。",
+        "没听清时可以礼貌请求重复，不要凭猜测作答。",
+        "避免只回答 yes 或 no，尽量用完整句子展开。",
+        "语调自然、语速平稳，把问答当成真实交流而不是背诵。"
+      ]
+    },
+    {
+      part: 2,
+      name: "Mini-Presentation",
+      desc: "Part 2 是迷你演讲，约 6 分钟（含 1 分钟准备）：从三个商务话题中选择一个，准备约 1 分钟后作 1 分钟左右的演讲，并由搭档提问。",
+      tips: [
+        "优先选择自己有话可说、能举出例子的题目。",
+        "准备时只写关键词，按“开场—要点—结尾”组织内容。",
+        "使用 first、second、finally 等信号词，让结构清楚。",
+        "尽量控制在 1 分钟左右，不要逐字背诵稿子。"
+      ]
+    },
+    {
+      part: 3,
+      name: "Collaborative Task",
+      desc: "Part 3 是搭档讨论，约 5 分钟（含 30 秒读题）：两名考生根据商务情景共同讨论选项、交换意见并作出决定，之后考官会进行追问。",
+      tips: [
+        "主动邀请搭档发言，如 What do you think?，避免一个人说完整场。",
+        "先看清题目要求，讨论完所有选项再作决定，并说明理由。",
+        "用 I agree、I see your point, but... 等句型自然表达同意或不同意。",
+        "讨论结束前向考官简要总结决定和主要原因。"
+      ]
+    }
+  ],
+  part1: [
+    {
+      q: "What do you do at the moment?",
+      samples: [
+        "I work as a marketing assistant at a small software company in Manchester. I mainly look after our social media accounts and prepare weekly reports for the sales team. I enjoy it because every day brings a different challenge."
+      ]
+    },
+    {
+      q: "What do you enjoy most about your work or studies?",
+      samples: [
+        "I enjoy meeting clients and finding out what they really need. It gives me a reason to improve our services and learn new skills. The variety keeps me interested."
+      ]
+    },
+    {
+      q: "How do you organise your working day?",
+      samples: [
+        "I write a short to-do list each morning and put the most urgent tasks first. I also set aside blocks of time for emails so they do not take over the whole day. This helps me stay focused when I am under pressure."
+      ]
+    },
+    {
+      q: "Which skill would you most like to improve, and why?",
+      samples: [
+        "I would like to become more confident when I present ideas to senior colleagues. I sometimes speak too quickly when I am nervous. I have started practising in front of a friend to get used to it."
+      ]
+    },
+    {
+      q: "How do you deal with a heavy workload?",
+      samples: [
+        "I break large tasks into smaller steps and agree clear deadlines with my manager. If something is urgent, I put it in my calendar and deal with it first. I have also learnt to ask for help instead of trying to do everything alone."
+      ]
+    },
+    {
+      q: "What makes a good team, in your opinion?",
+      samples: [
+        "A good team needs people who listen to each other and share information openly. It also helps when everyone knows what they are responsible for. I think trust matters more than always having the same opinion."
+      ]
+    },
+    {
+      q: "How has technology changed the way you work?",
+      samples: [
+        "It has made it much easier to work with people in different places. We share files and hold meetings online instead of waiting for emails. However, I still prefer talking face to face when a decision is important."
+      ]
+    },
+    {
+      q: "Who would you ask for business advice, and why?",
+      samples: [
+        "I would ask my former manager because she has years of experience in our industry. She is honest about what is realistic and gives practical advice. I also feel comfortable discussing problems with her."
+      ]
+    },
+    {
+      q: "Which matters more to customers: price or quality?",
+      samples: [
+        "It depends on the customer and the product: many people are happy to pay more for reliable quality. However, when competitors offer similar products at a lower price, a company must show clearly why it is worth the extra money. For everyday items, I think most customers look at price first."
+      ]
+    },
+    {
+      q: "What would you do if your team missed an important deadline?",
+      samples: [
+        "I would find out why the delay happened before blaming anyone. Then I would agree a new plan with the team and tell the customer as soon as possible. Finally, I would change the process so the same problem does not happen again."
+      ]
+    }
+  ],
+  part2: [
+    {
+      topic: "Motivating staff without bonuses",
+      prompts: [
+        "Why is motivation important for a company?",
+        "What low-cost ways can managers motivate their staff?",
+        "How can a company measure whether staff are motivated?"
+      ],
+      structure: [
+        "Introduce the topic and explain why motivation matters",
+        "Describe two or three low-cost ideas with examples",
+        "Explain how the company can check whether the ideas are working",
+        "Finish with a short recommendation"
+      ],
+      sample: "Motivation matters because a team that feels valued works harder and stays longer. Without big bonuses, managers can still say thank you in public, give people more responsibility and offer flexible hours. For example, one member of staff might start an hour earlier so she can collect her children, while another leads a small project. These low-cost ideas show trust. To judge success, a company could compare staff turnover and ask employees for feedback. In short, small signs of respect can motivate people more strongly than money alone.",
+      phrases: [
+        "A simple way to motivate staff is to ...",
+        "This matters because ...",
+        "To sum up, I believe ..."
+      ]
+    },
+    {
+      topic: "The benefits and challenges of remote working",
+      prompts: [
+        "What are the main advantages of remote working for staff and employers?",
+        "What problems can remote working cause?",
+        "How can a company make remote working effective?"
+      ],
+      structure: [
+        "Introduce remote working and say why it is common",
+        "Give the main benefits for staff and employers",
+        "Describe the challenges and how to deal with them",
+        "End with a clear recommendation"
+      ],
+      sample: "Remote working allows employees to save time and money on travel, and many say they concentrate better at home. Companies benefit too, because they need less office space and can hire talented people from other regions. However, staff may feel isolated and find it hard to switch off in the evening. A hybrid arrangement can solve many of these problems, with two or three days at home and the rest in the office. Managers should also agree clear targets and keep in touch through short video calls.",
+      phrases: [
+        "On the one hand, remote working ...",
+        "On the other hand, it can ...",
+        "I would recommend that companies ..."
+      ]
+    },
+    {
+      topic: "Handling customer complaints effectively",
+      prompts: [
+        "Why should a company take complaints seriously?",
+        "What should staff do when a customer complains?",
+        "How can a company prevent similar complaints in future?"
+      ],
+      structure: [
+        "Explain why complaints are valuable to a business",
+        "Describe the steps staff should follow when a customer complains",
+        "Suggest how to learn from complaints and avoid repetition",
+        "Conclude with a brief recommendation"
+      ],
+      sample: "Complaints are useful because they show a company what is going wrong. When a customer complains, staff should listen carefully, apologise for the inconvenience and explain what will happen next. It is better to offer a practical solution, such as a refund or a replacement, than to argue. The company should also record every complaint so that managers can see patterns over time. If the same problem appears repeatedly, the product or process itself may need to change.",
+      phrases: [
+        "The first thing a company should do is ...",
+        "It is also important to ...",
+        "Handled well, a complaint can ..."
+      ]
+    },
+    {
+      topic: "Building a strong team",
+      prompts: [
+        "What are the benefits of working in a team?",
+        "What problems can arise when people work together?",
+        "How can a manager build a strong team?"
+      ],
+      structure: [
+        "Introduce the importance of teamwork",
+        "Explain two or three benefits",
+        "Describe possible problems and solutions",
+        "Finish with advice for managers"
+      ],
+      sample: "Teamwork brings together different skills and ideas, which often leads to better decisions. A team can also share the workload, so tasks are completed faster and stress is lower. However, problems arise when roles are unclear or one person dominates the discussion. To build a strong team, managers should set a common goal, agree individual responsibilities and praise good cooperation. Regular short meetings help everyone stay informed. In my view, a successful team is not one without conflict, but one whose members can disagree and then support the final decision.",
+      phrases: [
+        "A strong team needs ...",
+        "One problem that often arises is ...",
+        "In my experience, ..."
+      ]
+    },
+    {
+      topic: "Managing time under pressure",
+      prompts: [
+        "What are common time-wasting activities at work?",
+        "Which time-management techniques are most useful?",
+        "What advice would you give a manager who has too much to do?"
+      ],
+      structure: [
+        "Introduce the problem of poor time management",
+        "Describe two or three useful techniques",
+        "Give an example of how they help",
+        "End with a practical recommendation"
+      ],
+      sample: "Many people lose time to interruptions, long meetings and checking email too often. A simple way to improve is to plan the next day in advance and identify the two most important tasks. These should be done first, before smaller jobs take over. It also helps to switch off notifications and keep meetings short and focused. A busy manager can set clear priorities and ask staff to report problems early. Ultimately, good time management is less about working longer hours and more about deciding what really matters.",
+      phrases: [
+        "A useful technique is to ...",
+        "This helps because ...",
+        "The key point is to ..."
+      ]
+    },
+    {
+      topic: "The value of staff training",
+      prompts: [
+        "Why is staff training important for a company?",
+        "What forms can training take?",
+        "How can a company measure the success of training?"
+      ],
+      structure: [
+        "Introduce training as an investment",
+        "Describe two or three types of training",
+        "Explain how to measure the results",
+        "Finish with a short conclusion"
+      ],
+      sample: "Staff training is an investment, not just a cost. It helps employees develop the skills they need and shows that the company cares about their future. Training can take many forms: a short course in presentation skills, on-the-job coaching, or online learning that fits around family life. To measure the results, managers should set clear goals before the training and check whether performance has improved afterwards. They can also ask participants for feedback. When training is well planned and linked to real tasks, it benefits both the individual and the business.",
+      phrases: [
+        "Training can take the form of ...",
+        "It is worth investing in ... because ...",
+        "To measure the results, managers should ..."
+      ]
+    },
+    {
+      topic: "The qualities of a good manager",
+      prompts: [
+        "What qualities should a good manager have?",
+        "How can these qualities be developed?",
+        "Why is a good manager important to a company?"
+      ],
+      structure: [
+        "Introduce the role of a manager",
+        "Describe two or three key qualities with examples",
+        "Explain how these qualities can be developed",
+        "End with your view on why they matter"
+      ],
+      sample: "A good manager needs to communicate clearly and treat people fairly. It is also important to listen, because staff often know about problems before managers do. A strong manager sets realistic targets, gives useful feedback and supports the team when something goes wrong. These qualities can be developed through training, mentoring and experience, although some people seem to have them naturally. In my opinion, the test of a good manager is whether the team stays motivated and works well together without constant checking.",
+      phrases: [
+        "In my opinion, a good manager should ...",
+        "For example, ...",
+        "This can be developed through ..."
+      ]
+    },
+    {
+      topic: "How businesses can protect the environment",
+      prompts: [
+        "How do businesses affect the environment?",
+        "What can companies do to reduce their impact?",
+        "Who should pay for these changes?"
+      ],
+      structure: [
+        "Introduce the environmental impact of business",
+        "Describe two or three practical actions",
+        "Discuss the costs and who should pay",
+        "Finish with your recommendation"
+      ],
+      sample: "Businesses affect the environment through energy use, waste and transport. A company can reduce its impact by switching to renewable electricity, cutting packaging and encouraging staff to travel by public transport. Such changes often save money in the long term, but they may require investment at the beginning. Customers and governments are also putting pressure on companies to act, and some customers are willing to pay more for greener products. I believe the best approach is to start with small, measurable steps and report the results honestly. Protecting the environment can go hand in hand with good business.",
+      phrases: [
+        "One way businesses can reduce their impact is to ...",
+        "These changes may cost more at first, but ...",
+        "I believe companies should ..."
+      ]
+    },
+    {
+      topic: "Using social media to promote a business",
+      prompts: [
+        "What are the advantages of social media for a company?",
+        "What risks does it bring?",
+        "What advice would you give a small business that is new to social media?"
+      ],
+      structure: [
+        "Introduce social media as a marketing tool",
+        "Describe its main benefits",
+        "Explain the risks and how to manage them",
+        "Give practical advice to a small business"
+      ],
+      sample: "Social media lets a company reach a large audience quickly and at low cost. It also allows two-way communication, because customers can comment and ask questions directly. However, a single negative post can spread fast and damage the brand's reputation. A small business should choose one or two platforms that its customers actually use, rather than trying to be everywhere. It is also worth planning posts in advance and replying politely to criticism. Used thoughtfully, social media is a powerful way to build relationships, but it needs regular time and attention.",
+      phrases: [
+        "Social media allows a company to ...",
+        "However, there is a risk that ...",
+        "My advice would be to ..."
+      ]
+    },
+    {
+      topic: "Online meetings versus face-to-face meetings",
+      prompts: [
+        "What are the advantages of online meetings?",
+        "When are face-to-face meetings more effective?",
+        "How might meetings change in the future?"
+      ],
+      structure: [
+        "Introduce the two types of meeting",
+        "Compare their advantages and disadvantages",
+        "Give examples of when each is best",
+        "Finish with a recommendation"
+      ],
+      sample: "Online meetings save travel time and make it easier to include colleagues from other cities. They are ideal for short updates and routine decisions. Face-to-face meetings, on the other hand, are better for building trust and discussing sensitive issues, because body language is easier to read. They also give people a chance to socialise, which can strengthen working relationships. My advice is to choose the format that fits the purpose of the meeting. Many teams combine both, holding regular video calls and meeting in person once a month.",
+      phrases: [
+        "Online meetings are particularly useful for ...",
+        "Face-to-face meetings are better when ...",
+        "It therefore makes sense to ..."
+      ]
+    }
+  ],
+  part3: [
+    {
+      task: "Your company wants to improve its customer service. You have been asked to consider three options: a faster online response system, extra training for customer service staff, or a customer loyalty scheme. Discuss the options and decide which one would help most.",
+      ideas: [
+        "A faster online response system: it would solve simple problems quickly, but it would be expensive to set up.",
+        "Extra training for staff: it could improve the quality of advice, but staff would need time away from their jobs.",
+        "A customer loyalty scheme: it might encourage repeat business, but it would not fix poor service."
+      ],
+      followup: [
+        "Which option would be easiest to introduce within three months, and why?",
+        "How would you measure whether the improvement had worked?",
+        "What could go wrong if the company chose the cheapest option?"
+      ],
+      sample: [
+        "Candidate A: I think extra training would help most, because staff often give different answers to the same question.",
+        "Candidate B: I see your point, but training takes people away from customers, so the online system might bring quicker results.",
+        "Candidate A: That's true; maybe we could start with the online system and train one person to manage it.",
+        "Candidate B: Good idea; so we agree on the online system, provided it is tested before launch."
+      ]
+    },
+    {
+      task: "Your company wants to reduce its impact on the environment and has a small budget. You have been asked to choose one project: installing solar panels on the office roof, offering staff a cycle-to-work scheme, or switching to recycled paper and packaging. Discuss the options and decide which should come first.",
+      ideas: [
+        "Solar panels would cut electricity bills in the long term, but the initial cost is high.",
+        "A cycle-to-work scheme is cheap to run and improves staff health, but it only helps employees who live nearby.",
+        "Recycled paper and packaging are easy to introduce, but they only reduce waste by a small amount."
+      ],
+      followup: [
+        "Which project would bring the quickest benefit?",
+        "How could the company encourage staff to support the project?",
+        "Should the company tell customers about these changes? Why?"
+      ],
+      sample: [
+        "Candidate A: Recycled paper would be the quickest to introduce, but I am not sure it would make a real difference.",
+        "Candidate B: I agree; the cycle-to-work scheme might change staff habits and cost less than solar panels.",
+        "Candidate A: Yes, and it would send a clear message that the company cares about the environment.",
+        "Candidate B: Let's recommend the cycle scheme first and look at solar panels when more money is available."
+      ]
+    },
+    {
+      task: "Your company is planning to introduce remote working for all office staff. You have been asked to discuss how to make it successful, considering three suggestions: a small budget for home equipment, a short daily online meeting, or two office days a week for every team. Discuss the suggestions and decide which arrangements to recommend.",
+      ideas: [
+        "A budget for equipment would help staff work comfortably, but the cost for a large company could be high.",
+        "A short daily online meeting would keep the team informed, but it might become a waste of time.",
+        "Two office days a week would protect teamwork, but some staff live far away."
+      ],
+      followup: [
+        "How could the company check that remote staff are working effectively?",
+        "What would you do if a team member missed the daily meeting?",
+        "Which suggestion would staff value most, in your opinion?"
+      ],
+      sample: [
+        "Candidate A: I think a small equipment budget is the first priority, because some staff do not have a suitable desk at home.",
+        "Candidate B: That makes sense, but we should also keep people in touch, so a short daily meeting would help.",
+        "Candidate A: Only if it stays short: half an hour is enough to share updates and solve problems.",
+        "Candidate B: Agreed; we therefore recommend the equipment budget and a short daily meeting, and we can review the office days after three months."
+      ]
+    },
+    {
+      task: "Your company has received more customer complaints than usual and wants to solve the problem. You have been asked to consider four actions: improving the online contact form, replying to emails within 24 hours, giving staff a short course in handling complaints, or recording all complaints in one system. Discuss the actions and decide which two should be introduced first.",
+      ideas: [
+        "A better online form would collect clear information, but customers might still prefer to phone.",
+        "A 24-hour email response would show customers that they are being heard, but it requires a member of staff to monitor the inbox.",
+        "A short course would help staff deal with difficult calls, but it would take them away from their daily work for a day.",
+        "Recording complaints in one place would help managers spot patterns, but it means learning a new system."
+      ],
+      followup: [
+        "Which action would you introduce first, and why?",
+        "How would you persuade staff to change the way they handle complaints?",
+        "How could the company check in three months whether the situation had improved?"
+      ],
+      sample: [
+        "Candidate A: I think we should improve the online form first, because customers find it difficult to describe their problem.",
+        "Candidate B: I agree, and answering emails within 24 hours would make them feel that we are taking the complaint seriously.",
+        "Candidate A: Yes, but we would need someone to check the inbox every day, so that might be difficult during busy periods.",
+        "Candidate B: True; so let's recommend the form and the 24-hour email reply, and arrange the course later if complaints continue."
+      ]
+    }
+  ],
+  phrases: {
+    opening: [
+      "Let's begin by looking at the first option.",
+      "I'd like to start with the main reason for this discussion.",
+      "The topic I'd like to talk about is ...",
+      "First, let me give you some background.",
+      "Shall I start by explaining the situation?"
+    ],
+    giving_opinion: [
+      "In my view, ...",
+      "Personally, I think that ...",
+      "As far as I'm concerned, ...",
+      "I believe the best option would be ...",
+      "My feeling is that ..."
+    ],
+    agreeing: [
+      "I completely agree with you.",
+      "That's a very good point.",
+      "I see what you mean, and I'd go along with that.",
+      "You're right; that seems the most practical solution.",
+      "I think so too."
+    ],
+    disagreeing: [
+      "I'm afraid I don't quite agree.",
+      "I see your point, but ...",
+      "I'm not sure that would work because ...",
+      "With respect, I think we should also consider ...",
+      "I take your point, but ..."
+    ],
+    asking: [
+      "What do you think about ...?",
+      "Could you say a little more about that?",
+      "How would that work in practice?",
+      "Would you mind repeating that?",
+      "What made you choose that option?"
+    ],
+    structuring: [
+      "First of all, ...",
+      "Another point worth mentioning is ...",
+      "Moving on to the next point, ...",
+      "For example, ...",
+      "Finally, ..."
+    ],
+    closing: [
+      "To sum up, ...",
+      "So we've agreed to ...",
+      "In conclusion, I'd recommend ...",
+      "I think that covers the main points.",
+      "Thank you for listening."
+    ]
+  },
+  topics: [
+    "staff motivation",
+    "customer service",
+    "teamwork",
+    "time management",
+    "staff training",
+    "remote working",
+    "environmental protection",
+    "job satisfaction",
+    "leadership",
+    "recruitment and selection",
+    "staff retention",
+    "communication skills",
+    "negotiation",
+    "marketing",
+    "advertising",
+    "brand image",
+    "customer loyalty",
+    "sales figures",
+    "budget control",
+    "project management",
+    "work-life balance",
+    "performance appraisal",
+    "health and safety",
+    "corporate social responsibility",
+    "change management"
+  ]
+};
+</script>
+<script>
+// BEC Vantage 学习计划数据：2026-12-30 起，目标 2027 年 5 月考试
+window.BEC_PLAN = {
+  goal: "2027 年 5 月 BEC Vantage（中级）",
+  start: "2026-12-30",
+  exam: "2027-05-23",
+  examNote: "2027 年具体日期以 NEEA 公告为准（2026 年为 5 月 23 日；报名约在 3 月中旬）",
+  materials: [
+    {
+      name: "剑桥BEC真题集 第2、3、4、5辑（中级）",
+      use: "阶段测评与真题精练：每辑 4 套题，做 Reading/Listening 限时、Writing 仿写、Speaking 录音",
+      stage: "强化期起主要练习材料"
+    },
+    {
+      name: "新编剑桥商务英语 学生用书（中级）＋ 同步辅导",
+      use: "基础期主线教材：学生用书按单元打商务词汇、语法与题型基础；同步辅导做配套练习并订正，错题入错题本",
+      stage: "基础期主线，强化期查漏补缺"
+    },
+    {
+      name: "Business Benchmark Upper Intermediate（剑桥商务英语备考教材）",
+      use: "补充真题以外的商务场景：每周挑 1 个单元做听力与口语任务，重点练商务语境下的听辨与表达",
+      stage: "基础期至强化期补充材料"
+    },
+    {
+      name: "Teacher Handbook（教师用书）",
+      use: "查答案、听力原文、写作范文与评分说明；写作后对照范文查要点、格式与商务语气，口语按评分标准自评",
+      stage: "全程参照，写作与口语反馈时使用"
+    },
+    {
+      name: "Write & Improve（剑桥写作在线练习平台）",
+      use: "写作在线练习：每周提交 1 篇 Writing Part 1 或 Part 2，按平台反馈改出二稿再提交，记录分数变化",
+      stage: "基础期第 4 周起每周使用，贯穿强化期与冲刺期"
+    },
+    {
+      name: "口试手册（陈小慰版）",
+      use: "口试话题与功能句型：按话题准备 Part 2 观点和 Part 3 讨论用语，每周跟读、录音并做模拟",
+      stage: "基础期起按话题推进，冲刺期整场模拟"
+    }
+  ],
+  phases: [
+    {
+      name: "基础期",
+      range: "2026-12-30 ~ 2027-02-15",
+      goal: "打通商务英语知识体系，摸清 BEC Vantage 各题型，建立词汇、听力与错题本习惯。",
+      tasks: [
+        "第 1 周（12/30–1/5）用第 2 辑第 1 套做起点诊断：只做 Reading、Listening，不计分，记下各 Part 正确率与用时，圈出 2 个最弱 Part。",
+        "学生用书按单元推进，每周 1–2 个单元；同步辅导配套练习当天做完并订正，每单元整理 20–30 个商务词与搭配。",
+        "Business Benchmark Upper Intermediate 每周挑 1 个单元做听力与口语任务；每周五按口试手册话题卡练 Part 1 问答与 Part 2 陈述，录音回听。",
+        "Write & Improve 从第 4 周起每周 1 篇：先写 Part 1 邮件（120–140 词），提交后按反馈改二稿再提交。",
+        "春节期间（除夕 2/5、初一 2/6 前后）只保底：每天 20 分钟词汇复习 + 10 分钟听力泛听，节后第一周补回落下的单元。",
+        "2/13–2/15 用第 2 辑第 2 套做结业自测（Reading 限时 60 分钟），对照阶段目标检查后再进强化期。"
+      ],
+      materials: "《新编剑桥商务英语 学生用书（中级）》＋ 同步辅导（主线）；Business Benchmark Upper Intermediate（每周 1 单元）；口试手册（每周 2 个话题）；Write & Improve（第 4 周起）；真题集第 2 辑第 1–2 套（诊断与结业自测）",
+      milestone: "2/15 前学完学生用书主线单元并做完同步辅导练习；第 2 辑第 2 套 Reading 限时 60 分钟约 50% 正确率（45 题约 22 题）；能在 30 分钟内独立写完 1 篇 Part 1 邮件并自查格式、语气与字数；词汇本累计约 450 个词条。"
+    },
+    {
+      name: "强化期",
+      range: "2027-02-16 ~ 2027-04-18",
+      goal: "按题型专项突破，完成真题集第 2 辑剩余 2 套、第 3 辑 4 套、第 4 辑前 2 套；写作与口语形成固定框架和话题素材。",
+      tasks: [
+        "每周六整块完成 1 套真题：Reading 60 分钟 + Listening 40 分钟限时连做，周日订正并统计各 Part 正确率与用时。",
+        "分项轮换：周一听力 Part 1、周二阅读 Part 4/5、周三写作、周四听力 Part 2/3、周五口语；周六整套之外，每周再给最弱 Part 加练 1 组。",
+        "真题进度：2/16–3/14 完成第 2 辑剩余 2 套与第 3 辑 4 套；3/15–4/18 完成第 4 辑前 2 套并二刷错题。",
+        "写作：Write & Improve 每周 1 篇，Part 1 邮件与 Part 2 报告/提案隔周轮换；提交后按反馈改二稿，再对照 Teacher Handbook 范文查要点覆盖、格式与商务语气。",
+        "口语：口试手册每周 2 个话题，整理 Part 2 观点与 Part 3 讨论句型；每周 2 次和搭档做 14 分钟模拟，没有搭档就录音自评。",
+        "3 月 1 日起每周一查看 NEEA 官网；3 月中旬确认报名与考点，报名后把考试日期、考点地址写进计划。",
+        "每周日把错题按同义替换、词形变化、商务搭配分类，并重做本周错题；每两周回看一次词汇本。"
+      ],
+      materials: "真题集第 2 辑第 3–4 套、第 3 辑全 4 套、第 4 辑第 1–2 套；Write & Improve；Teacher Handbook；口试手册；学生用书与同步辅导（只查漏补缺）",
+      milestone: "4/18 前完成这 8 套真题；第 3 辑任取 1 套 Reading+Listening 正确率 ≥ 65%；Writing 45 分钟内写完 2 篇；Speaking Part 2 能脱稿 1 分钟陈述 3 个话题；完成报名。"
+    },
+    {
+      name: "冲刺期",
+      range: "2027-04-19 ~ 2027-05-15",
+      goal: "全真模考 + 薄弱项收口：用第 4 辑剩余 2 套、第 5 辑前 2 套每周 1 套全流程模考，把用时、正确率和写作速度稳定在考试要求内。",
+      tasks: [
+        "每周六按考试顺序全真模考：Reading+Writing 连做 105 分钟、Listening 40 分钟，不查词、不暂停、不提前对答案。",
+        "周日复盘：逐题订正，记录各 Part 正确率与用时；正确率低于 65% 的 Part 下周加练 2 组。",
+        "写作：每周 2 篇限时（Part 1 用 20 分钟，Part 2 用 25 分钟）；写完先自查要点、语气、字数，再用 Teacher Handbook 范文与 Write & Improve 反馈改二稿。",
+        "听力：每天 15 分钟精听本周模考错题段，重点练 Part 2/3 的同义替换、数字与拼写。",
+        "口语：每周 2–3 次 14 分钟全流程模拟（Part 1–3），搭档互评或录音回听，只改最影响分数的 1–2 个问题。",
+        "错题二刷：按 Part 重做 2 月以来的错题，仍错的题标红，考前一周只看标红题。",
+        "真题使用：第 4 辑第 3–4 套、第 5 辑第 1–2 套；第 5 辑最后 2 套封存不动，留给考前一周。"
+      ],
+      materials: "真题集第 4 辑第 3–4 套、第 5 辑第 1–2 套（每周 1 套全真模考）；Teacher Handbook 范文；Write & Improve；口试手册话题卡；错题本",
+      milestone: "连续 2 套模考 Reading+Listening 正确率 ≥ 65%，Reading+Writing 105 分钟内完成，Writing 两篇在 45 分钟内写完；错题二刷正确率 ≥ 80%；完成 4 次以上口语全流程模拟。"
+    },
+    {
+      name: "考前一周",
+      range: "2027-05-16 ~ 2027-05-22",
+      goal: "稳住正确率与生物钟：做最后 2 套封存真题，之后只回顾错题本、词汇本与写作模板，把作息调到考试时段。",
+      tasks: [
+        "5/16 用第 5 辑第 3 套做全真模考：Reading+Writing 连做 105 分钟、Listening 40 分钟，按考试日开始时间开考。",
+        "5/17 复盘模考，只订正错题、记错因，不做新题。",
+        "5/19 用第 5 辑第 4 套做 Reading+Listening 限时（60 + 40 分钟），写作改看范文与自己的二稿。",
+        "5/18、5/20 各做 1 次口语全流程模拟（Part 1–3，14 分钟），搭档互评，只调最影响分数的 1 个问题。",
+        "每天 15 分钟听真题听力保持耳朵、5 分钟跟读；词汇只看标记的错词，不背新词。",
+        "5/21 按准考证核对考点地址、到场时间与证件文具，确认一次路线；22:30 前睡。",
+        "5/22 轻量收尾：30 分钟过写作格式与常用句型、口语 Part 2 话题卡；不做整套题，早睡。"
+      ],
+      materials: "真题集第 5 辑第 3–4 套（封存模考）；错题本、词汇本、写作二稿与 Teacher Handbook 范文；口试手册话题卡",
+      milestone: "两次模考按考试节奏完成，作息稳定；5/23 按 NEEA 公告与准考证时间提前到场（考试日期以公告为准，如有调整，模考与冲刺节点整体顺延）。"
+    }
+  ],
+  weekly: [
+    {
+      d: "周一",
+      task: "词汇 20 个（新词 10 + 复习 10）＋ 听力 Part 1 一组：先限时做题，再对照原文精听错题，跟读 5 分钟（约 45 分钟）"
+    },
+    {
+      d: "周二",
+      task: "词汇 20 个 ＋ 阅读 Part 4/Part 5 限时一组（基础期用学生用书/同步辅导练习，强化期起用真题），订正并整理同义替换与词形变换（约 50 分钟）"
+    },
+    {
+      d: "周三",
+      task: "词汇 20 个 ＋ 写作 1 篇：Part 1 邮件与 Part 2 报告/提案隔周轮换；写完对照 Teacher Handbook 范文自查，并提交 Write & Improve，下一周按反馈改二稿（约 50 分钟）"
+    },
+    {
+      d: "周四",
+      task: "词汇 20 个 ＋ 听力 Part 2/Part 3 一组，错题回听 3 遍，摘录 5 个商务搭配（约 45 分钟）"
+    },
+    {
+      d: "周五",
+      task: "词汇 20 个 ＋ 口语：口试手册话题卡 2 张，Part 1 问答 + Part 2 各 1 分钟陈述，录音回听；有搭档就加练 Part 3（约 45 分钟）"
+    },
+    {
+      d: "周六",
+      task: "整块训练（90 分钟起）：Reading 60 分钟限时 + 订正 20 分钟 + 生词入本 10 分钟；强化期加 Listening 40 分钟，冲刺期改为 Reading+Writing 连做 105 分钟"
+    },
+    {
+      d: "周日",
+      task: "复盘 60 分钟：重做本周错题，词汇自测 50 个（错 5 个以上的下周重背），统计各 Part 正确率与用时，写下周 3 个重点；不学新内容"
+    }
+  ],
+  daily: [
+    "词汇 15 分钟：20 个（新词 10 + 复习 10），按单元主题或真题生词分组记，每个词记 1 个商务搭配 + 1 个例句。",
+    "当日主项 30–40 分钟：按每周安排做专项（周一/周四听力、周二阅读、周三写作、周五口语），限时完成后立刻订正。",
+    "精听/跟读 10–15 分钟：当天错题对应的原文听 2–3 遍，再跟读 5 分钟；听力日可并入主项。",
+    "机动 5–10 分钟：写作日过一遍自查清单（要点、格式、语气、字数），口语日回听录音，其他日重做 3 道错题。",
+    "收尾 5 分钟：错题与生词入本并标错因（生词/同义替换/词形/粗心）；全天合计约 60–85 分钟，周日用 60 分钟复盘。"
+  ],
+  tips: [
+    "Reading 60 分钟与 Writing 45 分钟连考 105 分钟：基础期后半段起每周至少 1 次整块计时，先做有把握的题，写作留足 45 分钟。",
+    "Write & Improve 每篇提交后按反馈改二稿再提交，重点看要点是否覆盖、商务语气与字数（Part 1 120–140 词，Part 2 200–250 词）；只写不改等于没练。",
+    "口语尽早找固定搭档，每周至少 2 次练 Part 2 个人陈述与 Part 3 协作讨论；找不到搭档就按考试流程录音自评。",
+    "真题集最新 2 套（第 5 辑后 2 套）留到考前两周模考；日常练习严格限时，不查词、不暂停、不提前对答案。",
+    "错题本只记错因和正确选项的同义替换，不抄整篇；每周日重做本周错题，考前三天只看错题本、词汇本与写作模板。",
+    "2027 年具体日期与报名以 NEEA 公告为准（2026 年为 5 月 23 日，报名约在 3 月中旬）：2 月底起每两周查一次 NEEA 官网，3 月确认报名与考点；日期若有调整，模考与冲刺节点整体顺延。"
+  ]
+};
+</script>
+<script>
+(function () {
+  "use strict";
+  var V = window.BEC_VOCAB || [];
+  var R = window.BEC_READING || { parts: [], sets: [] };
+  var L = window.BEC_LISTENING || { parts: [], sets: [] };
+  var W = window.BEC_WRITING || { tasks: [], phrases: {}, templates: [] };
+  var S = window.BEC_SPEAKING || { part1: [], part2: [], part3: [], phrases: {}, topics: [] };
+  var P = window.BEC_PLAN || { materials: [], phases: [], weekly: [], daily: [], tips: [] };
+
+  var view = document.getElementById("view");
+  var tabsEl = document.getElementById("tabs");
+  var topCount = document.getElementById("topCount");
+
+  var LS = {
+    get: function (k, d) { try { var v = localStorage.getItem("bec:" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem("bec:" + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function nl2br(s) { return esc(s).replace(/\n/g, "<br>"); }
+  function norm(s) { return String(s || "").toLowerCase().replace(/\s+/g, "").replace(/[’']/g, "'").replace(/[，。；：！？]/g, function (c) { return ({ "，": ",", "。": ".", "；": ";", "：": ":", "！": "!", "？": "?" })[c]; }); }
+
+  var TABS = [["home", "首页"], ["vocab", "词汇"], ["reading", "阅读"], ["listening", "听力"], ["writing", "写作"], ["speaking", "口语"], ["plan", "计划"]];
+  var tab = LS.get("tab", "home");
+
+  var EXAM_DATE = new Date("2027-05-23T00:00:00+08:00");
+  function daysLeft() { var d = Math.ceil((EXAM_DATE - Date.now()) / 86400000); return d > 0 ? d : 0; }
+
+  function renderTabs() {
+    tabsEl.innerHTML = TABS.map(function (t) {
+      return '<button data-tab="' + t[0] + '"' + (tab === t[0] ? ' class="on"' : "") + ">" + t[1] + "</button>";
+    }).join("");
+    topCount.textContent = "距 2027-05-23 还有 " + daysLeft() + " 天";
+  }
+
+  /* ============================== 首页 ============================== */
+  function renderHome() {
+    var vocabN = V.length;
+    var readQ = 0; (R.sets || []).forEach(function (s) { readQ += (s.questions || []).length; });
+    var lisQ = 0; (L.sets || []).forEach(function (s) { lisQ += (s.questions || []).length; });
+    var stat = LS.get("vocab_stats", { right: 0, wrong: 0 });
+
+    var html = '<div class="hero"><h1>BEC Vantage 中级 · 备考站</h1>' +
+      '<p>目标：2027 年 5 月 剑桥商务英语中级（BEC Vantage，CEFR B2）</p>' +
+      '<div class="days">' + daysLeft() + ' 天</div>' +
+      '<p class="small">2026 年 BEC 中级为 5 月 23 日考试、3 月 11~17 日报名（NEEA）。2027 年具体日期与报名时间以 bec.neea.edu.cn 公告为准，建议 2027 年 1 月起每周查一次。</p></div>';
+
+    html += '<h2>考试结构（按官方 Handbook）</h2><table class="tbl"><tr><th>部分</th><th>时间</th><th>题量</th><th>内容</th></tr>' +
+      '<tr><td><b>阅读</b></td><td>60 分钟</td><td>52 题 / 6 部分</td><td>短文本理解、句子填空、长文选择、完形、开放填空等</td></tr>' +
+      '<tr><td><b>写作</b></td><td>45 分钟</td><td>2 题</td><td>Part 1 内部邮件（约 120~140 词）；Part 2 report / proposal / letter（约 200~250 词）</td></tr>' +
+      '<tr><td><b>听力</b></td><td>约 40 分钟</td><td>30 题 / 3 部分</td><td>短对话三选一、信息填空、长对话/独白选择</td></tr>' +
+      '<tr><td><b>口语</b></td><td>约 14 分钟</td><td>3 部分</td><td>Part 1 面试、Part 2 迷你演讲（准备 1 分钟）、Part 3 搭档讨论</td></tr></table>' +
+      '<p class="small muted mt">阅读与写作连考合计 105 分钟；成绩分 Grade A/B/C（通过，对应 B2 及以上）与 D/E（B1）。具体以 Cambridge English 官方说明为准。</p>';
+
+    html += '<h2>本科学什么（六份资料怎么用）</h2><div class="mat">' + (P.materials || []).map(function (m) {
+      return '<div class="card"><h3>' + esc(m.name) + '</h3><div class="small muted">' + esc(m.stage || "") + '</div><p class="small" style="margin:6px 0 0">' + esc(m.use) + '</p></div>';
+    }).join("") + '</div>';
+
+    html += '<h2>现在这个站里有什么</h2><div class="grid">' +
+      '<div class="stat"><b>' + vocabN + '</b><span>商务词汇（音标·释义·搭配·考法·星级）</span></div>' +
+      '<div class="stat"><b>' + readQ + '</b><span>阅读练习题（Part 1~5 原创）</span></div>' +
+      '<div class="stat"><b>' + lisQ + '</b><span>听力文字稿练习（Part 1~3）</span></div>' +
+      '<div class="stat"><b>' + (W.tasks || []).length + '</b><span>写作范文与点评（Part 1/2）</span></div>' +
+      '<div class="stat"><b>' + ((S.part1 || []).length + (S.part2 || []).length * 1 + (S.part3 || []).length) + '</b><span>口语题（Part 1/2/3）</span></div>' +
+      '<div class="stat"><b>' + (stat.right + stat.wrong ? Math.round(stat.right / (stat.right + stat.wrong) * 100) + "%" : "—") + '</b><span>词汇测试正确率</span></div>' +
+      '</div>';
+
+    html += '<h2>今天怎么练</h2><div class="card"><ul class="tight">' + (P.daily || []).map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + '</ul>' +
+      '<p class="small muted">建议每天 60~90 分钟：词汇 15 分钟 → 阅读/听力 30 分钟 → 写作或口语 20 分钟。详细周计划见「计划」。</p></div>';
+
+    html += '<div class="card"><b>关于资料</b><p class="small" style="margin:6px 0 0">站内题目和例句是按 BEC 大纲原创的练习，不是真题原文——真题集、学生用书、Business Benchmark、Teacher Handbook、陈小慰口试手册的版权内容需要你提供电子版后才能摘录整理；Write & Improve 是剑桥官网的作文批改工具，可把自己的作文粘进去获得等级反馈。</p></div>';
+
+    view.innerHTML = html;
+  }
+
+  /* ============================== 词汇 ============================== */
+  var vb = { idx: 0, revealed: false, mode: "browse", filter: "all", test: null };
+
+  function vocabList(filter) {
+    var st = LS.get("vocab", { known: [], star: [] });
+    return V.filter(function (w) {
+      if (filter === "known") return st.known.indexOf(w.w) > -1;
+      if (filter === "star") return st.star.indexOf(w.w) > -1;
+      if (filter === "unknown") return st.known.indexOf(w.w) < 0;
+      if (filter === "阅读" || filter === "听力" || filter === "写作" || filter === "口语") return (w.tags || []).indexOf(filter) > -1;
+      return true;
+    });
+  }
+
+  function renderVocab() {
+    var st = LS.get("vocab", { known: [], star: [] });
+    var stats = LS.get("vocab_stats", { right: 0, wrong: 0 });
+    var list = vocabList(vb.filter);
+    if (vb.idx >= list.length) vb.idx = 0;
+    var acc = stats.right + stats.wrong ? Math.round(stats.right / (stats.right + stats.wrong) * 100) + "%" : "—";
+
+    var html = '<h1>商务词汇</h1><p class="muted">' + V.length + ' 个 BEC 中级高频词 · 每个词带英式音标、释义、英文解释、常见搭配、商务例句、考查场景和星级。</p>';
+    html += '<div class="grid"><div class="stat"><b>' + V.length + '</b><span>词汇总数</span></div><div class="stat"><b>' + st.known.length + '</b><span>已掌握</span></div><div class="stat"><b>' + st.star.length + '</b><span>收藏</span></div><div class="stat"><b>' + acc + '</b><span>测试正确率（' + stats.right + '/' + (stats.right + stats.wrong) + '）</span></div></div>';
+
+    html += '<div class="row mt"><button class="btn' + (vb.mode === "browse" ? " on" : "") + '" data-vmode="browse">词卡学习</button>' +
+      '<button class="btn' + (vb.mode === "test" ? " on" : "") + '" data-vmode="test">自测（词义 / 拼写）</button>' +
+      '<span class="muted small">收藏的词会存在手机里，关掉浏览器再打开还在。</span></div>';
+
+    if (vb.mode === "browse") {
+      html += '<div class="filterbar">' + [["all", "全部"], ["unknown", "未掌握"], ["known", "已掌握"], ["star", "收藏 ★"], ["阅读", "阅读"], ["听力", "听力"], ["写作", "写作"], ["口语", "口语"]].map(function (f) {
+        return '<button class="' + (vb.filter === f[0] ? "on" : "") + '" data-vfilter="' + f[0] + '">' + f[1] + "</button>";
+      }).join("") + '</div>';
+
+      if (!list.length) { html += '<div class="card muted">这个筛选下还没有词。</div>'; }
+      else {
+        var w = list[vb.idx];
+        var isStar = st.star.indexOf(w.w) > -1, isKnown = st.known.indexOf(w.w) > -1;
+        html += '<div class="vcard"><div class="row" style="justify-content:space-between"><span class="muted small">' + (vb.idx + 1) + " / " + list.length + "</span><span>" +
+          (w.tags || []).map(function (t) { return '<span class="badge">' + esc(t) + "</span>"; }).join("") +
+          '<span class="badge o">' + "★".repeat(w.star || 1) + "</span></span></div>" +
+          '<div class="vword">' + esc(w.w) + '</div><div class="vipa">' + esc(w.ipa || "") + " " + esc(w.pos || "") + "</div>";
+        if (!vb.revealed) {
+          html += '<div class="mt"><button class="btn pri" data-vact="reveal">显示释义</button></div>';
+        } else {
+          html += '<div class="vcn">' + esc(w.cn) + "</div>" +
+            (w.en ? '<div class="ven">' + esc(w.en) + "</div>" : "") +
+            (w.col && w.col.length ? '<ul class="cols">' + w.col.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +
+            (w.ex ? '<div class="ex">' + esc(w.ex) + (w.exCn ? '<div class="cn">' + esc(w.exCn) + "</div>" : "") + "</div>" : "") +
+            (w.exam ? '<p class="small muted" style="margin-top:6px">考法：' + esc(w.exam) + "</p>" : "");
+        }
+        html += '<div class="row mt"><button class="btn sm' + (isStar ? " on" : "") + '" data-vact="star">' + (isStar ? "★ 已收藏" : "☆ 收藏") + "</button>" +
+          '<button class="btn sm' + (isKnown ? " ok" : "") + '" data-vact="known">' + (isKnown ? "✓ 已掌握" : "标记已掌握") + "</button></div>" +
+          '<div class="row mt"><button class="btn" data-vact="prev">上一词</button><button class="btn pri" data-vact="next">下一词</button></div></div>';
+      }
+    } else {
+      html += renderVocabTest();
+    }
+    view.innerHTML = html;
+  }
+
+  function newVocabTest() {
+    if (!V.length) return;
+    var w = V[Math.floor(Math.random() * V.length)];
+    var type = Math.random() < 0.6 ? "mc" : "spell";
+    var t = { w: w, type: type, options: [], answer: -1, picked: null, checked: false, ok: false, typed: "" };
+    if (type === "mc") {
+      var opts = [w.cn];
+      var tries = 0;
+      while (opts.length < 4 && tries < 200) {
+        var o = V[Math.floor(Math.random() * V.length)];
+        if (o.cn !== w.cn && opts.indexOf(o.cn) < 0) opts.push(o.cn);
+        tries++;
+      }
+      for (var i = opts.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var tmp = opts[i]; opts[i] = opts[j]; opts[j] = tmp; }
+      t.options = opts; t.answer = opts.indexOf(w.cn);
+    }
+    vb.test = t;
+    renderVocab();
+  }
+
+  function renderVocabTest() {
+    var t = vb.test;
+    if (!t) { newVocabTest(); return ""; }
+    var w = t.w;
+    var html = '<div class="vcard">';
+    if (t.type === "mc") {
+      html += '<div class="muted small">词义自测 · ' + (w.tags || []).join(" / ") + '</div><div class="vword" style="margin-top:4px">' + esc(w.w) + '</div><div class="vipa">' + esc(w.ipa || "") + " " + esc(w.pos || "") + "</div>" +
+        '<div class="opts">' + t.options.map(function (o, i) {
+          var cls = "opt";
+          if (t.checked) { if (i === t.answer) cls += " ok"; else if (i === t.picked) cls += " bad"; }
+          return '<button class="' + cls + '" data-vopt="' + i + '"' + (t.checked ? " disabled" : "") + ">" + "ABCD"[i] + ". " + esc(o) + "</button>";
+        }).join("") + "</div>";
+    } else {
+      html += '<div class="muted small">拼写自测 · 根据中文写英文</div><div class="vcn" style="font-size:19px;margin-top:6px">' + esc(w.cn) + '</div>' +
+        '<div class="vipa">' + esc(w.pos || "") + " · " + (w.w.length) + " 个字母 · 首字母 " + esc(w.w[0]) + "</div>" +
+        '<div class="row mt"><input class="input" id="vspell" placeholder="输入英文单词" style="flex:1;min-width:180px" ' + (t.checked ? "disabled" : "") + ' value="' + esc(t.typed || "") + '">' +
+        (t.checked ? "" : '<button class="btn pri" data-vact="check-spell">检查</button>') + "</div>";
+    }
+    if (t.checked) {
+      html += '<div class="fb ' + (t.ok ? "ok" : "bad") + '">' + (t.ok ? "✓ 答对了" : "✗ 答错：" + esc(w.w) + "（" + esc(w.ipa || "") + "）" + esc(w.cn)) + "</div>" +
+        '<div class="vcn">' + esc(w.w) + "　" + esc(w.cn) + '</div>' + (w.ex ? '<div class="ex">' + esc(w.ex) + (w.exCn ? '<div class="cn">' + esc(w.exCn) + "</div>" : "") + "</div>" : "") +
+        '<div class="row mt"><button class="btn pri" data-vact="next-test">下一题</button></div>';
+    }
+    html += "</div>";
+    return html;
+  }
+
+  function vocabAct(a) {
+    var st = LS.get("vocab", { known: [], star: [] });
+    var list = vocabList(vb.filter);
+    var w = list[Math.min(vb.idx, list.length - 1)];
+    if (a === "reveal") { vb.revealed = true; renderVocab(); return; }
+    if (a === "next") { vb.idx = (vb.idx + 1) % Math.max(1, list.length); vb.revealed = false; renderVocab(); return; }
+    if (a === "prev") { vb.idx = (vb.idx - 1 + list.length) % Math.max(1, list.length); vb.revealed = false; renderVocab(); return; }
+    if (a === "next-test") { newVocabTest(); return; }
+    if (!w) return;
+    if (a === "star") { var i = st.star.indexOf(w.w); if (i > -1) st.star.splice(i, 1); else st.star.push(w.w); LS.set("vocab", st); renderVocab(); return; }
+    if (a === "known") { var k = st.known.indexOf(w.w); if (k > -1) st.known.splice(k, 1); else st.known.push(w.w); LS.set("vocab", st); renderVocab(); return; }
+    if (a === "check-spell") {
+      var t = vb.test; var el = document.getElementById("vspell");
+      t.typed = el ? el.value : "";
+      if (!t.typed.trim()) return;
+      t.checked = true; t.ok = norm(t.typed) === norm(t.w.w);
+      var s = LS.get("vocab_stats", { right: 0, wrong: 0 }); if (t.ok) s.right++; else s.wrong++; LS.set("vocab_stats", s);
+      renderVocab();
+      return;
+    }
+    if (a.indexOf("vopt:") === 0) {
+      var t2 = vb.test; if (t2.checked) return;
+      t2.picked = +a.split(":")[1]; t2.checked = true; t2.ok = t2.picked === t2.answer;
+      var s2 = LS.get("vocab_stats", { right: 0, wrong: 0 }); if (t2.ok) s2.right++; else s2.wrong++; LS.set("vocab_stats", s2);
+      renderVocab();
+    }
+  }
+
+  /* ============================== 阅读 / 听力 ============================== */
+  var readState = { open: null, ans: {} }; // ans: qkey -> {picked, ok}
+  var listState = { open: null, ans: {} };
+
+  function renderQList(set, type) {
+    var state = type === "reading" ? readState : listState;
+    var pre = type + ":" + set.id + ":";
+    return (set.questions || []).map(function (q, i) {
+      var key = pre + i; var rec = state.ans[key];
+      var title = '<div class="qtitle"><span class="qnum">' + (i + 1) + '.</span>' + nl2br(q.q) + "</div>";
+      if (q.answers) {
+        var val = rec ? rec.picked : "";
+        return '<div class="qitem">' + title + '<div class="row mt"><input class="input" data-qfill="' + key + '" style="flex:1;min-width:180px" placeholder="填一个词" value="' + esc(val) + '"' + (rec ? " disabled" : "") + '>' +
+          (rec ? "" : '<button class="btn pri" data-qcheck="' + key + '">对答案</button>') + "</div>" +
+          (rec ? '<div class="fb ' + (rec.ok ? "ok" : "bad") + '">' + (rec.ok ? "✓ 正确" : "✗ 答案：" + esc((q.answers || []).join(" 或 "))) + "</div>" : "") +
+          (rec && q.explain ? '<div class="exp">' + nl2br(q.explain) + "</div>" : "") + "</div>";
+      }
+      var opts = (q.options || []).map(function (o, j) {
+        var cls = "opt";
+        if (rec) { if (j === q.answer) cls += " ok"; else if (j === rec.picked) cls += " bad"; }
+        return '<button class="' + cls + '" data-qpick="' + key + ":" + j + '"' + (rec ? " disabled" : "") + ">" + "ABCD"[j] + ". " + esc(o) + "</button>";
+      }).join("");
+      return '<div class="qitem">' + title + '<div class="opts">' + opts + "</div>" +
+        (rec ? '<div class="fb ' + (rec.ok ? "ok" : "bad") + '">' + (rec.ok ? "✓ 回答正确" : "✗ 正确答案：" + "ABCD"[q.answer]) + "</div>" + (q.explain ? '<div class="exp">' + nl2br(q.explain) + "</div>" : "") : "") + "</div>";
+    }).join("");
+  }
+
+  function answeredCount(set, type) {
+    var state = type === "reading" ? readState : listState;
+    var pre = type + ":" + set.id + ":";
+    var n = 0; (set.questions || []).forEach(function (q, i) { if (state.ans[pre + i]) n++; });
+    return n;
+  }
+
+  function renderReading() {
+    if (readState.open) {
+      var set = (R.sets || []).filter(function (s) { return s.id === readState.open; })[0];
+      if (!set) { readState.open = null; return renderReading(); }
+      var qs = set.questions || []; var done = answeredCount(set, "reading");
+      view.innerHTML = '<div class="row"><button class="btn" data-close-set="reading">← 返回阅读列表</button></div>' +
+        '<h2><span class="partno">Part ' + set.part + '</span>' + esc(set.title) + '</h2>' +
+        (set.intro ? '<p class="muted small">' + esc(set.intro) + '</p>' : "") +
+        '<div class="passage">' + esc(set.text || "").replace(/\[gap\]/g, "______") + "</div>" +
+        '<p class="small muted mt">已答 ' + done + " / " + qs.length + "</p>" +
+        renderQList(set, "reading") +
+        '<div class="row mt"><button class="btn" data-reset-set="reading">重新做本组</button></div>';
+      return;
+    }
+    var html = '<h1>阅读 Reading</h1><p class="muted">' + esc(R.intro || "") + "</p>";
+    html += '<h2>六个部分 · 题型与技巧</h2>' + (R.parts || []).map(function (p) {
+      return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
+        '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + "</p><ul class=\"tight small\">" + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
+    }).join("");
+    html += '<h2>练习题</h2><div class="grid">' + (R.sets || []).map(function (s) {
+      var done = answeredCount(s, "reading");
+      return '<button class="card" style="text-align:left;cursor:pointer" data-open-set="reading:' + s.id + '"><div class="small muted"><span class="partno">Part ' + s.part + "</span> " + (s.questions || []).length + " 题</div><b>" + esc(s.title) + "</b>" +
+        (done ? '<div class="small muted">已答 ' + done + "/" + (s.questions || []).length + "</div>" : "") + "</button>";
+    }).join("") + "</div>";
+    view.innerHTML = html;
+  }
+
+  function renderListening() {
+    if (listState.open) {
+      var set = (L.sets || []).filter(function (s) { return s.id === listState.open; })[0];
+      if (!set) { listState.open = null; return renderListening(); }
+      var done = answeredCount(set, "listening");
+      view.innerHTML = '<div class="row"><button class="btn" data-close-set="listening">← 返回听力列表</button></div>' +
+        '<h2><span class="partno">Part ' + set.part + '</span>' + esc(set.title) + '</h2>' +
+        '<p class="muted small">' + esc(set.audioNote || "") + '</p>' +
+        '<details class="script"><summary>点击展开 / 收起 录音文字稿（先试着自己“听”完再做）</summary><div class="passage">' + esc(set.script || "") + "</div></details>" +
+        '<p class="small muted mt">已答 ' + done + " / " + (set.questions || []).length + "</p>" +
+        renderQList(set, "listening") +
+        '<div class="row mt"><button class="btn" data-reset-set="listening">重新做本组</button></div>';
+      return;
+    }
+    var html = '<h1>听力 Listening</h1><p class="muted">' + esc(L.note || "") + "</p>";
+    html += '<h2>三个部分 · 题型与技巧</h2>' + (L.parts || []).map(function (p) {
+      return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
+        '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + '</p><ul class="tight small">' + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
+    }).join("");
+    html += '<h2>文字稿练习</h2><div class="grid">' + (L.sets || []).map(function (s) {
+      var done = answeredCount(s, "listening");
+      return '<button class="card" style="text-align:left;cursor:pointer" data-open-set="listening:' + s.id + '"><div class="small muted"><span class="partno">Part ' + s.part + "</span> " + (s.questions || []).length + " 题</div><b>" + esc(s.title) + "</b>" +
+        (done ? '<div class="small muted">已答 ' + done + "/" + (s.questions || []).length + "</div>" : "") + "</button>";
+    }).join("") + "</div>";
+    view.innerHTML = html;
+  }
+
+  function qAct(a) {
+    // a: "reading:<id>:<i>:<opt>" | "reading:<id>:<i>" for fill check
+    var parts = a.split(":");
+    var type = parts[0], id = parts[1], qi = +parts[2];
+    var state = type === "reading" ? readState : listState;
+    var sets = type === "reading" ? (R.sets || []) : (L.sets || []);
+    var set = sets.filter(function (s) { return s.id === id; })[0]; if (!set) return;
+    var q = (set.questions || [])[qi]; if (!q) return;
+    var key = type + ":" + id + ":" + qi;
+    if (state.ans[key]) return;
+    if (parts.length === 4) {
+      var picked = +parts[3];
+      state.ans[key] = { picked: picked, ok: picked === q.answer };
+    } else {
+      var el = document.querySelector('[data-qfill="' + key + '"]');
+      var v = el ? el.value.trim() : ""; if (!v) return;
+      var ok = (q.answers || []).some(function (x) { return norm(x) === norm(v); });
+      state.ans[key] = { picked: v, ok: ok };
+    }
+    if (type === "reading") renderReading(); else renderListening();
+  }
+
+  /* ============================== 写作 ============================== */
+  var writingOpen = {};
+
+  function renderWriting() {
+    var html = '<h1>写作 Writing</h1><p class="muted">' + esc(W.intro || "") + "</p>";
+    if (W.rubric && W.rubric.length) html += '<div class="card"><b>评分看四点</b><ul class="tight">' + W.rubric.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><p class=\"small muted\">剑桥考官按内容完成度、语域与格式、组织衔接、语言范围与准确性给分；BEC 写作总分 50，Part 1 约 20 分、Part 2 约 30 分（按官方为准）。</p></div>";
+
+    html += '<h2>写作任务与范文</h2>' + (W.tasks || []).map(function (t) {
+      var draft = LS.get("draft:" + t.id, "");
+      var open = writingOpen[t.id];
+      var s = '<div class="card"><div class="row" style="justify-content:space-between"><b>Part ' + t.part + " · " + esc(t.type || "") + "</b><span class=\"badge\">" + esc(t.wordRange || "") + " 词</span></div>" +
+        '<h3 style="margin-top:6px">' + esc(t.title) + "</h3>" +
+        '<div class="passage" style="font-size:14px">' + nl2br(t.prompt) + "</div>" +
+        '<textarea class="essay mt" data-draft="' + t.id + '" placeholder="在这里写你的作文…（自动保存在本机浏览器）">' + esc(draft) + "</textarea>" +
+        '<div class="row"><span class="wcount" id="wc-' + t.id + '">' + wordCount(draft) + ' 词</span>' +
+        '<button class="btn sm" data-wclear="' + t.id + '">清空</button>' +
+        '<button class="btn sm' + (open ? " on" : "") + '" data-wopen="' + t.id + '">' + (open ? "收起范文与点评" : "看范文与点评") + "</button></div>";
+      if (open) {
+        s += '<h3>参考范文</h3><div class="model">' + esc(t.model) + "</div>" +
+          (t.comments && t.comments.length ? '<h3>点评</h3><ul class="tight">' + t.comments.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +
+          (t.useful && t.useful.length ? '<p class="small"><b>可借用短语：</b>' + t.useful.map(function (p) { return '<span class="chip">' + esc(p) + "</span>"; }).join("") + "</p>" : "") +
+          (t.selfCheck && t.selfCheck.length ? '<p class="small"><b>自评清单：</b></p><ul class="tight small">' + t.selfCheck.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "");
+      }
+      s += "</div>";
+      return s;
+    }).join("");
+
+    html += '<h2>万能模板</h2>' + (W.templates || []).map(function (t) {
+      return '<details class="part"><summary>' + esc(t.name) + '</summary><div class="model mt" style="font-size:14px">' + esc(t.text) + "</div></details>";
+    }).join("");
+
+    if (W.phrases) {
+      html += '<h2>写作常用表达</h2><div class="grid">' + Object.keys(W.phrases).map(function (k) {
+        return '<div class="card"><b>' + esc(k) + '</b><ul class="tight small">' + (W.phrases[k] || []).map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>";
+      }).join("") + "</div>";
+    }
+    html += '<div class="card"><b>Write & Improve（剑桥官方）</b><p class="small" style="margin:6px 0 0">把上面写好的作文复制到 <a href="https://writeandimprove.com" target="_blank" rel="noopener">writeandimprove.com</a> 的 Free writing / Workbook 里提交，系统会给 CEFR 等级反馈并标注可改之处。建议流程：自己写 → 看本站范文对比 → 提交 W&I → 按反馈改二稿 → 再提交一次看等级有没有升。</p></div>';
+    view.innerHTML = html;
+  }
+
+  function wordCount(s) { s = String(s || "").trim(); if (!s) return 0; return s.split(/\s+/).filter(Boolean).length; }
+
+  /* ============================== 口语 ============================== */
+  var speakShow = {};
+
+  function renderSpeaking() {
+    var html = '<h1>口语 Speaking</h1><p class="muted">' + esc(S.intro || "") + "</p>";
+    html += (S.parts || []).map(function (p) {
+      return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + '</summary><p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + '</p><ul class="tight small">' + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
+    }).join("");
+
+    html += '<h2>Part 1 · 面试问答</h2>' + (S.part1 || []).map(function (q, i) {
+      var open = speakShow["p1-" + i];
+      return '<div class="qitem"><div class="qtitle">' + esc(q.q) + '</div>' + (open ? '<div class="exp">' + (q.samples || []).map(function (s) { return nl2br(s); }).join("<br>") + "</div>" : "") +
+        '<button class="btn sm mt" data-speak="p1-' + i + '">' + (open ? "收起参考" : "看参考回答") + "</button></div>";
+    }).join("");
+
+    html += '<h2>Part 2 · 迷你演讲（1 分钟）</h2>' + (S.part2 || []).map(function (t, i) {
+      var open = speakShow["p2-" + i];
+      return '<div class="card"><b>' + esc(t.topic) + '</b><ul class="tight small">' + (t.prompts || []).map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" +
+        '<button class="btn sm" data-speak="p2-' + i + '">' + (open ? "收起" : "看结构 + 参考演讲") + "</button>" +
+        (open ? '<div class="exp"><b>结构：</b>' + (t.structure || []).map(function (s) { return "① " + esc(s); }).join("　") + '<div class="model mt">' + esc(t.sample) + "</div>" +
+          (t.phrases && t.phrases.length ? "<p class='small'>" + t.phrases.map(function (p) { return '<span class="chip">' + esc(p) + "</span>"; }).join("") + "</p>" : "") + "</div>" : "") + "</div>";
+    }).join("");
+
+    html += '<h2>Part 3 · 搭档讨论</h2>' + (S.part3 || []).map(function (t, i) {
+      var open = speakShow["p3-" + i];
+      return '<div class="card"><b>' + esc(t.task) + '</b>' +
+        '<p class="small mt"><b>可讨论的点：</b>' + (t.ideas || []).map(function (x) { return '<span class="chip">' + esc(x) + "</span>"; }).join("") + "</p>" +
+        '<button class="btn sm" data-speak="p3-' + i + '">' + (open ? "收起" : "看追问 + 参考对话") + "</button>" +
+        (open ? '<div class="exp"><b>追问：</b>' + (t.followup || []).map(function (x) { return "<div>· " + esc(x) + "</div>"; }).join("") +
+          "<div class='mt'>" + (t.sample || []).map(function (s) { return "<div>" + esc(s) + "</div>"; }).join("") + "</div></div>" : "") + "</div>";
+    }).join("");
+
+    if (S.phrases) {
+      html += '<h2>口语常用功能表达</h2><div class="grid">' + Object.keys(S.phrases).map(function (k) {
+        return '<div class="card"><b>' + esc(k) + '</b><ul class="tight small">' + (S.phrases[k] || []).map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>";
+      }).join("") + "</div>";
+    }
+    if (S.topics && S.topics.length) {
+      html += '<h2>高频口试话题（自练抽签）</h2><div class="card"><div id="topicBox">' + S.topics.map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + '</div><button class="btn pri mt" data-speak="random">随机抽一个话题</button> <span class="muted small" id="topicPick"></span></div>';
+    }
+    view.innerHTML = html;
+  }
+
+  /* ============================== 计划 ============================== */
+  function renderPlan() {
+    var done = LS.get("plan_done", {});
+    var html = '<h1>学习计划</h1><p class="muted">' + esc(P.goal || "") + " · " + esc(P.start || "") + " → " + esc(P.exam || "") + "</p>";
+    html += '<div class="card"><b>关于考期</b><p class="small" style="margin:6px 0 0">' + esc(P.examNote || "") + "</p></div>";
+
+    html += '<h2>六份资料怎么用</h2><div class="mat">' + (P.materials || []).map(function (m) {
+      return '<div class="card"><h3>' + esc(m.name) + '</h3><div class="small muted">' + esc(m.stage || "") + '</div><p class="small" style="margin:6px 0 0">' + esc(m.use) + "</p></div>";
+    }).join("") + "</div>";
+
+    html += '<h2>四个阶段</h2><p class="small muted">勾选表示完成（存在本机浏览器）。</p>';
+    (P.phases || []).forEach(function (ph, i) {
+      html += '<div class="phase"><h3>' + esc(ph.name) + ' <span class="muted small">' + esc(ph.range || "") + "</span></h3><p class=\"small\" style=\"margin:4px 0\"><b>目标：</b>" + esc(ph.goal || "") + "</p><ul class=\"tight\">";
+      (ph.tasks || []).forEach(function (t, j) {
+        var k = "p" + i + "-" + j;
+        html += '<li class="chk' + (done[k] ? " done" : "") + '"><input type="checkbox" data-plan="' + k + '"' + (done[k] ? " checked" : "") + '><span>' + esc(t) + "</span></li>";
+      });
+      html += '</ul><p class="small muted" style="margin:4px 0 0">' + (ph.materials ? "材料：" + esc(ph.materials) + "　" : "") + (ph.milestone ? "里程碑：" + esc(ph.milestone) : "") + "</p></div>";
+    });
+
+    html += '<h2>每周节奏</h2><table class="tbl">' + (P.weekly || []).map(function (w) { return "<tr><th style=\"width:64px\">" + esc(w.d) + "</th><td>" + esc(w.task) + "</td></tr>"; }).join("") + "</table>";
+    html += '<h2>每日时间分配</h2><div class="card"><ul class="tight">' + (P.daily || []).map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + "</ul></div>";
+    if (P.tips && P.tips.length) html += '<h2>备考提醒</h2><div class="card"><ul class="tight">' + P.tips.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></div>";
+    view.innerHTML = html;
+  }
+
+  /* ============================== 事件 ============================== */
+  tabsEl.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-tab]"); if (!b) return;
+    tab = b.dataset.tab; LS.set("tab", tab); render();
+  });
+
+  view.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-vmode],[data-vfilter],[data-vact],[data-vopt],[data-open-set],[data-close-set],[data-reset-set],[data-qpick],[data-qcheck],[data-wopen],[data-wclear],[data-speak]");
+    if (!t) return;
+    var d = t.dataset;
+    if (d.vmode) { vb.mode = d.vmode; if (vb.mode === "test" && !vb.test) { newVocabTest(); return; } renderVocab(); return; }
+    if (d.vfilter) { vb.filter = d.vfilter; vb.idx = 0; vb.revealed = false; renderVocab(); return; }
+    if (d.vact) { vocabAct(d.vact); return; }
+    if (d.vopt !== undefined) { vocabAct("vopt:" + d.vopt); return; }
+    if (d.openSet) { var p = d.openSet.split(":"); if (p[0] === "reading") { readState.open = p[1]; renderReading(); } else { listState.open = p[1]; renderListening(); } return; }
+    if (d.closeSet) { if (d.closeSet === "reading") { readState.open = null; renderReading(); } else { listState.open = null; renderListening(); } return; }
+    if (d.resetSet) { if (d.resetSet === "reading") { readState.ans = {}; renderReading(); } else { listState.ans = {}; renderListening(); } return; }
+    if (d.qpick) { qAct(d.qpick); return; }
+    if (d.qcheck) { qAct(d.qcheck); return; }
+    if (d.wopen) { writingOpen[d.wopen] = !writingOpen[d.wopen]; renderWriting(); return; }
+    if (d.wclear) { LS.set("draft:" + d.wclear, ""); renderWriting(); return; }
+    if (d.speak) {
+      if (d.speak === "random") { var tp = (S.topics || [])[Math.floor(Math.random() * (S.topics || []).length)]; var el = document.getElementById("topicPick"); if (el) el.textContent = "→ " + tp; return; }
+      speakShow[d.speak] = !speakShow[d.speak]; renderSpeaking(); return;
+    }
+  });
+
+  view.addEventListener("change", function (e) {
+    if (e.target.matches("[data-plan]")) { var done = LS.get("plan_done", {}); done[e.target.dataset.plan] = e.target.checked; LS.set("plan_done", done); renderPlan(); return; }
+  });
+
+  view.addEventListener("input", function (e) {
+    if (e.target.matches("[data-draft]")) {
+      var id = e.target.dataset.draft; LS.set("draft:" + id, e.target.value);
+      var wc = document.getElementById("wc-" + id); if (wc) wc.textContent = wordCount(e.target.value) + " 词";
+    }
+    if (e.target.id === "vspell" && vb.test) vb.test.typed = e.target.value;
+  });
+
+  function render() {
+    renderTabs();
+    if (tab === "home") renderHome();
+    else if (tab === "vocab") renderVocab();
+    else if (tab === "reading") renderReading();
+    else if (tab === "listening") renderListening();
+    else if (tab === "writing") renderWriting();
+    else if (tab === "speaking") renderSpeaking();
+    else renderPlan();
+    window.scrollTo(0, 0);
+  }
+  render();
+})();
+</script>
+</body>
+</html>
