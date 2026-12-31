@@ -4311,7 +4311,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     html += '<h2>今天怎么练</h2><div class="card"><ul class="tight">' + (P.daily || []).map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + '</ul>' +
       '<p class="small muted">建议每天 60~90 分钟：词汇 15 分钟 → 阅读/听力 30 分钟 → 写作或口语 20 分钟。详细周计划见「计划」。</p></div>';
 
-    html += '<div class="card"><b>关于资料</b><p class="small" style="margin:6px 0 0">站内已上线：词汇 3695 词（核心词 + 教材词 + 词表词 + 公开 BEC 扩展词库；公开词库覆盖的词含多义、搭配中文、音标、例句，支持点击听英音）、第 2–5 辑真题 16 套（阅读/听力/写作/口语已拆到对应标签）、口语题库（Part 2 75 题 / Part 3 82 题，均带完整范文/示范对话）、两本解析书 456 页 OCR、24 份学习文档。题目与范文来自你提供的资料及公开词库整理，仅供备考参考，以原书和官方为准；Write & Improve 是剑桥官网作文批改工具。</p></div>';
+    html += '<div class="card"><b>关于资料</b><p class="small" style="margin:6px 0 0">站内已上线：词汇 3695 词（核心词 + 教材词 + 词表词 + 公开 BEC 扩展词库；公开词库覆盖的词含扩展释义（部分多义）、搭配中文、音标、例句，支持点击听英音）、第 2–5 辑真题 16 套（阅读/听力/写作/口语已拆到对应标签）、口语题库（Part 2 75 题 / Part 3 82 题，均带完整范文/示范对话）、两本解析书 456 页 OCR、24 份学习文档。题目与范文来自你提供的资料及公开词库整理，仅供备考参考，以原书和官方为准；Write & Improve 是剑桥官网作文批改工具。</p></div>';
 
     view.innerHTML = html;
   }
@@ -4340,7 +4340,8 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     var ipaN = V.filter(function (w) { return w.ipa; }).length;
     var senseN = V.filter(function (w) { return w.senses && w.senses.length; }).length;
     var colZhN = V.filter(function (w) { return (w.col || []).some(function (c) { return c.indexOf(" — ") > -1 || c.indexOf("：") > -1; }); }).length;
-    var html = '<h1>商务词汇</h1><p class="muted">' + V.length + ' 个词：核心高频商务词 + ' + PACKS.textbook.length + ' 个教材课文词 + ' + PACKS.exam.length + ' 个中高级词表词 + ' + (window.BEC_VOCAB_WEB_NEW || 0) + ' 个新增 BEC 扩展词（来自公开 BEC 词库）。其中 ' + ipaN + ' 个带音标、' + senseN + ' 个带多条释义、' + colZhN + ' 个带中文搭配；未覆盖的原有教材/词表词保留原词性/释义。点击单词可听英音。</p>';
+    var multiN = V.filter(function (w) { return (w.senses || []).length > 1; }).length;
+    var html = '<h1>商务词汇</h1><p class="muted">' + V.length + ' 个词：核心高频商务词 + ' + PACKS.textbook.length + ' 个教材课文词 + ' + PACKS.exam.length + ' 个中高级词表词 + ' + (window.BEC_VOCAB_WEB_NEW || 0) + ' 个新增 BEC 扩展词（来自公开 BEC 词库）。其中 ' + ipaN + ' 个带音标、' + senseN + ' 个带扩展释义（' + multiN + ' 个有多条义项）、' + colZhN + ' 个带中文搭配；未覆盖的原有教材/词表词保留原词性/释义。点击单词可听英音。</p>';
     html += '<div class="grid"><div class="stat"><b>' + V.length + '</b><span>词汇总数</span></div><div class="stat"><b>' + st.known.length + '</b><span>已掌握</span></div><div class="stat"><b>' + st.star.length + '</b><span>收藏</span></div><div class="stat"><b>' + acc + '</b><span>测试正确率（' + stats.right + '/' + (stats.right + stats.wrong) + '）</span></div></div>';
 
     html += '<div class="row mt"><button class="btn' + (vb.mode === "browse" ? " on" : "") + '" data-vmode="browse">词卡学习</button>' +
