@@ -4457,8 +4457,8 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
   }
 
   /* ============================== 阅读 / 听力 ============================== */
-  var readState = { open: null, ans: {} }; // ans: qkey -> {picked, ok}
-  var listState = { open: null, ans: {} };
+  var readState = { open: null, ans: LS.get("read_ans", {}) || {} }; // ans: qkey -> {picked, ok}
+  var listState = { open: null, ans: LS.get("list_ans", {}) || {} };
 
   function renderQList(set, type) {
     var state = type === "reading" ? readState : listState;
@@ -4504,7 +4504,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
         '<div class="row mt"><button class="btn" data-reset-set="reading">重新做本组</button></div>';
       return;
     }
-    var html = '<h1>阅读 Reading</h1><p class="muted">' + esc(R.intro || "") + "</p>";
+    var html = '<h1>阅读 Reading</h1><p class="muted">' + esc(R.intro || "") + '</p><p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
     html += '<h2>六个部分 · 题型与技巧</h2>' + (R.parts || []).map(function (p) {
       return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
         '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + "</p><ul class=\"tight small\">" + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
@@ -4538,7 +4538,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       bindAudio();
       return;
     }
-    var html = '<h1>听力 Listening</h1><p class="muted">' + esc(L.note || "") + "</p>";
+    var html = '<h1>听力 Listening</h1><p class="muted">' + esc(L.note || "") + '</p><p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
     html += '<h2>三个部分 · 题型与技巧</h2>' + (L.parts || []).map(function (p) {
       return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
         '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + '</p><ul class="tight small">' + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
@@ -4570,6 +4570,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var ok = (q.answers || []).some(function (x) { return norm(x) === norm(v); });
       state.ans[key] = { picked: v, ok: ok };
     }
+    LS.set(type === "reading" ? "read_ans" : "list_ans", state.ans);
     if (type === "reading") renderReading(); else renderListening();
   }
 
@@ -4757,7 +4758,15 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     if (d.vopt !== undefined) { vocabAct("vopt:" + d.vopt); return; }
     if (d.openSet) { var p = d.openSet.split(":"); if (p[0] === "reading") { readState.open = p[1]; renderReading(); } else { listState.open = p[1]; renderListening(); } return; }
     if (d.closeSet) { if (d.closeSet === "reading") { readState.open = null; renderReading(); } else { listState.open = null; renderListening(); } return; }
-    if (d.resetSet) { if (d.resetSet === "reading") { readState.ans = {}; renderReading(); } else { listState.ans = {}; renderListening(); } return; }
+    if (d.resetSet) {
+      var rsType = d.resetSet === "reading" ? "reading" : "listening";
+      var rsState = rsType === "reading" ? readState : listState;
+      var rsPre = rsType + ":" + (rsState.open || "") + ":";
+      Object.keys(rsState.ans).forEach(function (k) { if (k.indexOf(rsPre) === 0) delete rsState.ans[k]; });
+      LS.set(rsType === "reading" ? "read_ans" : "list_ans", rsState.ans);
+      if (rsType === "reading") renderReading(); else renderListening();
+      return;
+    }
     if (d.qpick) { qAct(d.qpick); return; }
     if (d.qcheck) { qAct(d.qcheck); return; }
     if (d.wopen) { writingOpen[d.wopen] = !writingOpen[d.wopen]; renderWriting(); return; }
@@ -4771,6 +4780,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       if (lp[1] === "2") ok = lp[3] === String(lq.answer).toUpperCase();
       else ok = +lp[3] === lq.answer;
       pastPick["L" + lp[0] + "|" + lp[1] + "|" + lp[2]] = { pick: lp[1] === "2" ? lp[3] : +lp[3], ok: ok };
+      LS.set("past_pick", pastPick);
       renderBankDetailView();
       return;
     }
@@ -4785,6 +4795,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var cands = [lq2.answer].concat(lq2.answers || []);
       var hit = cands.some(function (a) { return norm(a) === norm(lval); });
       pastPick["L" + lc[0] + "|1|" + lc[2]] = { val: lval, ok: hit };
+      LS.set("past_pick", pastPick);
       renderBankDetailView();
       return;
     }
@@ -4799,6 +4810,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var letters = part.part === 1 ? ["A", "B", "C", "D"] : (part.part === 2 ? ["A", "B", "C", "D", "E", "F", "G"] : null);
       var correct = letters ? letters.indexOf(String(q.answer).toUpperCase()) : q.answer;
       pastPick["R" + pp[0] + "|" + pp[1] + "|" + pp[2]] = { i: +pp[3], ok: +pp[3] === correct };
+      LS.set("past_pick", pastPick);
       renderBankDetailView();
       return;
     }
@@ -4808,10 +4820,15 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var got = inp ? inp.value.trim() : "";
       var fb = document.getElementById("pastfb-" + pc[0] + "-" + pc[1]);
       if (!got) return;
+      var p5ok = norm(got) === norm(d.ans);
+      pastPick["P5|" + pc[0] + "|" + pc[1]] = { val: got, ok: p5ok };
+      LS.set("past_pick", pastPick);
       if (fb) {
-        if (norm(got) === norm(d.ans)) { fb.textContent = "✓ 正确"; fb.style.color = "var(--good)"; }
+        if (p5ok) { fb.textContent = "✓ 正确"; fb.style.color = "var(--good)"; }
         else { fb.textContent = "✗ " + d.ans; fb.style.color = "var(--bad)"; }
       }
+      if (inp) inp.disabled = true;
+      if (t) { t.disabled = true; t.textContent = "已判"; }
       return;
     }
     if (d.speak) {
@@ -4869,7 +4886,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     });
   }
 
-  var pastPick = {};
+  var pastPick = LS.get("past_pick", {}) || {};
   function pastFindDoc(list, id) {
     var parts = String(id).split("-");
     return (list || []).filter(function (x) { return String(x.book) === parts[0] && String(x.test) === parts[1]; })[0];
@@ -5009,10 +5026,13 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     var did = p.book + "-" + p.test;
     var html = '<h3>' + esc(p.part5.title) + '</h3><p class="small">' + esc(p.part5.instruction) + '</p><div class="card">';
     p.part5.lines.forEach(function (l) {
+      var rec5 = pastPick["P5|" + did + "|" + l.no];
+      var fb5 = rec5 ? (rec5.ok ? "✓ 正确" : "✗ " + esc(l.answer)) : "";
+      var fbStyle = rec5 ? ";color:var(--" + (rec5.ok ? "good" : "bad") + ")" : "";
       html += '<div class="row" style="margin:6px 0;align-items:center"><span class="muted small" style="width:26px">' + l.no + '</span><span style="flex:1;min-width:260px;font-size:14px">' + esc(l.text) + '</span>' +
-        '<input class="input pastin" data-no="' + did + '|' + l.no + '" style="width:120px;font-size:13px" placeholder="多余词 / CORRECT">' +
-        '<button class="btn sm" data-pastcheck="' + did + '|' + l.no + '" data-ans="' + esc(l.answer) + '">对答案</button>' +
-        '<span class="small" id="pastfb-' + did + '-' + l.no + '" style="min-width:70px"></span></div>';
+        '<input class="input pastin" data-no="' + did + '|' + l.no + '" style="width:120px;font-size:13px" placeholder="多余词 / CORRECT" value="' + esc(rec5 ? rec5.val : "") + '"' + (rec5 ? " disabled" : "") + '>' +
+        '<button class="btn sm" data-pastcheck="' + did + '|' + l.no + '" data-ans="' + esc(l.answer) + '"' + (rec5 ? " disabled" : "") + '>' + (rec5 ? "已判" : "对答案") + '</button>' +
+        '<span class="small" id="pastfb-' + did + '-' + l.no + '" style="min-width:70px' + fbStyle + '">' + fb5 + '</span></div>';
     });
     return html + '</div>';
   }
@@ -5026,7 +5046,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     var sub = skill === "reading" ? "含 Reading Part 1–5、答案速查与改错题。" :
       skill === "listening" ? "含 30 题与配套音频。" :
       skill === "writing" ? "含 Writing Part 1–2 与参考范文。" : "含 Speaking Part 1–3 与话题卡。";
-    var html = '<h2>历年真题 · ' + label + '</h2><p class="small muted">第 2–5 辑共 16 套，点一套进入；' + sub + '</p>';
+    var html = '<h2>历年真题 · ' + label + '</h2><p class="small muted">第 2–5 辑共 16 套，点一套进入；' + sub + '作答记录自动保存在本机浏览器，刷新页面不会丢失。</p>';
     [2, 3, 4, 5].forEach(function (book) {
       var arr = papers.filter(function (p) { return p.book === book; });
       if (!arr.length) return;
