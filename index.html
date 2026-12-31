@@ -4504,7 +4504,9 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
         '<div class="row mt"><button class="btn" data-reset-set="reading">重新做本组</button></div>';
       return;
     }
-    var html = '<h1>阅读 Reading</h1><p class="muted">' + esc(R.intro || "") + '</p><p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
+    var html = '<h1>阅读 Reading</h1><p class="muted">' + esc(R.intro || "") + "</p>";
+    html += renderPastBankList("reading");
+    html += '<p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
     html += '<h2>六个部分 · 题型与技巧</h2>' + (R.parts || []).map(function (p) {
       return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
         '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + "</p><ul class=\"tight small\">" + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
@@ -4538,7 +4540,9 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       bindAudio();
       return;
     }
-    var html = '<h1>听力 Listening</h1><p class="muted">' + esc(L.note || "") + '</p><p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
+    var html = '<h1>听力 Listening</h1><p class="muted">' + esc(L.note || "") + "</p>";
+    html += renderPastBankList("listening");
+    html += '<p class="small muted">答题记录自动保存在本机浏览器，刷新页面不会丢失；换设备或清理浏览器数据会丢。</p>';
     html += '<h2>三个部分 · 题型与技巧</h2>' + (L.parts || []).map(function (p) {
       return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + "</summary>" +
         '<p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + '</p><ul class="tight small">' + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
@@ -4579,6 +4583,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
 
   function renderWriting() {
     var html = '<h1>写作 Writing</h1><p class="muted">' + esc(W.intro || "") + "</p>";
+    html += renderPastBankList("writing");
     if (W.rubric && W.rubric.length) html += '<div class="card"><b>评分看四点</b><ul class="tight">' + W.rubric.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul><p class=\"small muted\">剑桥考官按内容完成度、语域与格式、组织衔接、语言范围与准确性给分；BEC 写作总分 50，Part 1 约 20 分、Part 2 约 30 分（按官方为准）。</p></div>";
 
     html += '<h2>写作任务与范文</h2>' + (W.tasks || []).map(function (t) {
@@ -4621,6 +4626,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
 
   function renderSpeaking() {
     var html = '<h1>口语 Speaking</h1><p class="muted">' + esc(S.intro || "") + "</p>";
+    html += renderPastBankList("speaking");
     html += (S.parts || []).map(function (p) {
       return '<details class="part"><summary><span class="partno">Part ' + p.part + "</span>" + esc(p.name || "") + '</summary><p class="small" style="margin:8px 0 4px">' + esc(p.desc || "") + '</p><ul class="tight small">' + (p.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></details>";
     }).join("");
@@ -4714,6 +4720,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     var done = LS.get("plan_done", {});
     var html = '<h1>学习计划</h1><p class="muted">' + esc(P.goal || "") + " · " + esc(P.start || "") + " → " + esc(P.exam || "") + "</p>";
     html += '<div class="card"><b>关于考期</b><p class="small" style="margin:6px 0 0">' + esc(P.examNote || "") + "</p></div>";
+    html += '<div class="card"><b>进度备份 · 换设备</b><p class="small" style="margin:6px 0">进度只保存在当前浏览器。换电脑/手机：先在这台设备点「导出进度文件」，把 JSON 文件用微信、网盘等传到另一台设备，再点「导入进度文件」。导入会合并本机已有记录，不会直接清空；同一道题或同一份草稿以文件里的为准。</p><div class="row"><button class="btn" data-progexport>导出进度文件</button><button class="btn" data-progimport>导入进度文件</button><input type="file" data-progfile accept=".json,application/json" style="display:none"><span class="small muted" id="progMsg"></span></div></div>';
 
     html += '<h2>六份资料怎么用</h2><div class="mat">' + (P.materials || []).map(function (m) {
       return '<div class="card"><h3>' + esc(m.name) + '</h3><div class="small muted">' + esc(m.stage || "") + '</div><p class="small" style="margin:6px 0 0">' + esc(m.use) + "</p></div>";
@@ -4735,6 +4742,81 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     view.innerHTML = html;
   }
 
+  function exportProgress() {
+    var data = {};
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf("bec:") !== 0 || k === "bec:tab") continue;
+        try { data[k] = JSON.parse(localStorage.getItem(k)); } catch (e) {}
+      }
+    } catch (e) {}
+    var now = new Date();
+    var p2 = function (n) { return (n < 10 ? "0" : "") + n; };
+    var name = "bec-progress-" + now.getFullYear() + p2(now.getMonth() + 1) + p2(now.getDate()) + "-" + p2(now.getHours()) + p2(now.getMinutes()) + ".json";
+    var blob = new Blob([JSON.stringify({ app: "bec-vantage", version: 1, exportedAt: now.toISOString(), data: data }, null, 2)], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    var msg = document.getElementById("progMsg");
+    if (msg) msg.textContent = "已导出：" + name;
+  }
+
+  function mergeProgressData(data) {
+    function obj(x) { return x && typeof x === "object" && !Array.isArray(x) ? x : null; }
+    function safe(k) { return k !== "__proto__" && k !== "constructor" && k !== "prototype"; }
+    ["read_ans", "list_ans", "past_pick"].forEach(function (name) {
+      var inc = obj(data["bec:" + name]); if (!inc) return;
+      var cur = obj(LS.get(name, {})) || {};
+      Object.keys(inc).forEach(function (k) { if (safe(k)) cur[k] = inc[k]; });
+      LS.set(name, cur);
+    });
+    var incP = obj(data["bec:plan_done"]);
+    if (incP) {
+      var curP = obj(LS.get("plan_done", {})) || {};
+      Object.keys(incP).forEach(function (k) { if (safe(k)) curP[k] = !!(curP[k] || incP[k]); });
+      LS.set("plan_done", curP);
+    }
+    var incV = obj(data["bec:vocab"]);
+    if (incV) {
+      var curV = obj(LS.get("vocab", { known: [], star: [] })) || {};
+      ["known", "star"].forEach(function (f) {
+        if (!Array.isArray(incV[f])) return;
+        if (!Array.isArray(curV[f])) curV[f] = [];
+        incV[f].forEach(function (x) { if (curV[f].indexOf(x) < 0) curV[f].push(x); });
+      });
+      LS.set("vocab", curV);
+    }
+    var incS = obj(data["bec:vocab_stats"]);
+    if (incS) {
+      var curS = obj(LS.get("vocab_stats", { right: 0, wrong: 0 })) || { right: 0, wrong: 0 };
+      ["right", "wrong"].forEach(function (f) { if (typeof incS[f] === "number") curS[f] = Math.max(curS[f] || 0, incS[f]); });
+      LS.set("vocab_stats", curS);
+    }
+    Object.keys(data).forEach(function (k) {
+      if (k.indexOf("bec:draft:") === 0 && typeof data[k] === "string") LS.set(k.slice(4), data[k]);
+    });
+  }
+
+  function importProgressFile(file) {
+    if (!file) return;
+    if (file.size > 2 * 1024 * 1024) { window.alert("文件太大，这不是本站导出的进度文件。"); return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      var obj;
+      try { obj = JSON.parse(String(reader.result || "")); } catch (e) { window.alert("文件不是有效的 JSON，导入失败。"); return; }
+      if (!obj || obj.app !== "bec-vantage" || !obj.data || typeof obj.data !== "object" || Array.isArray(obj.data)) { window.alert("这不是本站导出的进度文件。"); return; }
+      if (!window.confirm("导入会把文件里的进度合并到本机，页面会刷新。继续？")) return;
+      mergeProgressData(obj.data);
+      window.alert("进度已合并，页面将刷新。");
+      location.reload();
+    };
+    reader.onerror = function () { window.alert("读取文件失败。"); };
+    reader.readAsText(file);
+  }
+
   /* ============================== 事件 ============================== */
   tabsEl.addEventListener("click", function (e) {
     var b = e.target.closest("button[data-tab]"); if (!b) return;
@@ -4742,10 +4824,12 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
   });
 
   view.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-vmode],[data-vfilter],[data-vact],[data-vopt],[data-open-set],[data-close-set],[data-reset-set],[data-qpick],[data-qcheck],[data-wopen],[data-wclear],[data-speak],[data-pastcheck],[data-pqpick],[data-plpick],[data-plcheck],[data-jxbook],[data-jxprev],[data-jxnext],[data-jxgo],[data-bankopen],[data-bankclose],[data-say]");
+    var t = e.target.closest("[data-vmode],[data-vfilter],[data-vact],[data-vopt],[data-open-set],[data-close-set],[data-reset-set],[data-qpick],[data-qcheck],[data-wopen],[data-wclear],[data-speak],[data-pastcheck],[data-pqpick],[data-plpick],[data-plcheck],[data-jxbook],[data-jxprev],[data-jxnext],[data-jxgo],[data-bankopen],[data-bankclose],[data-say],[data-progexport],[data-progimport]");
     if (!t) return;
     var d = t.dataset;
     if (d.say) { speakWord(d.say); return; }
+    if (d.progexport !== undefined) { exportProgress(); return; }
+    if (d.progimport !== undefined) { var pfi = view.querySelector("[data-progfile]"); if (pfi) pfi.click(); return; }
     if (d.bankopen) { var bo = d.bankopen.split(":"); bankState[bo[0]] = bo[1]; render(); return; }
     if (d.bankclose) { bankState[d.bankclose] = null; render(); return; }
     if (d.jxbook !== undefined) { jxState.book = +d.jxbook; jxState.page = 1; renderJiexi(); return; }
@@ -4839,6 +4923,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
 
   view.addEventListener("change", function (e) {
     if (e.target.matches("[data-plan]")) { var done = LS.get("plan_done", {}); done[e.target.dataset.plan] = e.target.checked; LS.set("plan_done", done); renderPlan(); return; }
+    if (e.target.matches("[data-progfile]")) { importProgressFile(e.target.files && e.target.files[0]); e.target.value = ""; return; }
   });
 
   view.addEventListener("input", function (e) {
@@ -5161,12 +5246,6 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       else if (tab === "library") renderLibrary();
       else if (tab === "jiexi") renderJiexi();
       else renderPlan();
-      var inOriginalDetail = (tab === "reading" && readState.open) || (tab === "listening" && listState.open);
-      if (skill && !inOriginalDetail) {
-        var sec = document.createElement("section");
-        sec.innerHTML = renderPastBankList(skill);
-        view.insertBefore(sec, view.children[2] || null);
-      }
     }
     window.scrollTo(0, 0);
   }
