@@ -936,7 +936,7 @@ Demand from a local supermarket nearly doubled our orders. Rather than building 
 </script>
 <script>
 window.BEC_LISTENING = {
-  "note": "听力约 40 分钟、30 题、3 个部分。下面 4 组练习配有合成音频（多声线，可暂停、拖动），用于信息抓取训练；正式真题音频见「真题」标签（第 2–5 辑共 156 段）。",
+  "note": "听力约 40 分钟、30 题、3 个部分。下面 4 组练习配有合成音频（多声线，可暂停、拖动），用于信息抓取训练；正式真题音频见「听力」标签里的历年真题（第 2–5 辑共 156 段）。",
   "parts": [
     {
       "part": 1,
@@ -4199,8 +4199,9 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
   function nl2br(s) { return esc(s).replace(/\n/g, "<br>"); }
   function norm(s) { return String(s || "").toLowerCase().replace(/\s+/g, "").replace(/[’']/g, "'").replace(/[，。；：！？]/g, function (c) { return ({ "，": ",", "。": ".", "；": ";", "：": ":", "！": "!", "？": "?" })[c]; }); }
 
-  var TABS = [["home", "首页"], ["vocab", "词汇"], ["reading", "阅读"], ["listening", "听力"], ["writing", "写作"], ["speaking", "口语"], ["speakbank", "口语题库"], ["plan", "计划"], ["library", "资料库"], ["past", "真题"], ["jiexi", "解析"]];
+  var TABS = [["home", "首页"], ["vocab", "词汇"], ["reading", "阅读"], ["listening", "听力"], ["writing", "写作"], ["speaking", "口语"], ["speakbank", "口语题库"], ["plan", "计划"], ["library", "资料库"], ["jiexi", "解析"]];
   var tab = LS.get("tab", "home");
+  if (tab === "past") tab = "reading";
 
   var EXAM_DATE = new Date("2027-05-23T00:00:00+08:00");
   function daysLeft() { var d = Math.ceil((EXAM_DATE - Date.now()) / 86400000); return d > 0 ? d : 0; }
@@ -4672,9 +4673,11 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
   });
 
   view.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-vmode],[data-vfilter],[data-vact],[data-vopt],[data-open-set],[data-close-set],[data-reset-set],[data-qpick],[data-qcheck],[data-wopen],[data-wclear],[data-speak],[data-pastcheck],[data-pqpick],[data-plpick],[data-plcheck],[data-jxbook],[data-jxprev],[data-jxnext],[data-jxgo]");
+    var t = e.target.closest("[data-vmode],[data-vfilter],[data-vact],[data-vopt],[data-open-set],[data-close-set],[data-reset-set],[data-qpick],[data-qcheck],[data-wopen],[data-wclear],[data-speak],[data-pastcheck],[data-pqpick],[data-plpick],[data-plcheck],[data-jxbook],[data-jxprev],[data-jxnext],[data-jxgo],[data-bankopen],[data-bankclose]");
     if (!t) return;
     var d = t.dataset;
+    if (d.bankopen) { var bo = d.bankopen.split(":"); bankState[bo[0]] = bo[1]; render(); return; }
+    if (d.bankclose) { bankState[d.bankclose] = null; render(); return; }
     if (d.jxbook !== undefined) { jxState.book = +d.jxbook; jxState.page = 1; renderJiexi(); return; }
     if (d.jxprev) { if (jxState.page > 1) jxState.page--; renderJiexi(); return; }
     if (d.jxnext) { var jbn = (window.BEC_JIEXI && window.BEC_JIEXI.books || [])[jxState.book]; if (jbn && jxState.page < jbn.pages.length) jxState.page++; renderJiexi(); return; }
@@ -4699,7 +4702,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       if (lp[1] === "2") ok = lp[3] === String(lq.answer).toUpperCase();
       else ok = +lp[3] === lq.answer;
       pastPick["L" + lp[0] + "|" + lp[1] + "|" + lp[2]] = { pick: lp[1] === "2" ? lp[3] : +lp[3], ok: ok };
-      renderPast();
+      renderBankDetailView();
       return;
     }
     if (d.plcheck) {
@@ -4713,7 +4716,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var cands = [lq2.answer].concat(lq2.answers || []);
       var hit = cands.some(function (a) { return norm(a) === norm(lval); });
       pastPick["L" + lc[0] + "|1|" + lc[2]] = { val: lval, ok: hit };
-      renderPast();
+      renderBankDetailView();
       return;
     }
     if (d.pqpick) {
@@ -4727,7 +4730,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       var letters = part.part === 1 ? ["A", "B", "C", "D"] : (part.part === 2 ? ["A", "B", "C", "D", "E", "F", "G"] : null);
       var correct = letters ? letters.indexOf(String(q.answer).toUpperCase()) : q.answer;
       pastPick["R" + pp[0] + "|" + pp[1] + "|" + pp[2]] = { i: +pp[3], ok: +pp[3] === correct };
-      renderPast();
+      renderBankDetailView();
       return;
     }
     if (d.pastcheck) {
@@ -4886,7 +4889,7 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
     return html;
   }
 
-  function renderPastWS(book, test) {
+  function renderPastWriting(book, test) {
     var docs = (window.BEC_PAST_WS || []).filter(function (d) { return String(d.book || 2) === String(book) && String(d.test) === String(test); });
     if (!docs.length) return "";
     var html = "";
@@ -4902,6 +4905,15 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
           html += '<details class="part"><summary>参考范文 · ' + esc(sm.band || "") + '</summary><div class="doc-text">' + esc(sm.text || "") + '</div></details>';
         });
       });
+    });
+    return html;
+  }
+
+  function renderPastSpeaking(book, test) {
+    var docs = (window.BEC_PAST_WS || []).filter(function (d) { return String(d.book || 2) === String(book) && String(d.test) === String(test); });
+    if (!docs.length) return "";
+    var html = "";
+    docs.forEach(function (d) {
       var sp = d.speaking || {};
       html += '<h3>Speaking Part 1 · Interview</h3><p class="small">' + nl2br(sp.part1 || "") + '</p>';
       if (sp.part2) {
@@ -4917,6 +4929,76 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
       }
     });
     return html;
+  }
+
+  function renderPastWS(book, test) {
+    return renderPastWriting(book, test) + renderPastSpeaking(book, test);
+  }
+
+  function renderPastPart5(p) {
+    if (!p || !p.part5) return "";
+    var did = p.book + "-" + p.test;
+    var html = '<h3>' + esc(p.part5.title) + '</h3><p class="small">' + esc(p.part5.instruction) + '</p><div class="card">';
+    p.part5.lines.forEach(function (l) {
+      html += '<div class="row" style="margin:6px 0;align-items:center"><span class="muted small" style="width:26px">' + l.no + '</span><span style="flex:1;min-width:260px;font-size:14px">' + esc(l.text) + '</span>' +
+        '<input class="input pastin" data-no="' + did + '|' + l.no + '" style="width:120px;font-size:13px" placeholder="多余词 / CORRECT">' +
+        '<button class="btn sm" data-pastcheck="' + did + '|' + l.no + '" data-ans="' + esc(l.answer) + '">对答案</button>' +
+        '<span class="small" id="pastfb-' + did + '-' + l.no + '" style="min-width:70px"></span></div>';
+    });
+    return html + '</div>';
+  }
+
+  var bankState = { reading: null, listening: null, writing: null, speaking: null };
+  var BANK_LABEL = { reading: "阅读", listening: "听力", writing: "写作", speaking: "口语" };
+
+  function renderPastBankList(skill) {
+    var label = BANK_LABEL[skill];
+    var papers = ((window.BEC_PAST || {}).papers || []);
+    var sub = skill === "reading" ? "含 Reading Part 1–5、答案速查与改错题。" :
+      skill === "listening" ? "含 30 题与配套音频。" :
+      skill === "writing" ? "含 Writing Part 1–2 与参考范文。" : "含 Speaking Part 1–3 与话题卡。";
+    var html = '<h2>历年真题 · ' + label + '</h2><p class="small muted">第 2–5 辑共 16 套，点一套进入；' + sub + '</p>';
+    [2, 3, 4, 5].forEach(function (book) {
+      var arr = papers.filter(function (p) { return p.book === book; });
+      if (!arr.length) return;
+      html += '<h3>第 ' + book + ' 辑</h3><div class="grid">' + arr.map(function (p) {
+        return '<button class="card" style="text-align:left;cursor:pointer" data-bankopen="' + skill + ':' + p.book + '-' + p.test + '"><div class="small muted">' + esc(p.title) + '</div><b>' + label + ' · Test ' + p.test + '</b></button>';
+      }).join('') + '</div>';
+    });
+    return html;
+  }
+
+  function renderBankDetail(skill, did) {
+    var label = BANK_LABEL[skill];
+    var bits = String(did).split("-");
+    var book = bits[0], test = bits[1];
+    var p = ((window.BEC_PAST || {}).papers || []).filter(function (x) { return String(x.book) === book && String(x.test) === test; })[0];
+    var html = '<div class="row"><button class="btn" data-bankclose="' + skill + '">← 返回' + label + '真题列表</button></div>';
+    html += '<h2>第 ' + esc(book) + ' 辑 · Test ' + esc(test) + ' · ' + label + '</h2>';
+    if (skill === "reading") {
+      if (p && p.readingKey) {
+        html += '<details class="part"><summary>Reading 答案速查（做完再看）</summary><div class="card">' +
+          Object.keys(p.readingKey).map(function (k) {
+            return '<div class="small" style="margin:3px 0"><b>' + esc(k) + '：</b>' + p.readingKey[k].map(function (x) { return esc(x); }).join('　') + '</div>';
+          }).join('') + '</div></details>';
+      }
+      if (p && p.part5) html += renderPastPart5(p);
+      html += renderPastReading(book, test);
+    } else if (skill === "listening") {
+      html += renderPastListening(book, test);
+    } else if (skill === "writing") {
+      html += renderPastWriting(book, test);
+    } else if (skill === "speaking") {
+      html += renderPastSpeaking(book, test);
+    }
+    return html;
+  }
+
+  function renderBankDetailView() {
+    if (!bankState[tab]) return false;
+    view.innerHTML = renderBankDetail(tab, bankState[tab]);
+    bindAudio();
+    return true;
   }
 
   function renderPast() {
@@ -4975,17 +5057,28 @@ window.BEC_JIEXI = {"books":[{"id":"j234","title":"剑桥商务英语 中级 真
 
   function render() {
     renderTabs();
-    if (tab === "home") renderHome();
-    else if (tab === "vocab") renderVocab();
-    else if (tab === "reading") renderReading();
-    else if (tab === "listening") renderListening();
-    else if (tab === "writing") renderWriting();
-    else if (tab === "speaking") renderSpeaking();
-    else if (tab === "speakbank") renderSpeakBank();
-    else if (tab === "library") renderLibrary();
-    else if (tab === "past") renderPast();
-    else if (tab === "jiexi") renderJiexi();
-    else renderPlan();
+    var skill = (tab === "reading" || tab === "listening" || tab === "writing" || tab === "speaking") ? tab : null;
+    if (skill && bankState[skill]) {
+      view.innerHTML = renderBankDetail(skill, bankState[skill]);
+      bindAudio();
+    } else {
+      if (tab === "home") renderHome();
+      else if (tab === "vocab") renderVocab();
+      else if (tab === "reading") renderReading();
+      else if (tab === "listening") renderListening();
+      else if (tab === "writing") renderWriting();
+      else if (tab === "speaking") renderSpeaking();
+      else if (tab === "speakbank") renderSpeakBank();
+      else if (tab === "library") renderLibrary();
+      else if (tab === "jiexi") renderJiexi();
+      else renderPlan();
+      var inOriginalDetail = (tab === "reading" && readState.open) || (tab === "listening" && listState.open);
+      if (skill && !inOriginalDetail) {
+        var sec = document.createElement("section");
+        sec.innerHTML = renderPastBankList(skill);
+        view.insertBefore(sec, view.children[2] || null);
+      }
+    }
     window.scrollTo(0, 0);
   }
   render();
